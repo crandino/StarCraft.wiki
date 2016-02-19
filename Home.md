@@ -2,7 +2,10 @@
 
 This is a test for the Wiki lecture that Tere has offered to us.
 
-`void createStarCraft()
+```
+void hello()
 {
-// Put some code here to do that, bitch!
-}`
+   std::out << "Hello!" << std::end;
+}
+```
+
