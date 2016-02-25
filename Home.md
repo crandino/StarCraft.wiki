@@ -19,3 +19,6 @@ Here you can find all about new features designed by us that may will add.
 * In 1vs1 design neutral objectives avoiding unbalancing the main game (greatly) but, this will add a new dynamic to the game implying the fight for the benefits of attaining those neutral objects (extra units, more resources, additional buffs to the units).
 
 * Add vision/attack towers in neutral mode around the map in strategic ways to be conquered by the player or the enemy to give a vision area around certain units
+
+
+To see more about each design click here.
