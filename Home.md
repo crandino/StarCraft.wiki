@@ -1,11 +1,7 @@
 # Welcome to the StarCraft wiki!
 
-This is a test for the Wiki lecture that Tere has offered to us.
+### **Gathering of main ideas**
 
-```
-void hello()
-{
-   std::out << "Hello!" << std::end;
-}
-```
+ 
+
 
