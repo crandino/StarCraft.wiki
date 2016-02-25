@@ -21,4 +21,4 @@ Here you can find all about new features designed by us that may will add.
 * Add vision/attack towers in neutral mode around the map in strategic ways to be conquered by the player or the enemy to give a vision area around certain units
 
 
-To see more about each design click here.
+To see more about each design [click here](https://github.com/crandino/StarCraft/wiki/Designs).
