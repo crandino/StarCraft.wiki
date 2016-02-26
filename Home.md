@@ -2,8 +2,8 @@
 
 ### Index
 
-1. Overview
-2. Brief description
+1. [Overview](https://github.com/crandino/StarCraft/wiki/Overview)
+2. [Brief description](https://github.com/crandino/StarCraft/wiki/Brief-description)
 3. Objectives
 4. Cycle of game  
    4.1 Resources management  
