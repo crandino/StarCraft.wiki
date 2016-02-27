@@ -14,6 +14,5 @@
 
 |Properties     |               | 
 |:-------------:|:-------------:| 
-| Size          | Small         | 
+|**Size**       | Small         | 
 | Sight range   | 7             |  
-
