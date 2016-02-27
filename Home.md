@@ -8,7 +8,7 @@
 4. [Cycle of game](https://github.com/crandino/StarCraft/wiki/Cycle-of-game)  
    4.1 [Resources management](https://github.com/crandino/StarCraft/wiki/Resources-management)  
    4.2 [Construction and training](https://github.com/crandino/StarCraft/wiki/Construction-and-training)   
-5 [Terran](https://github.com/crandino/StarCraft/wiki/Terran) (Race we'll do)      
+5. [Terran](https://github.com/crandino/StarCraft/wiki/Terran) (Race we'll do)      
    5.1 [Buildings](https://github.com/crandino/StarCraft/wiki/Buildings)  
    5.1 [Units](https://github.com/crandino/StarCraft/wiki/Units)  
 6. [Map](https://github.com/crandino/StarCraft/wiki/Map)   
