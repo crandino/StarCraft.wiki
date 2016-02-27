@@ -11,3 +11,9 @@
 | Role          | Armored Assault Trooper   |  
 | Armament      | Perdition flamethrower    |   
 | Protection    | 	CMC-660    | 
+
+|Properties     |               | 
+|:-------------:|:-------------:| 
+| Size          | Small         | 
+| Sight range   | 7             |  
+
