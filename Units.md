@@ -12,7 +12,7 @@
 | Armament      | Perdition flamethrower    |   
 | Protection    | 	CMC-660    | 
 
-|Properties     |               | 
+|**Properties**     |               | 
 |:-------------:|:-------------:| 
 |**Size**       | Small         | 
 | Sight range   | 7             |  
