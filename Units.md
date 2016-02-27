@@ -7,3 +7,4 @@
 | Race          | Terran        | 
 | Role          | Armored Assault Trooper   |  
 | Armament      | Perdition flamethrower    |   
+
