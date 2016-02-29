@@ -6,7 +6,7 @@
 ![Firebat](http://vignette2.wikia.nocookie.net/starcraft/images/8/84/Firebat_SC1_Game1.jpg/revision/latest?cb=20091019162604)|
 
 |Unit|| 
-|:-------------:|:-------------:| 
+|-------------:|:-------------:| 
 | Race          | Terran        | 
 | Role          | Armored Assault Trooper   |  
 | Armament      | Perdition flamethrower    |   
