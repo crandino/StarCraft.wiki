@@ -1,4 +1,28 @@
-## StarCraft Wiki
+# StarCraft Survival
+
+![StarCraft_Welcome_Image](https://drive.google.com/open?id=0BzGqEFWaEiuvV1VjREFuUUtlYUU)
+
+StarCraft Survival is a project for the Project 2 subject on the Design and Development of Videogames degree at Centre de la Imatge i la Tecnologia Multimedia (CTIM), Terrassa. Our aim will be to create a survival mode using the mechanics, units, buildings and art of the original StarCraft, developed by Blizzard in 1998.
+
+Team members:
+* @crandino : Team Leader
+* @weprikjm, @AleixBV : Code
+* @RogerOlasz : Design
+* @AGM16 : Art / Audio
+* @rohomedesriu : UI
+* @mickifricki: Management
+* @N4bi : QA
+
+
+
+
+
+
+
+
+
+
+[Here](https://help.github.com/categories/writing-on-github), a link about formatting this wiki page! 
 
 ### Index
 
