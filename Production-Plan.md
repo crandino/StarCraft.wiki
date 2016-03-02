@@ -33,12 +33,12 @@ About the survival mode, some features has been proposed:
 * Zerg units: Zerg, Hydra, Lurker, Mutalisk and Ultralisk.
 
 The documentation tasks have been distributed as:
-@crandino: Welcome page, general anaylisis, assitance to @N4bi on its QA Plan, GDD and record of the meetings.
-@weprikjm and @AleixBV: Tech Docuemnt
-@AGM16 and @RogerOlasz: Audio and art bibles.
-@rohomedesriu: UI document
-@mickifricki: Production plan document and control and supervise the table with estimated and real hours of work.
-@N4bi: QA plan document.
+*@crandino: Welcome page, general anaylisis, assitance to @N4bi on its QA Plan, GDD and record of the meetings.
+*@weprikjm and @AleixBV: Tech Docuemnt
+*@AGM16 and @RogerOlasz: Audio and art bibles.
+*@rohomedesriu: UI document
+*@mickifricki: Production plan document and control and supervise the table with estimated and real hours of work.
+*@N4bi: QA plan document.
 ***
 
 ### Log of average devitation
