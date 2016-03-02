@@ -24,7 +24,7 @@ The team, named as BrainWashing Studio, consists of 8 members. Each member will 
 5. **[Tech Document]**: UML, code style, target hardware, performance budgets, branching policy,
 version list and build changelist and build delivery method.
 6. **[QA Plan]**: ​: Stabilization procedure, QA workflows for each development stage.
-7. **[Production Plan]**: General calendar of work (sprints and milestones), risk and contingency list, user stories, record of the meetings and log of average estimation deviation.
+7. **[Production Plan](https://github.com/crandino/StarCraft/wiki/Production-Plan)**: General calendar of work (sprints and milestones), risk and contingency list, user stories, record of the meetings and log of average estimation deviation.
 
 ***
 [Here](https://help.github.com/categories/writing-on-github), a link about formatting this wiki page! 
