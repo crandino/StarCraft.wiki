@@ -1,6 +1,6 @@
 #QA Plan
 
-##Title 1
+##Stabilization procedure
 
 ##Title 2
 
