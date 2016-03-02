@@ -6,7 +6,7 @@
 
 The game introduced asymmetry on its fundamental core (units and technology), getting away from the criticized similar races on Warcraft II. This new direction was inspired by games like War Wind and Magic: The Gathering. On its first release, the game was slightly unbalanced but after some patches and expansions, the three races was hugely balanced and the IA was improved as we all know today.
 
-However, the first steps of the game (alpha version) shows a very different game. With a ortogonal perspective, the game shares a lot of similarities with Warcraft II, including the HUD position, graphics and engine. Blizzard decided to adapt the engine, leading to the beta version. The beta version presents a "fake" isometric perspective and a whole renewed design, with new units that will remain in the launched version.
+However, the first steps of the game (alpha version) shows a very different game. With a ortogonal perspective, the game shares a lot of similarities with Warcraft II, including the HUD position, graphics and engine. Blizzard decided to adapt the engine, leading to the beta version. The beta version presents a "fake" isometric perspective and a whole renewed design, with new units that will remain in the final version.
 
 ### Technical Details
 
