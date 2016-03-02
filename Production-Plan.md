@@ -39,6 +39,7 @@ The documentation tasks have been distributed as:
 * @rohomedesriu: UI document
 * @mickifricki: Production plan document and control and supervise the table with estimated and real hours of work.
 * @N4bi: QA plan document.
+
 ***
 
 ### Log of average devitation
