@@ -1,6 +1,6 @@
 # StarCraft Survival
 
-![StarCraft_Intro](https://drive.google.com/file/d/0BzGqEFWaEiuvV1VjREFuUUtlYUU/view?usp=sharing)
+![StarCraft_Intro](http://i.imgur.com/34plJIx.png)
 
 ### Intro
 StarCraft Survival is a project for the Project 2 subject on the Design and Development of Videogames degree at Centre de la Imatge i la Tecnologia Multimedia (CITM), Terrassa. Our aim will be to create a survival mode using the mechanics, units, buildings and art of the original StarCraft, developed by Blizzard in 1998. The player will control Terran, and its mission will be to resist waves of furious Zerg that will attack you until the reinforcements arrives!
