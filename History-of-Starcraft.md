@@ -17,4 +17,4 @@ When it was released on 1998, Starcraft required a Pentium 90 MHz or higher, onl
 At the end of the millennium, there were other games on the market that presented similar premises, for instance, _Command and Conquer_ (1995), _Dune_ (1998), _Age of Empires_ (1999), _Homeworld_ (1999) and _Total Annihilation_ (1997)
 
 ***
-Return to the welcome page [[HOME]]
+Return to the [welcome page]([[HOME]])
