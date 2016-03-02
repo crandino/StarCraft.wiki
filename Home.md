@@ -17,7 +17,7 @@ The team, named as BrainWashing Studio, consists of 8 members. Each member will 
 * @N4bi : QA
 
 ### Index
-1. **[History of StarCraft]**: History of the game, technical details and other similar games on the market.
+1. **[History of StarCraft]**(https://github.com/crandino/StarCraft/wiki/History-of-Starcraft): History of the game, technical details and other similar games on the market.
 2. **[Game Document Design (GDD)]**: Game pilars, narrative structure, controls and gameplay features.
 3. **[User Interface (UI)]**: Menus and HUD, from technical and artistic point of view.
 4. **[Art & Audio]**: Original art, new concepts arts, art purpose and music and effects.
