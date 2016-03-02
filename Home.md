@@ -1,10 +1,13 @@
 # StarCraft Survival
 
-![StarCraft_Welcome_Image](https://drive.google.com/open?id=0BzGqEFWaEiuvV1VjREFuUUtlYUU)
+![StarCraft_Intro](https://drive.google.com/file/d/0BzGqEFWaEiuvV1VjREFuUUtlYUU/view?usp=sharing)
 
-StarCraft Survival is a project for the Project 2 subject on the Design and Development of Videogames degree at Centre de la Imatge i la Tecnologia Multimedia (CTIM), Terrassa. Our aim will be to create a survival mode using the mechanics, units, buildings and art of the original StarCraft, developed by Blizzard in 1998.
+### Intro
+StarCraft Survival is a project for the Project 2 subject on the Design and Development of Videogames degree at Centre de la Imatge i la Tecnologia Multimedia (CITM), Terrassa. Our aim will be to create a survival mode using the mechanics, units, buildings and art of the original StarCraft, developed by Blizzard in 1998. The player will control Terran, and its mission will be to resist waves of furious Zerg that will attack your base without resting!
 
-Team members:
+### Team members
+The team, named as BrainWashing Studio, consists of 8 members. Each member will control a specific branch during the development.
+
 * @crandino : Team Leader
 * @weprikjm, @AleixBV : Code
 * @RogerOlasz : Design
@@ -13,15 +16,17 @@ Team members:
 * @mickifricki: Management
 * @N4bi : QA
 
+### Index
+1. **[History of StarCraft]**: History of the game, technical details and other similar games on the market.
+2. **[Game Document Design (GDD)]**: Game pilars, narrative structure, controls and gameplay features.
+3. **[User Interface (UI)]**: Menus and HUD, from technical and artistic point of view.
+4. **[Art & Audio]**: Original art, new concepts arts, art purpose and music and effects.
+5. **[Tech Document]**: UML, code style, target hardware, performance budgets, branching policy,
+version list and build changelist and build delivery method.
+6. **[QA Plan]**: ​: Stabilization procedure, QA workflows for each development stage.
+7. **[Production Plan]**: General calendar of work (sprints and milestones), risk and contingency list, user stories, record of the meetings and log of average estimation deviation.
 
-
-
-
-
-
-
-
-
+***
 [Here](https://help.github.com/categories/writing-on-github), a link about formatting this wiki page! 
 
 ### Index
