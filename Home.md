@@ -1,4 +1,4 @@
-# StarCraft Survival
+# StarCraft: Last Hope
 
 ![StarCraft_Intro](http://i.imgur.com/34plJIx.png)
 
