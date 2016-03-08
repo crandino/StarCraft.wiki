@@ -37,7 +37,7 @@ About the survival mode, some features has been proposed:
 
 The documentation tasks have been distributed as:
 * @crandino: Welcome page, general anaylisis, assitance to @N4bi on its QA Plan, GDD and record of the meetings.
-* @weprikjm and @AleixBV: Tech Docuemnt
+* @weprikjm and @AleixBV: Tech Document
 * @AGM16 and @RogerOlasz: Audio and art bibles.
 * @rohomedesriu: UI document
 * @mickifricki: Production plan document and control and supervise the table with estimated and real hours of work.
