@@ -12,6 +12,9 @@ On this section, a log of the different meetings during all the development of t
 
 ***
 #### Meeting nº 1 (01/03/2016)
+ 
+* Members present: 8 out of 8
+
 **Purposes**
 
 On that first meeting, we have talked about the survival mode that are going to implement. The basic idea was to explore new features that could be included on the game, at the same time that each member of the team has assessed the different proposals.
@@ -42,4 +45,33 @@ The documentation tasks have been distributed as:
 
 ***
 
+#### Meeting nº 2 (08/03/2016)
+
+* Members present: 8 out of 8
+
+**Purposes**
+
+The aim of this second meeting was to check all the progress made on the documents so far and distribute the remaining points of the GDD between the team members.
+
+Additionally, some changes related to the design have been introduced. 
+
+**Outcomes**
+
+* Documents are being developed at a reasonable path according to the schedule. 
+
+Design changes:
+
+* Gathering of materials will not be present on our game. The player will get some resources with each wave cleared.
+* During the time between waves, called "Preparation Time", building and creating units takes no time at all. During waves, though, it does.
+
+Distribution of GDD remaining points:
+
+* Narrative structure: @mickifricki
+* Description of all Units present in our mod: @AGM16
+* Descrition of all buildings present in our mod: 
+* Controls: 
+* Game Objective, how do waves work? All bomb-related gameplay: 
+
+***  
+ 
 ### Log of average devitation
