@@ -23,12 +23,12 @@ Vertical alignment
 ´´´
 Indendation: Allman style
 
-for(init; condition; increment)
 
+´´´
+for(init; condition; increment)
 {
 	
 }
-
 ´´´
 
 
