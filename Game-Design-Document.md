@@ -10,7 +10,7 @@ http://wiki.teamliquid.net/starcraft/Portal:Beginners
 ![](C:\Users\PC1\Desktop\Starcraft_Project\Terran\Marine\Cuadricula_propiedades_Unidad.jpg)Characters & Enemies
         Introduction:
 #####Terran
-         ######Ground Units:
+######Ground Units:
            a)Marine:
 
             Properties: 
