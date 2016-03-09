@@ -7,6 +7,16 @@ http://wiki.teamliquid.net/starcraft/Portal:Beginners
 ### Narrative Structure
 ### Gameplay features
 ### Units
+    Characters & Enemies
+        Introduction:
+      ##Terran
+         #Ground Units:
+           a)Marine:
+
+            Properties: 
+
+                 
+
 ### Buildings
 
 ### Map
