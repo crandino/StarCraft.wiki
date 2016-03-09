@@ -7,9 +7,9 @@ http://wiki.teamliquid.net/starcraft/Portal:Beginners
 ### Narrative Structure
 ### Gameplay features
 ### Units
-    Characters & Enemies
+![](C:\Users\PC1\Desktop\Starcraft_Project\Terran\Marine\Cuadricula_propiedades_Unidad.jpg)Characters & Enemies
         Introduction:
-####Terran
+#####Terran
          #####Ground Units:
            a)Marine:
 
