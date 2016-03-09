@@ -9,9 +9,9 @@
 The meaning of this is:
 * First number is the release number.
 * Second number is for major updates
- * _I.e. When the fog of war is implemented_ 
+ * _e.g. When the fog of war is implemented_ 
 * Third number is for minor updates.
- * _I.e. Changes in console module_
+ * _e.g. Changes in console module_
 
 ***
 
@@ -44,7 +44,7 @@ In Starcraft last hope, we have a classification according to the type of bug. W
 * Sound
 * Text
  
-To notify the bugs to the production team, we will use the following table.
+To notify the bugs to the development team, we will use the following table.
 
 ![Repro_case](http://i.imgur.com/jpBwTgt.png) 
 
@@ -86,7 +86,7 @@ In this section we will explain how we will do the tests in the different stages
       With this method of testing, the testers will not be guided by the production team. This is the best method to catch bugs that are unseen by programmers. Many bugs are discovered by the unpredictability and diversity of testers play styles. 
     * _How to do it_
       
-      In Beta stage, the testers will be external players of the production team. The production team can give tips when performing the exploratory testing. I.e.
+      In Beta stage, the testers will be external players of the production team. The production team can give tips when performing the exploratory testing. e.g.
        * Try to "break" the game
        * Unconventional play style
        * Use everything everywhere
