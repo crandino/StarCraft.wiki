@@ -20,15 +20,15 @@
 **Constants:** 	ALL_UPPER_CASE
 
 Vertical alignment
-
+´´´
 Indendation: Allman style
+
 for(init; condition; increment)
+
 {
 	
 }
-
-
-
+´´´
 
 
 
