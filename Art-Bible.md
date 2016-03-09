@@ -18,6 +18,7 @@ The Zerg world represents the planet where Zergs live and reproduce to go out lo
 ![](https://lh5.googleusercontent.com/-JbtLXiKbvtc/Vt_1vxeh3jI/AAAAAAAABHo/nNt6Vh4cfX4/w677-h625-no/Planet_Style.png)
 
 ![](https://lh5.googleusercontent.com/-_KG2pZQv9q8/Vt_3l4OxuZI/AAAAAAAABIY/blh4Kms-PHE/w588-h822-no/Game_Style.png)
+
 _Fig. 1,2 Images with the representation and look with feelings we want to transmit to the players._
 
 ### Loading Screens
