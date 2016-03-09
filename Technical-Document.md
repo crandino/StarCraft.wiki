@@ -35,9 +35,15 @@ for(init; condition; increment)
 
 
 
-Performance Utility
+###Performance Utility
 
-We are going to use Brofiler as a tool for 
+**Brofiler
+
+We are going to use brofiler as a tool to measure the performance of our methods, game loops, pathfinding and pretty much everything.
+
+*The policy will be that the code guys along with the QA are going to use such tool to speed the performance of our game.
+
+https://github.com/bombomby/brofiler/wiki 
 
 UML
 
