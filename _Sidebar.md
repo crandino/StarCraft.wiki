@@ -1,4 +1,3 @@
-***
 ####[HOME](https://github.com/crandino/StarCraft/wiki)
 ***
 ###[History of StarCraft](https://github.com/crandino/StarCraft/wiki/History-of-Starcraft)
