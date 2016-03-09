@@ -13,7 +13,8 @@ http://wiki.teamliquid.net/starcraft/Portal:Beginners
       a)Marine:
             Properties: 
 
-![StarCraft_Intro](C:\Users\PC1\Desktop\Starcraft_Project\Terran\Marine\Cuadricula_propiedades_Unidad.jpg)Characters & Enemies                 
+![StarCraft_Intro](C:\Users\PC1\Desktop\Starcraft_Project\Terran\Marine\Cuadricula_propiedades_Unidad.jpg)
+Characters & Enemies                 
 
 ### Buildings
 
