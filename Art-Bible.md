@@ -13,5 +13,5 @@ Every location in the world is viewed through the isomètric view in a typical R
 The story take place on korhal planet. It’s a serie of rolling hills with short grass, and occasionally some little mountains where the characters will be able to go on. Likewise it will have some rock zones where the terrain will be more darker. Near the Terran base will be some little lakes with a liquid with a blue clear color.
 The game takes place at night and the core mechanic relies on natural darkness from this alien planet. As such, the setting depends on being able to survive in this dark world with a fog of war.
 
-#### Korhal planet
+##### Korhal planet
 The Zerg world represents the planet where Zergs live and reproduce to go out looking for a new planets to conquer.
