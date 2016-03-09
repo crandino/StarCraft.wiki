@@ -7,7 +7,7 @@ http://wiki.teamliquid.net/starcraft/Portal:Beginners
 ### Narrative Structure
 ### Gameplay features
 ### Units
-        Introduction:
+Introduction:
 #####Terran
 ######Ground Units:
 
