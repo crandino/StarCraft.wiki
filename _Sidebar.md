@@ -1,0 +1,1 @@
+[HOME](https://github.com/crandino/StarCraft/wiki)
