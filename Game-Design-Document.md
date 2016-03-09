@@ -12,7 +12,7 @@ http://wiki.teamliquid.net/starcraft/Portal:Beginners
 ######Ground Units:
       a)Marine:
             Properties: 
-           ![Marines](https://drive.google.com/file/d/0B4vM2pKI6CPBRmNRdGczNTFjNmc/view)
+            ![](https://photos.google.com/photo/AF1QipPz1k-RuNE-vAraSh9O9ucsQoHeKPyrHgUzKgzW)
 
 ### Buildings
 
