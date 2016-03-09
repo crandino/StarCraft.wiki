@@ -9,8 +9,8 @@ http://wiki.teamliquid.net/starcraft/Portal:Beginners
 ### Units
     Characters & Enemies
         Introduction:
-      ##Terran
-         #Ground Units:
+      ####Terran
+         #####Ground Units:
            a)Marine:
 
             Properties: 
