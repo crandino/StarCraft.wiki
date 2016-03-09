@@ -16,3 +16,5 @@ The game takes place at night and the core mechanic relies on natural darkness f
 ##### Korhal planet
 The Zerg world represents the planet where Zergs live and reproduce to go out looking for a new planets to conquer.
 ![](https://lh5.googleusercontent.com/-JbtLXiKbvtc/Vt_1vxeh3jI/AAAAAAAABHo/nNt6Vh4cfX4/w677-h625-no/Planet_Style.png)
+
+![](https://lh5.googleusercontent.com/-_KG2pZQv9q8/Vt_3l4OxuZI/AAAAAAAABIY/blh4Kms-PHE/w588-h822-no/Game_Style.png)
