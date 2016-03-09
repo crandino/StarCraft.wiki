@@ -1,4 +1,3 @@
-#QA Plan
 
 ###Stabilization procedure
 #####How stabilization will happen in Starcraft Last Hope
