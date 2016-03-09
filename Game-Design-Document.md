@@ -10,9 +10,7 @@ http://wiki.teamliquid.net/starcraft/Portal:Beginners
         Introduction:
 #####Terran
 ######Ground Units:
-      a)Marine:
-            Properties: 
-            ![](http://i.imgur.com/34plJIx.png)
+
 
 ### Buildings
 
