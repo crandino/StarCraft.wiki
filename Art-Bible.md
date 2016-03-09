@@ -18,3 +18,24 @@ The Zerg world represents the planet where Zergs live and reproduce to go out lo
 ![](https://lh5.googleusercontent.com/-JbtLXiKbvtc/Vt_1vxeh3jI/AAAAAAAABHo/nNt6Vh4cfX4/w677-h625-no/Planet_Style.png)
 
 ![](https://lh5.googleusercontent.com/-_KG2pZQv9q8/Vt_3l4OxuZI/AAAAAAAABIY/blh4Kms-PHE/w588-h822-no/Game_Style.png)
+_Fig. 1,2 Images with the representation and look with feelings we want to transmit to the players._
+
+### Loading Screens
+The loading screen are 2D still images that are displayed as our level load. The scene it depict should be drawn in the cross-section style that shows some of content as it appears in the Zerg planet and rest as it appears to the characters in this planet.
+Unfortunately, these screens were not included in the final submission due to limited art resources. The following descriptions are samples of what the images would look like if implemented.
+
+##### Level 1
+
+-----------------------------------------------Building------------------------------------------------------------------
+
+### Heads Up Display
+##### Gameplay Screen (HUD)
+During gameplay, information about the management of the Terran base is displayed around the screen.
+
+(Image)
+
+The windows contain the following information:
+* a
+* b
+* c
+
