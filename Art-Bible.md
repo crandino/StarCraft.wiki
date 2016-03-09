@@ -1,17 +1,17 @@
-# Art Bible
+## Art Bible
 
 This document describes the visual look and feel for the game Starcraft Survival. It explains the game’s overall art style as well as providing descriptions, concept art and screenshots for all of the heads up displays, character models, in-game assets and terrain.
 
-## Art Style
+### Art Style
 The world style of our game is made from the original starcraft tiles, it means we took tiles sprites from the some worlds of Starcraft 1. The overall feel should leave the player with a sense of universe and space fright where they can imagine an hypothetical 2D planet. The game take place in the Korhal planet.
 In this planet will succeed the battle of times for the survival of Terran race versus Zerg. Therefore, the style of the darkness world should convey feelings of an epic battle with some Terran and Zerg ruins. In this world will exist the base of Terran race that must be the last of this race, so it means the last hope. 
 Basically, this world will be dark and a futuristic style. The experience induces being the last squad or campaign in this futuristic and imaginary world lost in the universe.
 
-## Setting
+### Setting
 
 Every location in the world is viewed through the isomètric view in a typical RTS war map. All the map is designed to give the player the feeling of a real different planet on another galaxy.
 The story take place on korhal planet. It’s a serie of rolling hills with short grass, and occasionally some little mountains where the characters will be able to go on. Likewise it will have some rock zones where the terrain will be more darker. Near the Terran base will be some little lakes with a liquid with a blue clear color.
 The game takes place at night and the core mechanic relies on natural darkness from this alien planet. As such, the setting depends on being able to survive in this dark world with a fog of war.
 
-         ### Korhal planet
-             The Zerg world represents the planet where Zergs live and reproduce to go out looking for a new planets to conquer.
+#### Korhal planet
+The Zerg world represents the planet where Zergs live and reproduce to go out looking for a new planets to conquer.
