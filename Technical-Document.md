@@ -7,12 +7,16 @@
 
 
  
-###Code Style### 
+###Code Style
 
 **Files:** 	UpperCamelCase
+
 **Classes:** 	UpperCamelCase
+
 **Methods:** 	lowerCamelCase
+
 **Variables:**	lowercase_separated_by_underscores
+
 **Constants:** 	ALL_UPPER_CASE
 
 Vertical alignment
