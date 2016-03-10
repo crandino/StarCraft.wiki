@@ -58,7 +58,8 @@ In this section we will explain how we will do the tests in the different stages
 
    The tests will be directed testing(test cases) and their duration will be around 15 minutes. Directed testing is done when the development team has specific areas or features of the game that they want the testers to focus on. In order to achieve that, in pre-production stage, the member of the team doing the tests will be the QA lead. The goal of this test is to complete each action that is requested by the development team.
 In the following chart, we will determine how the process in pre-production stage will be done.
-    **[LINK](http://i.imgur.com/y9eF2W5.png)**
+    
+  **[LINK](http://i.imgur.com/y9eF2W5.png)**
 
 ![pre_flow](http://i.imgur.com/y9eF2W5.png)
  
@@ -80,9 +81,9 @@ In the following chart, we will determine how the process in Alpha stage will be
  * Minimize actions
  * Maximize actions
 
-This is the flow chart of the process in Beta stage.
+  This is the flow chart of the process in Beta stage.
        
- **[LINK](http://i.imgur.com/XHiPn4s.png)**
+   **[LINK](http://i.imgur.com/XHiPn4s.png)**
 ![beta_flow](http://i.imgur.com/XHiPn4s.png)
 
 
