@@ -14,8 +14,7 @@ Introduction:
 The marine is the most versatile tier 1 unit in the game. Compared to the zealot and the zergling, the marine is medium cost, is the only one with a ranged attack, and can even hit both ground and air units. They do normal damage, making them useful against all types of armor, and are even more effective in large numbers. Stimpacks further increases their effectiveness by greatly increasing their movement speed and reducing their cooldown to almost nothing, at the cost of 10 hit points, enabling marines able to dish out a surprisingly large amount of damage before being killed.
 
 Properties:
-![marines](http://i.imgur.com/3DjPKUs.jpg)
-
+![Marines_2](http://i.imgur.com/CrEmnbQ.jpg)
 
 ######Firebat
 Firebats are "armored assault troopers" and are often attached to provide support for marine squads.They are typically armed with dual arm-mounted flame throwers and wear heat-resistant fireproof armor similar to those used by marines, although heavier.
