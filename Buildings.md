@@ -28,9 +28,9 @@ A command center can build a ComSat station or nuclear silo add on. It can only 
 
 | Function  |            | 
 | :------------- |:-------------| 
-| Add-ons      | * ComSat station * Nuclear silo |
+| Add-ons      | ComSat station and Nuclear silo |
 | Produces     | SCV (Builder Unit) |
-| Allows     | * Barrakcs * Engineering bay |
+| Allows     | Barrakcs and Engineering bay |
 
 
 
