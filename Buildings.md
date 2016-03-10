@@ -16,7 +16,7 @@ A command center can build a ComSat station or nuclear silo add on. It can only 
 
 | Production  |            | 
 | :------------- |:-------------| 
-| Minerals     | 400 ![Minerals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png)|
+| Minerals     | 400 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png)|
 | Supply     | Provides 10 ![Supply](https://lh4.googleusercontent.com/-vu8NZoFYvuw/VuGxvKccevI/AAAAAAAABMQ/2Oy9gacFIn4/s14-no/Supply_Terran_SC1.png)|
 | Building time      | 120 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
 | Produced from     | SCV (Builder Unit) |
@@ -38,3 +38,16 @@ A command center can build a ComSat station or nuclear silo add on. It can only 
 ###### Lift Off
 ![Lift Off](https://lh6.googleusercontent.com/-E_roo7YvToA/VuGvKNwUZII/AAAAAAAABLA/c-mlXdWC7LM/s30-no/LiftOff_Icon_SC1.PNG)
 This structure can lift off, enabling it to fly. It cannot produce units or conduct research while in flight, and must leave add-ons behind.
+
+###### Build ComSat Station
+![ComSat Station](https://lh6.googleusercontent.com/-qsUFmy-2o-w/VuG3uvzoqbI/AAAAAAAABOA/coAliRhSjx4/s30-no/Comsat_Station_SC1_icon.png)
+The command center can add a ComSat station to itself, giving the terran player the ability to use scanner sweep. This prevents the command center from building a nuclear silo.
+
+| Usage  |            | 
+| :------------- |:-------------| 
+| Hotkey     | C |
+| Cost     | 50 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 50 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 40 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+
+| Acquisition  |            | 
+| :------------- |:-------------| 
+| Requiered     | Academy |
