@@ -17,7 +17,7 @@ _e.g. Changes in console module_
 ***
 
 ###Bug Classification
-In Starcraft: Last Hope we'll classify the bugs by priority. When the priority is determined, bugs will be classified by types. The priority will be   
+In Starcraft: Last Hope we'll classify the bugs by priority. When the priority is determined, bugs will be classified by types. The priority order will be the following:  
 * **Critical bug**
  
   Bug that prevent continued gameplay or progression. Examples of this kind of bug can be the following:
