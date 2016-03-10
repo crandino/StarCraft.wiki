@@ -8,7 +8,7 @@ In this document you are going to find the following: The Code style, the perfor
 
 Technical document for Starcraft Last Hope. Read carefully and come back any time you need to keep sure you are following the guidelines.
 
-
+--------------------------------------------------------------------------------------------------------------------------
 
 ###Code Style
 
@@ -59,7 +59,7 @@ for(init; condition; increment)
 	
 }
 ```
-
+--------------------------------------------------------------------------------------------------------------------------
 
 
 
@@ -77,7 +77,7 @@ We are going to use brofiler as a tool to measure the performance of our methods
 [Brofiler Tutorial](https://github.com/bombomby/brofiler/wiki )
 
 
-
+--------------------------------------------------------------------------------------------------------------------------
 
 ![](http://www.uml.org/images/logos/UML-Logo.jpg)
 
