@@ -29,14 +29,30 @@ The attribution of numerical scales to risks at this point can be helpful in ord
 
 One way of removing the 'averaging out' effect is to increase the relative weight afforded to high impact risks. The numeric value assigned to a risk doubles as you move higher up the impact scale. Let's check this on a table:
 
-|     |  Scale     |  Probability                 | Impact                                      |     |
-| --- | ---------- | ---------------------------- | ------------------------------------------- | --- |
-|  1  |  Very Low  | Unlikely to occur            | Negligible Impact                           |     |
-|  2  |  Low       | May occur occasionally	  | Minor impact on time, cost or quality       |     |
-|  3  |  Medium    | Is as likely as not to occur | Notable impact on time, cost or quality     |     |
-|  4  |  High      | Is likely to occur           | Substantial impact on time, cost or quality |     |
-|  5  |  Very High | Is almost certain to occur   | Threatens the success of the project        |     |
+|             |           |   | Impact   |     |        |      |           |
+|-------------|:---------:|--:|----------|-----|--------|------|-----------|
+|             |           |   | Very Low | Low | Medium | High | Very High |
+|             |           |   |     1    |  2  |    3   |   4  |     5     |
+|             |  Very Low | 1 |     1    |  2  |    4   |   8  |     16    |
+|             |       Low | 2 |     2    |  4  |    8   |  16  |     32    |
+| Probability |    Medium | 3 |     3    |  6  |   12   |  24  |     48    |
+|             |      High | 4 |     4    |  8  |   16   |  32  |     64    |
+|             | Very High | 5 |     5    |  10 |   20   |  40  |     80    |
 
+So, form here on, we will evaluate each of the risks found and organise them according to the numeric value they have on this table. The most critical ones will have priority over the minor ones.
+
+(pendiente crear tabla con estos puntos)
+Risks
+Malfunctioning of equipment (a.k.a. my PC is broken). -> Low Probability Medium Impact 8
+Misunderstanding or being unable to use key tools.    -> Very Low Probability High Impact 4     
+Loss of key data                                      -> Low Probability Very High Impact 32
+Being unable to properly create an optimal pathfinding-> Low Probability Very High Impact 32 
+Memory Leaks (FPS drop below 60)                      -> Medium Probability Very High Impact 48
+Map Logic messed up                                   -> Low Probability Medium Impact 8
+Balancing the game gets harder than expected          -> High Probability Low Impact 8
+ 
+
+ 
 ### User Stories
 
 ### Record of the meetings
