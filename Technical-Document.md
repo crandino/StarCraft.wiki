@@ -85,6 +85,6 @@ We are going to use brofiler as a tool to measure the performance of our methods
 
 [LINK](https://github.com/crandino/StarCraft/wiki/UML)
 
-![](http://imgur.com/czFyQFc)
+![](http://www.uml.org/images/logos/UML-Logo.jpg)
 
 
