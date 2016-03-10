@@ -20,7 +20,7 @@ FooFile.txt
 
 *Classes:*     UpperCamelCase
 ```
-type FooFile()
+type FooClass()
 {
 
 
@@ -42,21 +42,19 @@ const corrected depending if it applies. (not changing the internal state of the
 *Variables:*	lowercase_separated_by_underscores
 
 ```
-type FooMethod()
-{
-
-
-};
+this_is_a_variable_gnom_gnom;
 ```
-**Constants:** 	ALL_UPPER_CASE
+*Constants:* 	ALL_UPPER_CASE
 
-Vertical alignment
+```
+#THIS_IS_A_CONSTANT_YEH_YEH
+```
 
-**Indendation:** Allman style
+
+*Indendation:* Allman style
 
 ```
 for(init; condition; increment)
-
 {
 	
 }
