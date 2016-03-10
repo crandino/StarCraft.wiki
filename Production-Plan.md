@@ -25,6 +25,18 @@ Now, we will give each level of impact/probability a numerical number.
 |  4  |  High      | Is likely to occur           | Substantial impact on time, cost or quality |
 |  5  |  Very High | Is almost certain to occur   | Threatens the success of the project        |
 
+The attribution of numerical scales to risks at this point can be helpful in order to prioritise more precisely their relative seriousness. One way of achieving this is by multiplying a risks probability score by its impact score. However, the drawback to this approach is that it does not take into account the relative potential seriousness of probability and impact. A risk with a high probability of occurring but that has a low impact on the project could obtain the same severity score as a risk that is unlikely to occur but if it did could ultimately threaten the success of the project.
+
+One way of removing the 'averaging out' effect is to increase the relative weight afforded to high impact risks. The numeric value assigned to a risk doubles as you move higher up the impact scale. Let's check this on a table:
+
+|     |  Scale     |  Probability                 | Impact                                      |     |
+| --- | ---------- | ---------------------------- | ------------------------------------------- | --- |
+|  1  |  Very Low  | Unlikely to occur            | Negligible Impact                           |     |
+|  2  |  Low       | May occur occasionally	  | Minor impact on time, cost or quality       |     |
+|  3  |  Medium    | Is as likely as not to occur | Notable impact on time, cost or quality     |     |
+|  4  |  High      | Is likely to occur           | Substantial impact on time, cost or quality |     |
+|  5  |  Very High | Is almost certain to occur   | Threatens the success of the project        |     |
+
 ### User Stories
 
 ### Record of the meetings
