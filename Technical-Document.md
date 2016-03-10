@@ -2,22 +2,52 @@
 
 ###Introduction###
 
+Welcome to the technical document for our latest game Starcraft Last Hope.
+
+In this document you are going to find the following: The Code style, the performance profiler tool, the branching, the UML, and so on.. (Aleix acaba aquesta part).
+
 Technical document for Starcraft Last Hope. Read carefully and come back any time you need to keep sure you are following the guidelines.
 
 
 
-
- 
 ###Code Style
 
-**Files:** 	UpperCamelCase
+*Files:* 	
+```
+FooFile.txt
 
-**Classes:** 	UpperCamelCase
+```
 
-**Methods:** 	lowerCamelCase
+*Classes:*     UpperCamelCase
+```
+type FooFile()
+{
 
-**Variables:**	lowercase_separated_by_underscores
 
+};
+```
+
+*Methods:*
+```
+type FooMethod()
+{
+
+
+};
+```
+ 	
+const corrected depending if it applies. (not changing the internal state of the class)
+
+
+*Variables:*	lowercase_separated_by_underscores
+
+```
+type FooMethod()
+{
+
+
+};
+```
 **Constants:** 	ALL_UPPER_CASE
 
 Vertical alignment
