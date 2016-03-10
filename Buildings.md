@@ -3,7 +3,7 @@
 #### Command Center
 
 ![Command Center](https://lh4.googleusercontent.com/-fbrijKN8dWU/VuGt5h_PMrI/AAAAAAAABJ8/eUypqJq-WxM/w128-h102-no/CommandCenter_SC1_Game1.png)
-----------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------
 
 The command center is the most durable base building without upgrading and can lift off, allowing it to fly into better positions. Like all other terran buildings, the terran command center will literally burn to the ground when lower than about 35% HP. Another dangerous weakness is the fact that command centers are able to be infested by zerg queens, resulting in an infested command center which creates explosive infested terrans.
 A command center can build a ComSat station or nuclear silo add on. It can only use one at a time but can switch back and forth between them.
@@ -70,6 +70,6 @@ The command center can add a nuclear silo to itself, giving ghosts the ability t
 
 ![Barracks](https://lh6.googleusercontent.com/--n_331h4IPk/VuG86f6J3dI/AAAAAAAABPU/38ARvJHj1uQ/w126-h111-no/Barracks_SC1_Game1.png)
 
-----------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------
 
 The barracks is one of the most essential buildings, producing 'first-tier' units. Without other buildings, the barracks can only produce marines for 50 minerals apiece. With the academy building, the firebat can be produced for 50 minerals and 25 gas. With an academy and a science facility building with an attached covert ops add-on, the ghost can be trained for 25 minerals and 75 gas. If playing the StarCraft: Brood War expansion pack, the medic is produced here at the same cost for a firebat, and same requirements (barracks and academy). The barracks itself requires 150 minerals to be built.
