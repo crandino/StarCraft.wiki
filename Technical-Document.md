@@ -36,7 +36,7 @@ type FooMethod()
 };
 ```
  	
-const corrected depending if it applies. (not changing the internal state of the class)
+**const corrected** depending if it applies. (not changing the internal state of the class)
 
 
 *Variables:*	lowercase_separated_by_underscores
