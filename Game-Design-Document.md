@@ -46,6 +46,7 @@ Introduction:
 ### Buildings
 
 ### Map
+**_NOTE: THE MAP CAN CHANGE DURING THE DEVELOPMENT_**
 #####Map specifications
 Map dimensions: 192x192
 
