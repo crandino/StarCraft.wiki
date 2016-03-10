@@ -40,3 +40,42 @@ The windows contain the following information:
 * b
 * c
 
+###                             Characters & Enemies
+####Introduction:
+######Terran
+Ground Units:
+     
+     a)Marine:  
+
+     b)Firebat:
+
+     c)Medic:
+
+     d)Ghost:
+                      
+     e)Tank:
+                        
+     f)Goliath:      
+
+Aerial Units:
+    
+     a)Valkyrie:
+
+     b)Wraith:
+
+Zerg
+Ground Units:
+
+     a)Zerling
+
+     b)Hydra
+
+     c)Lurker
+
+     d)Ultralisk
+
+Aerial Units: 
+           
+     e)Mutalisk
+
+###Game Objects & Buildings
