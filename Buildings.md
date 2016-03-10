@@ -10,7 +10,7 @@ A command center can build a ComSat station or nuclear silo add on. It can only 
 
 ##### About
 | Structure  |            | 
-| :-------------: |:-------------:| 
+| :-------------: |:-------------| 
 | Race      | Terran |
 | Role      | Foundation Building |
 
