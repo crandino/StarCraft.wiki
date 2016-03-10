@@ -11,7 +11,7 @@ Introduction:
 #####Terran
 #####Ground Units:
 ######Marines
-The marine is the most versatile tier 1 unit in the game. Compared to the zealot and the zergling, the marine is medium cost, is the only one with a ranged attack, and can even hit both ground and air units. They do normal damage, making them useful against all types of armor, and are even more effective in large numbers. Stimpacks further increases their effectiveness by greatly increasing their movement speed and reducing their cooldown to almost nothing, at the cost of 10 hit points, enabling marines able to dish out a surprisingly large amount of damage before being killed.
+The marine is the most versatile tier 1 unit in the game. Compared to the zealot and the zergling, the marine is medium cost, it is the only one with a ranged attack, and can even hit both ground and air units. They do normal damage, making them useful against all types of armor, and are even more effective in large numbers. Steampacks further increase their effectiveness by greatly increasing their movement speed and reducing their cooldown to almost nothing, at the cost of 10 hit points, enabling marines able to dish out a surprisingly large amount of damage before being killed.
 
 Properties:
 ![Marines](http://i.imgur.com/M00GWlg.jpg)
