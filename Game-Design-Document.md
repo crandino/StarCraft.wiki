@@ -22,20 +22,20 @@ Firebats are "armored assault troopers" and are often attached to provide suppor
 The firebat's attack is optimized against groups of small-sized units, as it deals concussive splash damage. Also, they are most useful in the early game, as all of the base units for the three races are small. Supported by medics, firebats can stand up to zealots despite the large difference in health between them. With stims and medics, firebats can easily defeat swarms of zerglings. Unlike marines, firebats cannot attack air targets.
 
 Properties:
-![Firebat](http://i.imgur.com/2XQEgub.jpg)
+![Firebat](http://i.imgur.com/PiUIzKy.jpg)
 
 
 ######Medic
 Marines and firebats may make more liberal use of stimpacks when supported by medics; the increased firepower may be sustained so long as the medics have energy remaining to heal. Medics may also heal protoss and zerg biological units. 
 
 Properties:
-![Medic](http://i.imgur.com/bJ4abuV.jpg)
+![Medic](http://i.imgur.com/MIWpDE5.jpg)
 
 ######Ghost
 The ghost is a support unit. Its attack and vitality are unremarkable for its cost. Its weapon deals concussive damage, which makes it ineffective against large units (e.g siege tanks and ultralisks) unless massed, which is usually unfeasible due to its high tech position, cost and build time. Ghosts are a poor choice for large-scale combat due to their expensive cost and fragility to many attacks and spells such as spawn broodling, psionic storm and irradiation. Ghosts are also fairly slow which leaves them vulnerable to units like vultures and mutalisks. Defensively, dark templar make good counters against ghosts, especially when they attempt to use the nuclear missile ability.
 
 Properties:
-![Ghost](http://i.imgur.com/RxpCQs2.jpg)
+![Ghost](http://i.imgur.com/CWb3ULF.jpg)
 
 ######Tank
 In tank mode the siege tank is decent against large ground units and in groups, certainly capable of dealing with medium and small units with ease. Arguably, it's still not as efficient as a group of marines, especially if a force is being moved by dropship (which can carry 2 tanks or 8 marines).
@@ -43,7 +43,7 @@ In tank mode the siege tank is decent against large ground units and in groups, 
 The siege tank is most useful in siege mode, fusing a powerful attack with the longest range of any ground unit in the game. In addition to supporting bunkers and defenses, two or more groups of tanks may advance using bounding overwatch; a group in siege mode covers the other group in tank-mode as they move forward to establish another fire base, from which the second group covers the advance of the first. The tank's siege mode range is greater than its sight range; supporting a tank with spotters is useful.
 
 Properties:
-![Tank](http://i.imgur.com/Qs0xaet.jpg)
+![Tank](http://i.imgur.com/T8rhtEz.jpg)
 
 ######Goliath
 Goliaths are constructed out of neosteel.Their armor renders them quite resilient to fragmentation grenades and even small arms fire, though their cockpits are vulnerable to missiles.Their fronts are protected by a plexishield.Twin speakers are equipped on the walker and it can be equipped with external audio pickups.
@@ -53,7 +53,7 @@ With reverse-jointed legs,the twelve-foot tall goliath features all-terrain mane
 The goliath features a computer-based heavy weapons system.It possesses multi-lock targeting abilities, and its Ares-class locator system allows for increased firing range.It is equally adept at providing both ground level and anti-air support.Goliath armament consists of twin anti-armor 30mm smoothbore autocannons on the arms which fire explosive shells and Hellfire-AA scatter missiles.As such, while goliaths are primarily used against aerial targets, they still pose a great threat to infantry.
 
 Properties:
-![Goliath](http://i.imgur.com/jOnkXz9.jpg)
+![Goliath](http://i.imgur.com/eTGHKS1.jpg)
 
 
 #####Air Units:
@@ -65,14 +65,14 @@ Valkyries are equipped for ship-to-ship combat. To this end, they employ H.A.L.O
 In addition to its combat role, Valkyries also function as aerial transport. Up to thirty individuals can be seated in its rear section, in addition to the craft's pilot and co-pilot. Due to its VTOL abilities, deployment and extraction are carried out quickly and efficiently.The rate of fire overcomes the weakness of the damage type against small- and medium-sized targets. However, since target armor affects each rocket individually, high armor units such as battlecruisers and carriers are particularly resistant to the Valkyrie. Valkyries are best used against tightly packed groups of low armor targets.
 
 Properties:
-![Valkyrie](http://i.imgur.com/QVVIEQO.jpg)
+![Valkyrie](http://i.imgur.com/sVHvO2o.jpg)
 
 ######Wraith
 Wraiths primarily use missiles for their air/space attacks but can also use lasers for air/space targets. Against ground targets however, their lasers lack punch. Their armor provides little protection to the craft.The Wraith is best against large-sized air targets.
 The ground attack and cloak make Wraiths useful for harassing the workers of poorly defended expansions. They're also useful for picking out lone units scouting before the opposition can react.  Wraiths, however, have a weak ground attack, are fairly fragile against most units, and easily damaged. While this is compensated with the cloaking ability, Wraiths are not very massable due to their cost.
 
 Properties:
-![Wraith](http://i.imgur.com/ygCpjRV.jpg)
+![Wraith](http://i.imgur.com/qcsFa3q.jpg)
 
 
 #####Zerg
