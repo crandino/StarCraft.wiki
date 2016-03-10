@@ -48,6 +48,7 @@ To notify the bugs to the development team, we will use the following table.
 
 ![Repro_case](http://i.imgur.com/jpBwTgt.png) 
 
+This table should be accompanied by a screenshot of the bug.
 ***
 ###PlayTesting
 In this section we will explain how we will do the tests in the different stages of Starcraft last hope. All the tests will be done every major update.
@@ -101,4 +102,3 @@ In this section we will explain how we will do the tests in the different stages
 
 
 ***
-
