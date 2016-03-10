@@ -4,3 +4,5 @@
 ***
 ###[Game Design Document](https://github.com/crandino/StarCraft/wiki/Game-Design-Document)
 ***
+###[Technical Document](https://github.com/crandino/StarCraft/wiki/Technical-Document)
+***
