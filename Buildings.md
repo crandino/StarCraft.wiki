@@ -8,6 +8,17 @@
 The command center is the most durable base building without upgrading and can lift off, allowing it to fly into better positions. Like all other terran buildings, the terran command center will literally burn to the ground when lower than about 35% HP. Another dangerous weakness is the fact that command centers are able to be infested by zerg queens, resulting in an infested command center which creates explosive infested terrans.
 A command center can build a ComSat station or nuclear silo add on. It can only use one at a time but can switch back and forth between them.
 
+##### About
+| Structure  |            | 
+| :-------------: |:-------------:| 
+| Race      | Terran |
+| Role      | Foundation Building |
+
+| Production  |            | 
+| :-------------: |:-------------:| 
+| Minerals     | 400 ![Minerals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png)|
+| Supply     | Provides 10 |
+
 ##### Abilities
 ###### Lift Off
 ![Lift Off](https://lh6.googleusercontent.com/-E_roo7YvToA/VuGvKNwUZII/AAAAAAAABLA/c-mlXdWC7LM/s30-no/LiftOff_Icon_SC1.PNG)
