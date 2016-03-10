@@ -51,3 +51,16 @@ The command center can add a ComSat station to itself, giving the terran player 
 | Acquisition  |            | 
 | :------------- |:-------------| 
 | Requiered     | Academy |
+
+###### Build Nuclear Silo
+![Nuclear Silo](https://lh4.googleusercontent.com/-8wtamlOcLes/VuG3ueuoFHI/AAAAAAAABOc/YkuOotc9jd0/s30-no/Nuclear_Silo_SC1_icon.png)
+The command center can add a nuclear silo to itself, giving ghosts the ability to use nuclear strike. This prevents the command center from building a ComSat station.
+
+| Usage  |            | 
+| :------------- |:-------------| 
+| Hotkey     | N |
+| Cost     | 100 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 100 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 80 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+
+| Acquisition  |            | 
+| :------------- |:-------------| 
+| Requiered     | Science facility with attached covert ops |
