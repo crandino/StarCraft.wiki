@@ -15,8 +15,15 @@ Before listing all the risks our project might face, we are going to give a brie
 | Very High     | Requires substantial additional funding | Delay jeopardises viability of project |Project outcomes effectively unusable |
 
 
-We will give each level of impact/probability a numerical number. 
+Now, we will give each level of impact/probability a numerical number. 
 
+|     |  Scale     |  Probability                 | Impact                                      |
+| --- | ---------- | ---------------------------- | ------------------------------------------- |
+|  1  |  Very Low  | Unlikely to occur            | Negligible Impact                           |
+|  2  |  Low       | May occur occasionally	  | Minor impact on time, cost or quality       |
+|  3  |  Medium    | Is as likely as not to occur | Notable impact on time, cost or quality     |
+|  4  |  High      | Is likely to occur           | Substantial impact on time, cost or quality |
+|  5  |  Very High | Is almost certain to occur   | Threatens the success of the project        |
 
 ### User Stories
 
