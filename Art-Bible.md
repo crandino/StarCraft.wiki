@@ -42,22 +42,34 @@ The windows contain the following information:
 * Amount of materials you have.
 
 
-###                             Characters & Enemies
+###                             Characters & Enemies(Part Adri)
 ####Introduction:
+Terrans are basically "Humans". They are also the most divided of the 3 Starcraft races. They are in different factions that are all competing with each other to become the most dominant. Most of the Terrans in Starcraft are descendants of a crashed criminals holding ship. They are also the most mobile of the 3 races and are the best adapters. Terrans use their technology to survive. They are known to use powerful vehicles, body enhancements through drugs or technology integration. Terrans also seem to have telekinetic and or physic abilities, the Protoss seem to have an incredibly more advanced version of this though. The Terrans also build mechanized tools and buildings. They combine all of this to become a powerful force among the other more advanced species. They seem to be the perfect balance between organic and technological power. So, from this text of the Terran race we are going to do the artistic description their units.
+
 ######Terran
 Ground Units:
      
-     a)Marine:  
+a)Marine: 
 
-     b)Firebat:
+Marines are the core infantry unit of the Terran military and always tend to have a stereotypical southern accent.       They are mostly government trained soldiers and militia but some are outlaws and renegades who are forced in serve time in the military instead of in prison. They have heavy (and very bulky) power armor which extends beyond the extremities of their bodies. To compensate with the weight they carry, Marines have special Gravity Boots, that not only allow them to move quickly but also to jump fairly high too.
 
-     c)Medic:
+![Marine_2](http://i.imgur.com/F76v0WY.jpg)
 
-     d)Ghost:
+b)Firebat:
+
+Firebats are heavily armored infantry in the Terran military armed with dual arm-mounted flamethrowers. Like the Marines, Firebats are conscripted from former criminals that have undergone "neural resocialization" and have aggression dampeners implanted. Moreover, Firebats are typically psychotic pyromaniacs though volunteers are not unheard of and, for this reason, they have the color red in their armor.
+
+
+c)Medic:
+
+The Medic is a support unit that has the ability to heal injured allies. So, we think that it would be a good idea that this character was a woman with a white armor to show his fragility, purity and importance in the battlefield and, at the same time, highlighted in some way during the fight.This potentially increases the life span of Marines, Ghosts, and Firebats while in combat. The Medic also carries an A-13 flash grenade launcher that can blind or severely decrease the vision of enemies, as well as a large shield for defense against hostile units. With this property we want to show that even though this character is a woman, she has the power to defense their partners from the enemies and not just cure them. 
+
+d)Ghost:
+
                       
-     e)Tank:
+e)Tank:
                         
-     f)Goliath:      
+f)Goliath:      
 
 Aerial Units:
     
