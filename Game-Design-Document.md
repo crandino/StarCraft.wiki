@@ -62,6 +62,7 @@ Properties:
 ![Lurker](http://i.imgur.com/eWU0w1V.jpg)
 
 ######Ultralisk
+Properties:
 ![Ultralisk](http://i.imgur.com/oJPKLJl.jpg)
 
 #####Ground Units:
