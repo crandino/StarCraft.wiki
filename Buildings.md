@@ -39,7 +39,7 @@ A command center can build a ComSat station or nuclear silo add on. It can only 
 ![Lift Off](https://lh6.googleusercontent.com/-E_roo7YvToA/VuGvKNwUZII/AAAAAAAABLA/c-mlXdWC7LM/s30-no/LiftOff_Icon_SC1.PNG)
 This structure can lift off, enabling it to fly. It cannot produce units or conduct research while in flight, and must leave add-ons behind.
 
-###### Build ComSat Station
+###### Build ComSat Station (This one maybe yes)
 ![ComSat Station](https://lh6.googleusercontent.com/-qsUFmy-2o-w/VuG3uvzoqbI/AAAAAAAABOA/coAliRhSjx4/s30-no/Comsat_Station_SC1_icon.png)
 The command center can add a ComSat station to itself, giving the terran player the ability to use scanner sweep. This prevents the command center from building a nuclear silo.
 
@@ -52,7 +52,7 @@ The command center can add a ComSat station to itself, giving the terran player 
 | :------------- |:-------------| 
 | Requiered     | Academy |
 
-###### Build Nuclear Silo
+###### Build Nuclear Silo (Probably we won't need it)
 ![Nuclear Silo](https://lh4.googleusercontent.com/-8wtamlOcLes/VuG3ueuoFHI/AAAAAAAABOc/YkuOotc9jd0/s30-no/Nuclear_Silo_SC1_icon.png)
 The command center can add a nuclear silo to itself, giving ghosts the ability to use nuclear strike. This prevents the command center from building a ComSat station.
 
