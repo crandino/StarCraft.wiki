@@ -4,13 +4,18 @@
 
 ### Risk and Contingency List
 
-Before listing all the risks our project might face, we are going to give a brief explanation in how they're going to be organised, taking in account their probability to occur and their impact to the game. We will give each level of impact/probability a numerical number. 
+Before listing all the risks our project might face, we are going to give a brief explanation in how they're going to be organised, taking in account their probability to occur and their impact to the game. First, we will see the meaning of each level acording to the cost of the project,the time it will take to develop and the quality of the final product.
 
-| Impact        | Cost          | Time          | Quality       |
-| ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Impact        | Cost                                    | Time                                   | Quality       |
+| ------------- | --------------------------------------- | -------------------------------------- | ------------- |
+| Very Low      | Can be met with current funding         | Slight slippage of internal targets    | Slight reduction in quality with no overall impact on usability/standards |
+| Low           | Requires some additional funding        | Slight slippage against key milestones or published targets	  |Failure to include fancy elements promised to stakeholders |
+| Medium        | Requires additional funding             | Delay affects key stake-holders        | Significant elements of scope or functionality will be unavailable |
+| High          | Requires significant additional funding |Failure to meet key deadlines           |Failure to meet the needs of a large proportion of stakeholders |
+| Very High     | Requires substantial additional funding | Delay jeopardises viability of project |Project outcomes effectively unusable |
+
+
+We will give each level of impact/probability a numerical number. 
 
 
 ### User Stories
