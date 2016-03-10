@@ -15,7 +15,7 @@ A command center can build a ComSat station or nuclear silo add on. It can only 
 | Role      | Foundation Building |
 
 | Production  |            | 
-| :-------------: |-------------:| 
+| :-------------: |:-------------| 
 | Minerals     | 400 ![Minerals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png)|
 | Supply     | Provides 10 ![Supply](https://lh4.googleusercontent.com/-vu8NZoFYvuw/VuGxvKccevI/AAAAAAAABMQ/2Oy9gacFIn4/s14-no/Supply_Terran_SC1.png)|
 | Building time      | 120![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
