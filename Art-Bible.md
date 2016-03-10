@@ -42,7 +42,8 @@ The windows contain the following information:
 * Amount of materials you have.
 
 
-###                             Characters & Enemies(Part Adri)
+###                             Characters & Enemies(Part Adri)(ongoing)
+
 ####Introduction:
 Terrans are basically "Humans". They are also the most divided of the 3 Starcraft races. They are in different factions that are all competing with each other to become the most dominant. Most of the Terrans in Starcraft are descendants of a crashed criminals holding ship. They are also the most mobile of the 3 races and are the best adapters. Terrans use their technology to survive. They are known to use powerful vehicles, body enhancements through drugs or technology integration. Terrans also seem to have telekinetic and or physic abilities, the Protoss seem to have an incredibly more advanced version of this though. The Terrans also build mechanized tools and buildings. They combine all of this to become a powerful force among the other more advanced species. They seem to be the perfect balance between organic and technological power. So, from this text of the Terran race we are going to do the artistic description their units.
 
@@ -64,18 +65,30 @@ c)Medic:
 
 The Medic is a support unit that has the ability to heal injured allies. So, we think that it would be a good idea that this character was a woman with a white armor to show his fragility, purity and importance in the battlefield and, at the same time, highlighted in some way during the fight.This potentially increases the life span of Marines, Ghosts, and Firebats while in combat. The Medic also carries an A-13 flash grenade launcher that can blind or severely decrease the vision of enemies, as well as a large shield for defense against hostile units. With this property we want to show that even though this character is a woman, she has the power to defense their partners from the enemies and not just cure them. 
 
-d)Ghost:
+d)Ghost:(ongoing)
 
+The Ghosts are gifted espionage units. They are adopted by the confederacy at an early age, when they first show signs of physics abilities. They wear state of the art stealth technology which renders them completely invisible in normal conditions. They are equipped with powerful C-10 canister rifles, effective at long range. Ghost have the ability to "lockdown" mechanical units rendering them useless for a temporary amount of time. They can also "paint" a target so as to direct a nuclear warhead to a desired location. 
                       
-e)Tank:
+e)Tank:(ongoing)
+
+The Siege Tank is one of the most powerful units available to the Terrans. It is equipped with two 80mm plasma cannons and a 120mm Shock Cannon. The latter attack is very powerful, but has a short range and requires the unit to enter 'siege mode' before using the attack. The attack deals a large amount of splash damage and is most effective against buildings and ranged units.
+
+The Siege Tank fixes this by mounting a large artillery cannon on treads, allowing both mobility and firepower. The Siege Tank has two modes of operation. In "tank" mode, the Siege Tank uses its twin plasma cannons to support troops. The Siege Tank can raise its hull and reveal a pair of support legs to convert to "Siege Mode", utilizing a much higher caliber artillery cannon. 
                         
-f)Goliath:      
+f)Goliath:(ongoing) 
+
+The Goliath is a combat mech unit equipped with anti-armor auto-annons, as well as an array of anti-air Hellfire missiles.
+It is a twelve foot tall, all-terrain combat walker designed to support marine forces. Originally designed for the Kel-Morian Combine, the blueprints were stolen and the design has become quite popular among the various Terran factions. Armed with twin 30mm autocannons and Hellfire anti-air missiles, the Goliath provides effective support for ground forces.    
 
 Aerial Units:
     
-     a)Valkyrie:
+a)Valkyrie:
 
-     b)Wraith:
+The Valkyrie, an anti-fighter spacecraft, is only able to attack other air units. It is equipped with an array of H.A.L.O. cluster rockets, which cause area-of-effect damage to all air units in its attack radius.
+
+b)Wraith:
+
+The Wraith is the primary offensive air unit available to the Terrans. It is equipped with burst lasers and anti-air Gemini missiles, as well as a cloaking system. Although it can attack both ground and air units, it is most effective against other air units. It is the most used vehicle in space warfare among the different factions. 
 
 Zerg
 Ground Units:
