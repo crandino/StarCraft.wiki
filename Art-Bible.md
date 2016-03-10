@@ -26,19 +26,21 @@ The loading screen are 2D still images that are displayed as our level load. The
 Unfortunately, these screens were not included in the final submission due to limited art resources. The following descriptions are samples of what the images would look like if implemented.
 
 ##### Level 1
-
------------------------------------------------Building------------------------------------------------------------------
+At the moment we don't have any loading frame for our level.
 
 ### Heads Up Display
 ##### Gameplay Screen (HUD)
 During gameplay, information about the management of the Terran base is displayed around the screen.
 
-(Image)
+![](https://lh6.googleusercontent.com/-o4R-pPMDoMs/VuGmCXWiKnI/AAAAAAAABJQ/uqTxzLGi_2E/w500-h375-no/7Kg4nrI.jpg)
 
 The windows contain the following information:
-* a
-* b
-* c
+* Minimap of the terrain with fog of war.
+* A pair of boxes with information about the actual building or unit focused.
+* Skills or uses which you can use with actually focused unit or building.
+* Max. unities capacity and actual amount.
+* Amount of materials you have.
+
 
 ###                             Characters & Enemies
 ####Introduction:
