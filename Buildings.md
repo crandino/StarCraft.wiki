@@ -65,11 +65,11 @@ The command center can add a nuclear silo to itself, giving ghosts the ability t
 | :------------- |:-------------| 
 | Requiered     | Science facility with attached covert ops |
 
+--------------------------------------------------------------------------------------------------------------------------
 
 #### Barracks
 
 ![Barracks](https://lh6.googleusercontent.com/--n_331h4IPk/VuG86f6J3dI/AAAAAAAABPU/38ARvJHj1uQ/w126-h111-no/Barracks_SC1_Game1.png)
-
 --------------------------------------------------------------------------------------------------------------------------
 
 The barracks is one of the most essential buildings, producing 'first-tier' units. Without other buildings, the barracks can only produce marines for 50 minerals apiece. With the academy building, the firebat can be produced for 50 minerals and 25 gas. With an academy and a science facility building with an attached covert ops add-on, the ghost can be trained for 25 minerals and 75 gas. If playing the StarCraft: Brood War expansion pack, the medic is produced here at the same cost for a firebat, and same requirements (barracks and academy). The barracks itself requires 150 minerals to be built.
