@@ -93,16 +93,29 @@ The Wraith is the primary offensive air unit available to the Terrans. It is equ
 ######Zerg
 ######Ground Units:
 
-     a)Zerling
+a)Zerling:
 
-     b)Hydra
+The most numerous of the Zerg units, Zerglings aren't especially powerful, but they more than make up for their individual weakness with vast, overpowering numbers. Their genetic code is so simple that two hatch from each larva, yet they only take up one population space. They can also increase their speed once researched at at the Spawning Pool. The main weakness of the Zerglings is that because they only attack with their claws, they lack any defence whatsoever against aerial units, although they can burrow underground to escape such attackers.Their physiology may have been altered to allow them to have certain mutations and improved combat and agility skills.
 
-     c)Lurker
+They resemble somewhat of a cross between a velociraptor and a locust and are covered in a spiny exoskeleton but is rather thin compared to other Zerg units. They move around by sprinting on a set of powerful hind legs and forelegs (the former of which are webbed to indicate they might have some ability to swim, though they are granted no such feature in the game, and the latter of which are tipped with massive scythe-like claws for both attacking and burrowing underground). A third set of short limbs jut out behind its head and are used to maul its prey along with it sharp teeth and tusks.
 
-     d)Ultralisk
+b)Hydra
+
+The Hydralisk is an evolved form of the Slothien a race controled by the overmind and developed through the Zerg strain. Through this strain they have become increasingly aggressive had have add the muscle structure augmented. The Hydralisk uses its serpentine body to move around, while it uses its big scythe-like arms to climb or propel itself faster or using them to attack close range (a gameplay concept that isn't put into effect until StarCraft II). Otherwise it will attack with its needle spines, which fire out of flaps on the Hydralisk's head and through evolution have become an even more potent defense system. These razor sharp spines can fire deep and its poison may may seep into its prey's wound. However, because of its low range, Hydralisks often prefer to burrow and hide to wait for the enemy to move closer. 
+
+c)Lurker
+
+Hydralisks gained the ability to evolve into Lurkers. While they are completely defenceless on the ground, when burrowed, they are able to shoot super dense spikes through the soil that impale anyone or anything found near that area on the surface. As such, they're perfect for defence, and are often used as "mobile turrets" to push the front line of a battle forward.
+
+d)Ultralisk
+
+The Ultralisk is the most physically powerful unit in the Zerg swarm. They are massive walking tanks, tearing enemy ground units asunder with their massive blade-like tusks with ease. Their biggest weakness is that they have no ranged attack or any defence against air units, apart from retreating.
+
+The Ultralisk was brought into the Zerg Swarm after assimilating creatures known as Brontoliths and twisting their genetic code until evolving a giant monster capable of taking extreme punishment. The end result is the largest, toughest ground unit the Zerg can produce from their hatcheries. The Ultralisk serves as a tank, taking fire for less hardy Zerg and dealing damage with its giant unbreakable claws. Due to its sheer size it is unable to burrow underground and takes a long time to produce. It is also unable to attack aerial targets, making it helpless against flying enemies.
 
 ######Aerial Units: 
            
-     e)Mutalisk
+e)Mutalisk
+The Mutalisk is an evolved form of the mantis screamer species, but after the Overmind controled them and forced them to evolve with the Zerg strain they became a much more dangerous creature. The Mutalisk is an armor-cladded bat-like creature, which flies with its body in a C-shaped position. Its spine is developed such to allow it to fire tiny creatures (glaive wurms) in front of itself while attacking out of its half-tail-half-mouth other extremity. The wurms hit up to 3 targets exploding on each one as they consecutively get smaller with each self-detonation.  They have the ability to morph into two entirely different creatures, the Guardian and the Devourer.
 
 ###Game Objects & Buildings
