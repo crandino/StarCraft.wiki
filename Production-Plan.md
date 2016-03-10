@@ -4,6 +4,13 @@
 
 ### Risk and Contingency List
 
+Before listing all the risks our project might face, we are going to give a brief explanation in how they're going to be organised, taking in account their probability to occur and their impact to the game. We will give each level of impact/probability a numerical number. 
+
+| Impact        | Cost          | Time          | Quality       |
+| ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 
 ### User Stories
