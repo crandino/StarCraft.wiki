@@ -9,6 +9,6 @@ The command center is the most durable base building without upgrading and can l
 A command center can build a ComSat station or nuclear silo add on. It can only use one at a time but can switch back and forth between them.
 
 ##### Abilities
-
-![Lift Off](https://lh6.googleusercontent.com/-E_roo7YvToA/VuGvKNwUZII/AAAAAAAABLA/c-mlXdWC7LM/s30-no/LiftOff_Icon_SC1.PNG)###### Lift Off
+###### Lift Off
+![Lift Off](https://lh6.googleusercontent.com/-E_roo7YvToA/VuGvKNwUZII/AAAAAAAABLA/c-mlXdWC7LM/s30-no/LiftOff_Icon_SC1.PNG)
 This structure can lift off, enabling it to fly. It cannot produce units or conduct research while in flight, and must leave add-ons behind.
