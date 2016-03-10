@@ -27,9 +27,12 @@ Terrain Tiles size: 32x32
 #####Map description
 [IMAGE OF THE MAP-WAVES LAYER]
 
-In this map we defend Terran base in the center of the map. The reason behind this is that we want to keep the map balanced. The base has elevated areas to defend the entrances. Water areas are designed to not allow pass ground units zergs and force them to go through one of the entrances. This base initially has the command center, the comsat scanner and one barrack. The way how the enemy can attack will be by the north, south-east and south-west of the map.
+In this map we defend a Terran base in the center of the map. The reason behind this is that we want it to keep the map balanced. The base has highground areas to defend the entrances. Water sections are designed to not allow zerg units get to the base and force them to go through one of the entrances. Initially the base has a command center, the comsat scanner and one barrack. The way how the enemy can attack will be from the north, south-east and south-west side of the map.
 ######Entrances
 [IMAGE OF THE MAP-ENTRANCES LAYER]
+
+### ----Translated
+
 
 North entry is larger than the other two because we want to enrich the gameplay. The player must elaborate a better strategy to cover this large area of his base. The south- west and south-east area are small entrances to the base that come from mountainous areas of medium size. This areas are smaller because we want areas that the player can elaborate a faster strategy than the used in the north entrance. With the elevated areas, the player can defend this entrances more efficiently.
 ######Bomb spots
