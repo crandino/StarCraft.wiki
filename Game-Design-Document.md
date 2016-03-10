@@ -53,21 +53,21 @@ Terrain Tileset: Jungle world
 
 Terrain Tiles size: 32x32
 
-[IMAGE OF THE MAP]
+![IMAGE OF THE MAP](http://i.imgur.com/vhL9Zcz.jpg)
 
 #####Map description
-[IMAGE OF THE MAP-WAVES LAYER]
+![IMAGE OF THE MAP-WAVES LAYER](http://i.imgur.com/GYYxAx5.jpg)
 
 In this map we defend a Terran base in the center of the map. The reason behind this is that we want it to keep the map balanced. The base has highground areas to defend the entrances. Water sections are designed to not allow zerg units get to the base and force them to go through one of the entrances. Initially the base has a command center, the comsat scanner and one barrack. The way how the enemy can attack will be from the north, south-east and south-west side of the map.
 ######Entrances
-[IMAGE OF THE MAP-ENTRANCES LAYER]
+![IMAGE OF THE MAP-ENTRANCES LAYER](http://i.imgur.com/QqF4tmh.jpg)
 
 ### ----Translated^
 
 
 North entry is larger than the other two because we want to enrich the gameplay. The player must elaborate a better strategy to cover this large area of his base. The south- west and south-east area are small entrances to the base that come from mountainous areas of medium size. This areas are smaller because we want areas that the player can elaborate a faster strategy than the used in the north entrance. With the elevated areas, the player can defend this entrances more efficiently.
 ######Bomb spots
-[IMAGE OF THE MAP-BOMB SPOT LAYER]
+![IMAGE OF THE MAP-BOMB SPOT LAYER](http://i.imgur.com/8y7JHlP.jpg)
 
 There are 16 spots where the bomb can be:
 * 3 in the south-west area
@@ -79,11 +79,11 @@ These spots are on the ends of the map to force the player to explore the area w
 ######Tiles used
 * Jungle Tileset 
 
-  [LINK TO JUNGLE TILESET]
+  **[LINK](http://i.imgur.com/tl8ZoSc.jpg)**
 * Other
  * Terran Flag Beacon
 
-   [IMAGE TERRAN FLAG]
+   ![IMAGE TERRAN FLAG](http://i.imgur.com/w6sEpD4.png)
    
      Sprite size: 96x64
 
