@@ -48,7 +48,7 @@ The windows contain the following information:
 Terrans are basically "Humans". They are also the most divided of the 3 Starcraft races. They are in different factions that are all competing with each other to become the most dominant. Most of the Terrans in Starcraft are descendants of a crashed criminals holding ship. They are also the most mobile of the 3 races and are the best adapters. Terrans use their technology to survive. They are known to use powerful vehicles, body enhancements through drugs or technology integration. Terrans also seem to have telekinetic and or physic abilities, the Protoss seem to have an incredibly more advanced version of this though. The Terrans also build mechanized tools and buildings. They combine all of this to become a powerful force among the other more advanced species. They seem to be the perfect balance between organic and technological power. So, from this text of the Terran race we are going to do the artistic description their units.
 
 ######Terran
-Ground Units:
+######Ground Units:
      
 a)Marine: 
 
@@ -80,7 +80,7 @@ f)Goliath:(ongoing)
 The Goliath is a combat mech unit equipped with anti-armor auto-annons, as well as an array of anti-air Hellfire missiles.
 It is a twelve foot tall, all-terrain combat walker designed to support marine forces. Originally designed for the Kel-Morian Combine, the blueprints were stolen and the design has become quite popular among the various Terran factions. Armed with twin 30mm autocannons and Hellfire anti-air missiles, the Goliath provides effective support for ground forces.    
 
-Aerial Units:
+######Aerial Units:
     
 a)Valkyrie:
 
@@ -90,8 +90,8 @@ b)Wraith:
 
 The Wraith is the primary offensive air unit available to the Terrans. It is equipped with burst lasers and anti-air Gemini missiles, as well as a cloaking system. Although it can attack both ground and air units, it is most effective against other air units. It is the most used vehicle in space warfare among the different factions. 
 
-Zerg
-Ground Units:
+######Zerg
+######Ground Units:
 
      a)Zerling
 
