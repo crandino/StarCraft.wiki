@@ -30,7 +30,7 @@ The attribution of numerical scales to risks at this point can be helpful in ord
 One way of removing the 'averaging out' effect is to increase the relative weight afforded to high impact risks. The numeric value assigned to a risk doubles as you move higher up the impact scale. Let's check this on a table:
 
 |             |           |   | Impact   |     |        |      |           |
-|-------------|:---------:|--:|----------|-----|--------|------|-----------|
+|-------------| ---------:|--:|:--------:|:---:|:------:|:----:|:---------:|
 |             |           |   | Very Low | Low | Medium | High | Very High |
 |             |           |   |     1    |  2  |    3   |   4  |     5     |
 |             |  Very Low | 1 |     1    |  2  |    4   |   8  |     16    |
@@ -39,20 +39,24 @@ One way of removing the 'averaging out' effect is to increase the relative weigh
 |             |      High | 4 |     4    |  8  |   16   |  32  |     64    |
 |             | Very High | 5 |     5    |  10 |   20   |  40  |     80    |
 
-So, form here on, we will evaluate each of the risks found and organise them according to the numeric value they have on this table. The most critical ones will have priority over the minor ones.
-
-(pendiente crear tabla con estos puntos)
-Risks
-Malfunctioning of equipment (a.k.a. my PC is broken). -> Low Probability Medium Impact 8
-Misunderstanding or being unable to use key tools.    -> Very Low Probability High Impact 4     
-Loss of key data                                      -> Low Probability Very High Impact 32
-Being unable to properly create an optimal pathfinding-> Low Probability Very High Impact 32 
-Memory Leaks (FPS drop below 60)                      -> Medium Probability Very High Impact 48
-Map Logic messed up                                   -> Low Probability Medium Impact 8
-Balancing the game gets harder than expected          -> High Probability Low Impact 8
+So, from here on, we will evaluate each of the risks found and organise them according to the numeric value they have on this table. The most critical ones will have priority over the minor ones.
  
+|                          Risk                          | Probability |    Impact   | Numerical Value |
+|:------------------------------------------------------:|:-----------:|:-----------:|:---------------:|
+| Memory Leaks (FPS drop below 60)                       |    Medium   | High Impact |        48       |
+| Being unable to properly create an optimal pathfinding | Low         | Very High   | 32              |
+| Loss of key data                                       | Low         | Very High   | 32              |
+| Enemies AI doesn't work properly                       | High        | High        | 32              |
+| Fog of war doesn't work properly                       | Medium      | High        | 24              |
+| UI not accurately responsive                           | Low         | High        | 16              |
+| Implementing Units more troublesome than expected      | Medium      | Medium      | 12              |
+| Balancing the game gets harder than expected           | High        | Low         | 8               |
+| Map Logic messed up                                    | Low         | Medium      | 8               |
+| Malfunctioning of equipment (a.k.a. my PC is broken)   | Low         | Medium      | 8               |
+| Illnes of a member team                                | Very High   | Very Low    | 5               |
 
- 
+Contingency Plan 
+
 ### User Stories
 
 ### Record of the meetings
