@@ -27,7 +27,7 @@ The command center is the most durable base building without upgrading and can l
 
 | Function  |            | 
 | :------------- |:-------------| 
-| Add-ons      | * ComSat station * Nuclear silo |
+| Add-ons      | * ComSat station |
 | Produces     | SCV (Builder Unit) |
 | Allows     | * Barrakcs * Engineering bay |
 
@@ -59,3 +59,25 @@ The command center can add a ComSat station to itself, giving the terran player 
 --------------------------------------------------------------------------------------------------------------------------
 
 The barracks is one of the most essential buildings, producing 'first-tier' units. Without other buildings, the barracks can only produce marines for 50 minerals apiece. With the academy building, the firebat can be produced for 50 minerals and 25 gas. With an academy and a science facility building with an attached covert ops add-on, the ghost can be trained for 25 minerals and 75 gas. Also in our game mod the medic is produced here at the same cost for a firebat, and same requirements (barracks and academy). The barracks itself requires 150 minerals to be built.
+
+##### About
+| Structure  |            | 
+| :------------- |:-------------| 
+| Race      | Terran |
+| Role      | Infantry production |
+
+| Production  |            | 
+| :------------- |:-------------| 
+| Minerals     | 150 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png)|
+| Building time      | 80 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+| Produced from     | SCV (Builder Unit) |
+
+| Protection  |            | 
+| :------------- |:-------------| 
+| Hit points      | 1000 |
+| Armor     | 1 |
+
+| Function  |            | 
+| :------------- |:-------------| 
+| Produces      | * Marine * Firebat (with academy) * Medic (with academy) * Ghost (with academy and science facility with covert ops add-on)|
+| Allows     | * Academy * Bunker * Factory |
