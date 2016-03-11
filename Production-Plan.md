@@ -63,8 +63,27 @@ So, how are we going to deal with all of this risks to minimize or even get rid 
 
 First, i am going to describe the basic nomenclature and a brief description of the different ways we are going to face the risks. 
 
-* Risk avoidance: Also known as risk removal or risk prevention, risk avoidance involves altering the original plans for the project so that particularly risky elements are removed. Less drastically it could involve altering the activity in such a way that the risk is removed.
-* Risk reduction: Risk reduction or risk mitigation involves the employment of methods that reduce the probability of a risk occurring.
+* Risk avoidance: also known as risk removal or risk prevention, risk avoidance involves altering the original plans for the project so that particularly risky elements are removed. Less drastically it could involve altering the activity in such a way that the risk is removed.
+
+* Risk reduction: risk reduction or risk mitigation involves the employment of methods that reduce the probability of a risk occurring.
+
+* Risk deferral: the impact a risk can have on a project is not constant throughout the life of a project. Risk deferral entails deferring aspects of the project to a date when a risk is less likely to happen.
+
+* Risk retention: inevitably certain risks have to be accepted as a necessary part of the project. 
+
+Having defined these four general categories, let's proceed to organise our risks and detail a contingency plan for each one of them.
+
+Memory Leaks -> Risk Reduction. By regularly using the tool Doctor Memory.
+PathFinding  -> Risk Reduction and Deferral. By avording this risk since the beginning of the project we reduce the   probability of being unable to properly create an optimized pathfinding. 
+Loss of key data -> Risk Reduction and Deferral. By saving copies of the original since the beginning of the project we can prevent major disaters. 
+Enemies AI don't work properly -> Risk Reduction 
+
+
+
+
+
+
+
 ## User Stories
 
 ## Record of the meetings
