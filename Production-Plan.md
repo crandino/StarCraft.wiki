@@ -57,6 +57,10 @@ So, from here on, we will evaluate each of the risks found and organise them acc
 
 Contingency Plan 
 
+So, how are we going to deal with all of this risks to minimize or even get rid of them? The answer is planning risks responses for the most important ones if not all of them. 
+
+First, i am going to describe the  
+
 ### User Stories
 
 ### Record of the meetings
