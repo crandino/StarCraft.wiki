@@ -1,8 +1,10 @@
 # Production Plan
 
-### General Calendar of Work
+## General Calendar of Work
 
-### Risk and Contingency List
+## Risk and Contingency List
+
+### Risk Analysis
 
 Before listing all the risks our project might face, we are going to give a brief explanation in how they're going to be organised, taking in account their probability to occur and their impact to the game. First, we will see the meaning of each level acording to the cost of the project,the time it will take to develop and the quality of the final product.
 
@@ -29,13 +31,13 @@ The attribution of numerical scales to risks at this point can be helpful in ord
 
 One way of removing the 'averaging out' effect is to increase the relative weight afforded to high impact risks. The numeric value assigned to a risk doubles as you move higher up the impact scale. Let's check this on a table:
 
-|             |           |   | Impact   |     |        |      |           |
+|             |           |   |    |     |    Impact    |      |           |
 |-------------| ---------:|--:|:--------:|:---:|:------:|:----:|:---------:|
 |             |           |   | Very Low | Low | Medium | High | Very High |
 |             |           |   |     1    |  2  |    3   |   4  |     5     |
 |             |  Very Low | 1 |     1    |  2  |    4   |   8  |     16    |
 |             |       Low | 2 |     2    |  4  |    8   |  16  |     32    |
-| Probability |    Medium | 3 |     3    |  6  |   12   |  24  |     48    |
+| **Probability** |    Medium | 3 |     3    |  6  |   12   |  24  |     48    |
 |             |      High | 4 |     4    |  8  |   16   |  32  |     64    |
 |             | Very High | 5 |     5    |  10 |   20   |  40  |     80    |
 
@@ -55,15 +57,17 @@ So, from here on, we will evaluate each of the risks found and organise them acc
 | Malfunctioning of equipment (a.k.a. my PC is broken)   | Low         | Medium      | 8               |
 | Illnes of a member team                                | Very High   | Very Low    | 5               |
 
-Contingency Plan 
+### Contingency Plan 
 
 So, how are we going to deal with all of this risks to minimize or even get rid of them? The answer is planning risks responses for the most important ones if not all of them. 
 
-First, i am going to describe the  
+First, i am going to describe the basic nomenclature and a brief description of the different ways we are going to face the risks. 
 
-### User Stories
+* Risk avoidance: Also known as risk removal or risk prevention, risk avoidance involves altering the original plans for the project so that particularly risky elements are removed. Less drastically it could involve altering the activity in such a way that the risk is removed.
+* Risk reduction: Risk reduction or risk mitigation involves the employment of methods that reduce the probability of a risk occurring.
+## User Stories
 
-### Record of the meetings
+## Record of the meetings
 
 On this section, a log of the different meetings during all the development of the game will be recorded.
 
