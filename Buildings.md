@@ -96,7 +96,78 @@ Actually this building have not any abilitie.
 
 The bunker may garrison any four terran infantry units. While inside units may not be harmed by enemy fire although they are still affected by any affects they had prior to entering. Units with ranged attacks may fire out with +2 added to their range. Units may not activate any abilities while inside, although stimmed marines and firebats will still enjoy the benefits of stimpacks if they used the ability right before entering a bunker. If a bunker is destroyed its occupants emerge unharmed. The bunker's fire can not be directed by the player.
 
-While adept at dealing with en masse attacks of weak units, the bunker is vulnerable against heavy ones. Bunkers are effective holding off chokepoints when backed by missile turrets, goliaths and siege tanks. This makes them very deadly against many zerg units and several terran units, but against the protoss, they do little to prevent a large-scale attack from zealots and dragoons, which can take far more punishment compared to most basic ground units. In addition, the bunker's range is outclassed by siege tanks, guardians and occasionally reavers.
+While adept at dealing with en masse attacks of weak units, the bunker is vulnerable against heavy ones. Bunkers are effective holding off chokepoints when backed by missile turrets, goliaths and siege tanks. This makes them very deadly against many zerg units.
 
 In addition, bunkers can provide more damage and receive a lower chance of being hit back when on high ground.
 
+##### About
+| Structure  |            | 
+| :------------- |:-------------| 
+| Race      | Terran |
+| Role      | Infantry support structure |
+| Transport capacity      | 4 |
+
+| Production  |            | 
+| :------------- |:-------------| 
+| Minerals     | 100 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png)|
+| Building time      | 30 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+| Requires    | Barracks |
+| Hotkey    | U |
+
+| Protection  |            | 
+| :------------- |:-------------| 
+| Hit points      | 350 |
+| Armor     | 1 |
+
+##### Abilities
+
+Actually this building have not any abilitie.
+
+--------------------------------------------------------------------------------------------------------------------------
+
+#### Missile Turret
+
+![Missile Turret](https://lh6.googleusercontent.com/-ZS7rz1VyuHs/VuL2IOh7b-I/AAAAAAAABQs/QOn4aSeJ_dc7D-LuJiqRVss4SguhZ_uvw/w45-h54-no/MissileTurret_SC1_Game1.png)
+
+--------------------------------------------------------------------------------------------------------------------------
+
+The missile turret is a detector and has no ground attack. Unlike the photon cannon and spore colony that deal normal damage, missile turrets deal explosive damage making them less effective against small targets like mutalisks.
+
+In the early game, missile turrets are a cheap and effective means of air defense. In the late game their lack of upgrades makes upgraded goliaths more attractive. Upgraded goliaths deal damage faster and, most importantly of all, have the mobility to concentrate against enemy air fleets.
+
+Missile turrets are only a serious threat against a determined air attack if built in clusters. Otherwise their immobility means they can be destroyed piecemeal.
+
+##### About
+| Structure  |            | 
+| :------------- |:-------------| 
+| Race      | Terran |
+| Role      | Anti-air defensive structure |
+| Armament      | Longbolt missiles |
+
+| Properties  |            | 
+| :------------- |:-------------| 
+| Sight range      | 11 |
+| Detection range   | 11 |
+
+
+| Production  |            | 
+| :------------- |:-------------| 
+| Minerals     | 75 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png)|
+| Building time      | 30 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+| Requires    |  Engineering bay |
+
+| Protection  |            | 
+| :------------- |:-------------| 
+| Hit points      | 200 |
+| Armor     | 1 |
+
+| Combat  |            | 
+| :------------- |:-------------| 
+| Air attack     | 20 ![Explosive damage](https://lh3.googleusercontent.com/--_Sw-FZmtZA/VuL3dNQnC7I/AAAAAAAABRQ/eeZOaMFmL2MjXNS6iGBknlkJR6vKaPI0w/s20-no/LongboltMissiles_SC2_DevGame1.jpg) |
+| Cooldown    | 15 |
+| Attack range    | 7 |
+
+##### Abilities
+
+###### Detector
+This unit may detect cloaked and burrowed enemies.
