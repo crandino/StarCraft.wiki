@@ -1,7 +1,7 @@
 # Production Plan
 
 ## General Calendar of Work
-
+Before March 23 Release 0.1 Carpeta del CITM
 ## Risk and Contingency List
 
 ### Risk Analysis
@@ -76,7 +76,8 @@ Having defined these four general categories, let's proceed to organise our risk
 Memory Leaks -> Risk Reduction. By regularly using the tool Doctor Memory.
 PathFinding  -> Risk Reduction and Deferral. By avording this risk since the beginning of the project we reduce the   probability of being unable to properly create an optimized pathfinding. 
 Loss of key data -> Risk Reduction and Deferral. By saving copies of the original since the beginning of the project we can prevent major disaters. 
-Enemies AI don't work properly -> Risk Reduction 
+Enemies AI don't work properly -> Risk Retention. If, by some means, our AI ends working different from what we intended, the best idea would be to hide those differences from the player so they are unnoticed and so the damage is rendered to the minimum. 
+Fog of war -> 
 
 
 
