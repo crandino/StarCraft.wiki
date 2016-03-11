@@ -92,7 +92,7 @@ Actually this building have not any abilitie.
 
 ![Bunker](https://lh3.googleusercontent.com/--PLMygLXynE/VuLzpEOOrfI/AAAAAAAABQE/y9htiPRoOHsqm_-lq9PiErpC9wyeU9low/w96-h64-no/Bunker_SC1_Game1.png)
 
---
+------------------------------------------------------------------------------------------------------------------------
 
 The bunker may garrison any four terran infantry units. While inside units may not be harmed by enemy fire although they are still affected by any affects they had prior to entering. Units with ranged attacks may fire out with +2 added to their range. Units may not activate any abilities while inside, although stimmed marines and firebats will still enjoy the benefits of stimpacks if they used the ability right before entering a bunker. If a bunker is destroyed its occupants emerge unharmed. The bunker's fire can not be directed by the player.
 
@@ -129,7 +129,7 @@ Actually this building have not any abilitie.
 
 ![Missile Turret](https://lh6.googleusercontent.com/-ZS7rz1VyuHs/VuL2IOh7b-I/AAAAAAAABQs/QOn4aSeJ_dc7D-LuJiqRVss4SguhZ_uvw/w45-h54-no/MissileTurret_SC1_Game1.png)
 
---------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------
 
 The missile turret is a detector and has no ground attack. Unlike the photon cannon and spore colony that deal normal damage, missile turrets deal explosive damage making them less effective against small targets like mutalisks.
 
