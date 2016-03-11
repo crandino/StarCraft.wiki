@@ -172,6 +172,8 @@ Missile turrets are only a serious threat against a determined air attack if bui
 ###### Detector
 This unit may detect cloaked and burrowed enemies.
 
+--------------------------------------------------------------------------------------------------------------------------
+
 #### Refinery
 
 ![Refinery](https://lh6.googleusercontent.com/-oNVMX2RXESg/VuL5CfwazyI/AAAAAAAABSA/yTT3fZsot1o4r1SKRlTrbsi01TauVOw4g/w127-h95-no/Refinery_SC1_Game1.png)
