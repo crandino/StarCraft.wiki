@@ -81,3 +81,22 @@ The barracks is one of the most essential buildings, producing 'first-tier' unit
 | :------------- |:-------------| 
 | Produces      | * Marine * Firebat (with academy) * Medic (with academy) * Ghost (with academy and science facility with covert ops add-on)|
 | Allows     | * Academy * Bunker * Factory |
+
+##### Abilities
+
+Actually this building have not any abilitie.
+
+--------------------------------------------------------------------------------------------------------------------------
+
+#### Bunker
+
+![Bunker](https://lh3.googleusercontent.com/--PLMygLXynE/VuLzpEOOrfI/AAAAAAAABQE/y9htiPRoOHsqm_-lq9PiErpC9wyeU9low/w96-h64-no/Bunker_SC1_Game1.png)
+
+--------------------------------------------------------------------------------------------------------------------------
+
+The bunker may garrison any four terran infantry units. While inside units may not be harmed by enemy fire although they are still affected by any affects they had prior to entering. Units with ranged attacks may fire out with +2 added to their range. Units may not activate any abilities while inside, although stimmed marines and firebats will still enjoy the benefits of stimpacks if they used the ability right before entering a bunker. If a bunker is destroyed its occupants emerge unharmed. The bunker's fire can not be directed by the player.
+
+While adept at dealing with en masse attacks of weak units, the bunker is vulnerable against heavy ones. Bunkers are effective holding off chokepoints when backed by missile turrets, goliaths and siege tanks. This makes them very deadly against many zerg units and several terran units, but against the protoss, they do little to prevent a large-scale attack from zealots and dragoons, which can take far more punishment compared to most basic ground units. In addition, the bunker's range is outclassed by siege tanks, guardians and occasionally reavers.
+
+In addition, bunkers can provide more damage and receive a lower chance of being hit back when on high ground.
+
