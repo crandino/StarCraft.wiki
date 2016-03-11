@@ -3,7 +3,7 @@
 #### Command Center
 
 ![Command Center](https://lh4.googleusercontent.com/-fbrijKN8dWU/VuGt5h_PMrI/AAAAAAAABJ8/eUypqJq-WxM/w128-h102-no/CommandCenter_SC1_Game1.png)
---------------------------------------------------------------------------------------------------------------------------
+--
 
 The command center is the most durable base building without upgrading and can lift off, allowing it to fly into better positions. Like all other terran buildings, the terran command center will literally burn to the ground when lower than about 35% HP. A command center can build a ComSat station. It can only use one at a time but can switch back and forth between them.
 
@@ -56,7 +56,7 @@ The command center can add a ComSat station to itself, giving the terran player 
 #### Barracks
 
 ![Barracks](https://lh6.googleusercontent.com/--n_331h4IPk/VuG86f6J3dI/AAAAAAAABPU/38ARvJHj1uQ/w126-h111-no/Barracks_SC1_Game1.png)
---------------------------------------------------------------------------------------------------------------------------
+--
 
 The barracks is one of the most essential buildings, producing 'first-tier' units. Without other buildings, the barracks can only produce marines for 50 minerals apiece. With the academy building, the firebat can be produced for 50 minerals and 25 gas. With an academy and a science facility building with an attached covert ops add-on, the ghost can be trained for 25 minerals and 75 gas. Also in our game mod the medic is produced here at the same cost for a firebat, and same requirements (barracks and academy). The barracks itself requires 150 minerals to be built.
 
@@ -92,7 +92,7 @@ Actually this building have not any abilitie.
 
 ![Bunker](https://lh3.googleusercontent.com/--PLMygLXynE/VuLzpEOOrfI/AAAAAAAABQE/y9htiPRoOHsqm_-lq9PiErpC9wyeU9low/w96-h64-no/Bunker_SC1_Game1.png)
 
-------------------------------------------------------------------------------------------------------------------------
+--
 
 The bunker may garrison any four terran infantry units. While inside units may not be harmed by enemy fire although they are still affected by any affects they had prior to entering. Units with ranged attacks may fire out with +2 added to their range. Units may not activate any abilities while inside, although stimmed marines and firebats will still enjoy the benefits of stimpacks if they used the ability right before entering a bunker. If a bunker is destroyed its occupants emerge unharmed. The bunker's fire can not be directed by the player.
 
@@ -129,7 +129,7 @@ Actually this building have not any abilitie.
 
 ![Missile Turret](https://lh6.googleusercontent.com/-ZS7rz1VyuHs/VuL2IOh7b-I/AAAAAAAABQs/QOn4aSeJ_dc7D-LuJiqRVss4SguhZ_uvw/w45-h54-no/MissileTurret_SC1_Game1.png)
 
-------------------------------------------------------------------------------------------------------------------------
+--
 
 The missile turret is a detector and has no ground attack. Unlike the photon cannon and spore colony that deal normal damage, missile turrets deal explosive damage making them less effective against small targets like mutalisks.
 
