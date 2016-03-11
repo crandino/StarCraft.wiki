@@ -171,3 +171,32 @@ Missile turrets are only a serious threat against a determined air attack if bui
 
 ###### Detector
 This unit may detect cloaked and burrowed enemies.
+
+#### Refinery
+
+![Refinery](https://lh6.googleusercontent.com/-oNVMX2RXESg/VuL5CfwazyI/AAAAAAAABSA/yTT3fZsot1o4r1SKRlTrbsi01TauVOw4g/w127-h95-no/Refinery_SC1_Game1.png)
+--
+
+SCVs retrieve 8 gas per trip; three SCVs are required for optimal harvesting, assuming that the command center is placed as close as possible to the refinery. SCVs may still retrieve gas from a depleted geyser, but the yield will be greatly reduced (to 2 per trip).
+
+##### About
+| Structure  |            | 
+| :------------- |:-------------| 
+| Race      | Terran |
+| Role      | Refine Vespene gas |
+
+| Production  |            | 
+| :------------- |:-------------| 
+| Minerals     | 100 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png)|
+| Building time      | 40 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+| Produced from     | SCV (Builder Unit) |
+| Hotkey     | R |
+
+| Protection  |            | 
+| :------------- |:-------------| 
+| Hit points      | 750 |
+| Armor     | 1 |
+
+##### Abilities
+
+Actually this building have not any abilitie.
