@@ -511,3 +511,120 @@ The armory provides upgrades for terran vehicle and starship armor and weaponry 
 ##### Abilities
 
 Actually this building have not any abilitie.
+
+--------------------------------------------------------------------------------------------------------------------------
+
+NOTE: This building it's a prototype, whole building can change in game development.
+ 
+#### PowerUp Bar 
+(Concept)
+![PowerUp Bar](https://lh5.googleusercontent.com/-HH9TQxt5Sck/VuPakDnb5qI/AAAAAAAABXM/5r8VI041WuoIt4F3fdDVGEtDhqcH3Az3w/s668-no/MercHaven_SC2_Cncpt1.jpg)
+--
+
+This bar will gives some buff effects around itself and will effect to some units. It will have three kinds of power ups: Movement Speed buff, Fire Damage Buff and Fire Rate buff.
+
+##### About
+| Structure  |            | 
+| :------------- |:-------------| 
+| Race      | Terran |
+| Role      | PowerUp effects |
+
+| Production  |            | 
+| :------------- |:-------------| 
+| Minerals     | 300 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png)|
+| Gas     | 300 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABPA/6tIX3P9ffQkeNYdMMxpQ-45I84Era3PPQ/w15-h14-no/Gas_Terran_SC1.png)|
+| Building time      | 50 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+| Produced from     | SCV (Builder Unit) |
+| Requires    | -------- |
+
+| Protection  |            | 
+| :------------- |:-------------| 
+| Hit points      | 2000 |
+| Armor     | 1 |
+
+| Function  |            | 
+| :------------- |:-------------| 
+| Produces     | * Movement Speed * Fire Damage * Fire Rate |
+| Buff range     | 50 |
+
+
+##### Researched Upgrades
+
+###### Movement Speed Buff
+IMAGE
+* + 10% movement speed in level 1 upgrade
+* + 20% movement speed in level 2 upgrade
+* + 40% movement speed in level 3 upgrade
+
+| Acquisition |            | 
+| :------------- |:-------------| 
+| Purchased from    | PowerUp Bar |
+
+| Level 1 |            | 
+| :------------- |:-------------| 
+| Cost     | 100 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 100 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) |
+| Duration   | 240 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+
+| Level 2 |            | 
+| :------------- |:-------------| 
+| Cost     | 150 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 150 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) |
+| Duration   | 220 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+
+| Level 3 |            | 
+| :------------- |:-------------| 
+| Cost     | 250 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 250 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) |
+| Duration   | 200 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+
+###### Fire Damage Buff
+IMAGE
+* + 2% movement speed in level 1 upgrade
+* + 5% movement speed in level 2 upgrade
+* + 20% movement speed in level 3 upgrade
+
+| Acquisition |            | 
+| :------------- |:-------------| 
+| Purchased from    | PowerUp Bar |
+
+| Level 1 |            | 
+| :------------- |:-------------| 
+| Cost     | 150 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 150 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) |
+| Duration   | 180 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+
+| Level 2 |            | 
+| :------------- |:-------------| 
+| Cost     | 230 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 230 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) |
+| Duration   | 180 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+
+| Level 3 |            | 
+| :------------- |:-------------| 
+| Cost     | 400 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 400 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) |
+| Duration   | 200 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+
+###### Fire Rate Buff
+IMAGE
+* + 10% movement speed in level 1 upgrade
+* + 15% movement speed in level 2 upgrade
+* + 25% movement speed in level 3 upgrade
+
+| Acquisition |            | 
+| :------------- |:-------------| 
+| Purchased from    | PowerUp Bar |
+
+| Level 1 |            | 
+| :------------- |:-------------| 
+| Cost     | 175 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 175 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) |
+| Duration   | 220 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+
+| Level 2 |            | 
+| :------------- |:-------------| 
+| Cost     | 220 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 220 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) |
+| Duration   | 220 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+
+| Level 3 |            | 
+| :------------- |:-------------| 
+| Cost     | 280 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 280 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) |
+| Duration   | 220 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+
+##### Abilities
+
+Actually this building have not any abilitie.
