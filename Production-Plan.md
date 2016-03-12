@@ -105,6 +105,10 @@ Having defined these four general categories, let's proceed to organise our risk
 
 ## User Stories and Definition of Done
 
+Camera -> As a player I can move the camera through the map so i can spot enemies and allies.
+Minimap-> As a player I can move the camera using the minimap and spot enemies and allies on it.
+
+
 ### Release 0.1.0.0
 
 
