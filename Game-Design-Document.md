@@ -797,11 +797,11 @@ Actually this building have not any abilitie.
 ### Map
 **_NOTE: THE MAP CAN CHANGE DURING THE DEVELOPMENT_**
 #####Map specifications
-Map dimensions: 192x192
+Map dimensions: 192x192 (6144 x 6144 pixels)
 
 Terrain Tileset: Jungle world
 
-Terrain Tiles size: 32x32
+Terrain Tiles size: 32x32 pixels
 
 ![IMAGE OF THE MAP](http://i.imgur.com/vhL9Zcz.jpg)
 
