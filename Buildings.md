@@ -5,7 +5,7 @@
 ![Command Center](https://lh4.googleusercontent.com/-fbrijKN8dWU/VuGt5h_PMrI/AAAAAAAABJ8/eUypqJq-WxM/w128-h102-no/CommandCenter_SC1_Game1.png)
 --
 
-The command center is the most durable base building without upgrading and can lift off, allowing it to fly into better positions. Like all other terran buildings, the terran command center will literally burn to the ground when lower than about 35% HP. A command center can build a ComSat station. It can only use one at a time but can switch back and forth between them.
+The command center is the most durable base building without upgrading. Like all other terran buildings, the terran command center will literally burn to the ground when lower than about 35% HP. A command center can build a ComSat station. It can only use one at a time but can switch back and forth between them.
 
 ##### About
 | Structure  |            | 
@@ -34,9 +34,6 @@ The command center is the most durable base building without upgrading and can l
   
 
 ##### Abilities
-###### Lift Off
-![Lift Off](https://lh6.googleusercontent.com/-E_roo7YvToA/VuGvKNwUZII/AAAAAAAABLA/c-mlXdWC7LM/s30-no/LiftOff_Icon_SC1.PNG)
-This structure can lift off, enabling it to fly. It cannot produce units or conduct research while in flight, and must leave add-ons behind.
 
 ###### Build ComSat Station 
 ![ComSat Station](https://lh6.googleusercontent.com/-qsUFmy-2o-w/VuG3uvzoqbI/AAAAAAAABOA/coAliRhSjx4/s30-no/Comsat_Station_SC1_icon.png)
@@ -202,3 +199,48 @@ SCVs retrieve 8 gas per trip; three SCVs are required for optimal harvesting, as
 ##### Abilities
 
 Actually this building have not any abilitie.
+
+--------------------------------------------------------------------------------------------------------------------------
+
+#### Factory
+
+![Factory](https://lh4.googleusercontent.com/-MAJrXRQM6I4/VuPLZ8Th2YI/AAAAAAAABSw/RoRfBmr2V0M3N1CBwv7AWTNwf358PtawA/w116-h109-no/Factory_SC1_Game1.png)
+--
+
+In StarCraft, the factory is used to construct vultures, siege tanks and goliaths. It also has an optional machine shop upgrade to enhance vehicles' offensive weapons and speed.
+
+##### About
+| Structure  |            | 
+| :------------- |:-------------| 
+| Race      | Terran |
+| Role      | Vehicle production |
+
+| Production  |            | 
+| :------------- |:-------------| 
+| Minerals     | 200 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png)|
+| Gas     | 100 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABPA/6tIX3P9ffQkeNYdMMxpQ-45I84Era3PPQ/w15-h14-no/Gas_Terran_SC1.png)|
+| Building time      | 80 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+| Produced from     | SCV (Builder Unit) |
+| Requires    | Barracks |
+
+| Protection  |            | 
+| :------------- |:-------------| 
+| Hit points      | 1250 |
+| Armor     | 1 |
+
+| Function  |            | 
+| :------------- |:-------------| 
+| Add-ons    | Machine shop |
+| Produces     | * Vulture * Siege Tank (with machine shop) * Goliath (with armory) |
+| Allows     | * Armory * Starport |
+
+##### Abilities
+
+###### Build Machine shop 
+![Machine shop](https://lh4.googleusercontent.com/-lUN_XFg6dMc/VuPMr-qccwI/AAAAAAAABTU/TIBFlCTDe5AZoyT7DKRvPIfv8unkY6bEg/s32-no/Machine_Shop_SC1_icon.png)
+The factory can add a machine shop to itself, enabling it to produce siege tanks and upgrade tanks and vultures. In StarCraft: Brood War it also enables the research of Charon Boosters.
+
+| Usage  |            | 
+| :------------- |:-------------| 
+| Hotkey     | C |
+| Cost     | 50 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 50 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 40 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
