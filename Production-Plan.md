@@ -2,8 +2,6 @@
 
 ## General Calendar of Work
 
-Before March 23 Release 0.1.0 Carpeta del CITM
-
 ### External Calendar
 
 * April 15th:           Release 0.5.0 (a.k.a Prototype)
