@@ -18,37 +18,37 @@ http://wiki.teamliquid.net/starcraft/Portal:Beginners
 ### Game pilars
 ### Narrative Structure
 
- Most think that in 2491, Korhal IV was reduced to ashes because of their rebellion against the Confederacy.                                                                 
- Most think that in 2489, Jim Raynors established himself in New Sydney for 5 years.                                                                                 
- Most think that Achton Feld was the colonel that leaded the rebellious army of Korhal.
+_Most think that in 2491, Korhal IV was reduced to ashes because of their rebellion against the Confederacy._                                                                
+_Most think that in 2489, Jim Raynors established himself in New Sydney for 5 years._                                                                                 
+_Most think that Achton Feld was the colonel that leaded the rebellious army of Korhal._
 
 > But none know that all this stories are fake. 
 
-In the year 2491, Korhal was infested by an enormous army of Zergs, the last base standing had Achton Feld as his general commander. With his tenacity, he was able to kept those infamous creatures under control. 
-But in the end he was greatly outnumbered. His last resort was to ask for help. He asked the Confederacy for a huge army to battle the invasion, but them, fearing a commotion throughout the entire universe, came up with a plan way more efficient and obscure. They settled it all and send to Khoral IV a single man, a hero, who knew all the truth of their plans.    
+_In the year 2491, Korhal was infested by an enormous army of Zergs, the last base standing had Achton Feld as his general commander. With his tenacity, he was able to kept those infamous creatures under control. 
+But in the end he was greatly outnumbered. His last resort was to ask for help. He asked the Confederacy for a huge army to battle the invasion, but them, fearing a commotion throughout the entire universe, came up with a plan way more efficient and obscure. They settled it all and send to Khoral IV a single man, a hero, who knew all the truth of their plans._    
 
-This man was none other than Jim Raynor. He was sent with a specific mission, one that should not be notificated to anyone, and another that should be explained to everyone left on the base when he arrived at Khoral. 
-Jim had a companion in his journey to Korhal, an elite especially chosen by the higher-ups of the Confederacy. And this elite soldier was none other than a ghost, especially trained to infiltrate enemy bases with his unique ability: becoming invisible. 
+_This man was none other than Jim Raynor. He was sent with a specific mission, one that should not be notificated to anyone, and another that should be explained to everyone left on the base when he arrived at Khoral. 
+Jim had a companion in his journey to Korhal, an elite especially chosen by the higher-ups of the Confederacy. And this elite soldier was none other than a ghost, especially trained to infiltrate enemy bases with his unique ability: becoming invisible._ 
 
-Due to the interferences caused by the Zergs, Raynor and his comrade split up when the airship left them on the planet, resulting in the ghost ending a bit far away from the base. Raynor is not worried, though, the ghost can handle things on his own. He will catch up to him in no time. 
+_Due to the interferences caused by the Zergs, Raynor and his comrade split up when the airship left them on the planet, resulting in the ghost ending a bit far away from the base. Raynor is not worried, though, the ghost can handle things on his own. He will catch up to him in no time._ 
 
-When Raynor arrives at the base, everyone is so excited. They thought they were going to die in Korhal but with this well-known hero helping them out,  their moral is so high. 
-Raynor gathers all the remaining marines and tells them the plan, why he was sent to the planet: a special designed spaceship is approaching Korhal with a brand new designed bomb, an anti-zerg bomb. This explosive is going to wipe out the entire surface of the planet, exterminating all zerg life on it. He is the only one who knows the activation codes so his presence on Korhal is extremely important. If by any means Raynor dies, the plan is over and they will be annihilated, resulting in the Earth being the next one to fall under zerg dominion.  
+_When Raynor arrives at the base, everyone is so excited. They thought they were going to die in Korhal but with this well-known hero helping them out,  their moral is so high. 
+Raynor gathers all the remaining marines and tells them the plan, why he was sent to the planet: a special designed spaceship is approaching Korhal with a brand new designed bomb, an anti-zerg bomb. This explosive is going to wipe out the entire surface of the planet, exterminating all zerg life on it. He is the only one who knows the activation codes so his presence on Korhal is extremely important. If by any means Raynor dies, the plan is over and they will be annihilated, resulting in the Earth being the next one to fall under zerg dominion._  
 
-_“Here takes place the major part of the gameplay. The zergs start attacking the base, alerted by the spaceship that is approaching the surface. After some waves cleared, the ghost is going to arrive and will notificate Raynor that the bomb is going to land soon. This means that after the next wave the bomb is going to appear on the map. The ghost has to find it and then Raynor has to move where the bomb is to activate it. Zerg waves intensifies in number trying to stop the bomb”_
+“Here takes place the major part of the gameplay. The zergs start attacking the base, alerted by the spaceship that is approaching the surface. After some waves cleared, the ghost is going to arrive and will notificate Raynor that the bomb is going to land soon. This means that after the next wave the bomb is going to appear on the map. The ghost has to find it and then Raynor has to move where the bomb is to activate it. Zerg waves intensifies in number trying to stop the bomb”
 
 > -Sorry guys, we’re not going home today-says Raynor
 
-There is no option left, they said.                                                          
-We can’t trust anyone other than you, they said.                                                                
-You can do it Raynor, they said.                                                             
+_There is no option left, they said._                                                          
+_We can’t trust anyone other than you, they said._                                                                
+_You can do it Raynor, they said._                                                             
 > -Yes, i can betray my fellow comrades. I can fill their hearts with hope and then savagely rip it up. Yeah i had to do it, hadn’t I? But then, why am I the only one who survived?  
 
-Miraculously, Raynor survived the nuclear bomb. Maybe it was his newly designed armour, or maybe it was just his condition of hero. No one will ever know. But Raynor will have to bear in his soul all the hope and dreams he ripped of from all those young marines who trusted him.
+_Miraculously, Raynor survived the nuclear bomb. Maybe it was his newly designed armour, or maybe it was just his condition of hero. No one will ever know. But Raynor will have to bear in his soul all the hope and dreams he ripped of from all those young marines who trusted him._
 
-In the end, there was no magical weapon that would instantly kill all zergs. It was just an ordinary Apocalypse-class nuclear bomb. This was the secret mission Raynor had been entrusted with: lie to everyone so they will happily help you kill all living things on Khoral.  
+_In the end, there was no magical weapon that would instantly kill all zergs. It was just an ordinary Apocalypse-class nuclear bomb. This was the secret mission Raynor had been entrusted with: lie to everyone so they will happily help you kill all living things on Khoral._  
 
-And all this matter was just classified as “eliminating some perilous terrorists”
+_And all this matter was just classified as “eliminating some perilous terrorists”._
 
 ### Gameplay features
 ### Units
