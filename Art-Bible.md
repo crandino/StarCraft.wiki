@@ -145,3 +145,36 @@ The Mutalisk is an evolved form of the mantis screamer species, but after the Ov
 ![Mutalisk](http://i.imgur.com/UJ2AReY.jpg)
 
 ###Game Objects & Buildings
+
+######Command Center
+
+Command centers, or "command posts",  were designed to be roving resource processors for Confederate prospectors. The command center can up stakes and move on to new mineral or vespene deposits. They also have the ability to manufacture SCVs and serve as the return point for mining vehicles. With pressed metal plates, command centers are heavily armored and sturdy, though are slow moving whilst in flight, where they are at their most vulnerable.
+
+######Bunker
+
+The bunker may garrison any four terran infantry units. While inside units may not be harmed by enemy fire although they are still affected by any affects they had prior to entering. While adept at dealing with en masse attacks of weak units, the bunker is vulnerable against heavy ones. Bunkers are effective holding off chokepoints when backed by missile turrets, goliaths and siege tanks.
+
+######Turret
+
+
+######Barracks
+
+The barracks is one of the most essential buildings, producing 'first-tier' units. 
+
+######Refinery
+A refinery is a somewhat ramshackle and antiquated terran structure, designed to speed up the arduous process of the vespene gas mining on the more desolate terran worlds within the Koprulu sector. Constructed on top of a geyser, the refinery processes the raw gas into a harvestable form and then automatically packages the gas into containers easily transportable by SCVs.
+
+######Factory
+A factory is an automated terran structure which acts as the primary production center for vehicles, structures,and ammunition.
+
+######Engeenering bay 
+The engineering bay is a terran building used to improve the quality of weapons and armor fielded by infantry.
+
+######Starport 
+he starport is an advanced terran structure, responsible for the construction and maintenance of all space-faring vehicles and starships. Along with featuring a number of landing pads, a control tower may be attached to coordinate the upgrading and construction of advanced vessels.
+Starports can function both terrestrially and as space stations.
+
+######Armory 
+The armory is the structure where terran researchers and test groups work to develop improved materials for the weapons and armor used by terran vehicles and starships.
+
+
