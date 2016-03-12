@@ -4,7 +4,7 @@
 
 Welcome to the technical document for our latest game Starcraft Last Hope.
 
-In this document you are going to find the following: the Code style, the versioning, the target hardware, the performance profiler tool, the branching and the UML.
+In this document you are going to find the following: the Code style, the versioning, the target hardware, the branching policy, the performance profiler tool and the UML.
 
 Technical document for Starcraft Last Hope. Read carefully and come back any time you need to keep sure you are following the guidelines.
 
@@ -39,10 +39,11 @@ type FooMethod()
 **const corrected** depending if it applies. (not changing the internal state of the class)
 
 
-*Variables:*	lowercase_separated_by_underscores
+*Variables:*	lowercase_separated_by_underscores (using vertical alignment
 
 ```
-this_is_a_variable_gnom_gnom;
+type     this_is_a_variable_gnom_gnom;
+type     this_is_a_second_variable_gnom_gnom;
 ```
 *Constants:* 	ALL_UPPER_CASE
 
@@ -166,6 +167,14 @@ PC 32bits with at least Windows 7
 
 --------------------------------------------------------------------------------------------------------------------------
 
+###Branching Policy###
+
+We will only make a branch for testing code or parallel work while fixing bugs.
+
+
+
+--------------------------------------------------------------------------------------------------------------------------
+
 
 ###Performance Utility###
 
@@ -183,6 +192,5 @@ We are going to use brofiler as a tool to measure the performance of our methods
 ![](http://www.uml.org/images/logos/UML-Logo.jpg)
 
 [LINK](https://github.com/crandino/StarCraft/wiki/UML)
-
 
 
