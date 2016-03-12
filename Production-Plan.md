@@ -105,6 +105,27 @@ Having defined these four general categories, let's proceed to organise our risk
 
 ## User Stories and Definition of Done
 
+### Release 0.1.0.0
+
+
+
+### Release 0.2.0.0
+
+### Release 0.3.0.0
+
+### Release 0.4.0.0
+
+### Release 0.5.0.0
+
+### Release 0.6.0.0
+
+### Release 0.7.0.0
+
+### Release 0.8.0.0
+
+### Release 0.9.0.0
+
+### Release 1.0.0.0
 
 
 ## Record of the meetings
