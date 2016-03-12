@@ -165,17 +165,10 @@ There are 16 spots where the bomb can be:
 These spots are on the ends of the map to force the player to explore the area with his Ghost unit. The placement of the spots are strategically designed so that the player can use the environment in order to prepare an optimal strategy for bomb activation.
 
 ######Tiles used
-* Jungle Tileset 
+* Jungle Tileset: **[LINK](http://i.imgur.com/tl8ZoSc.jpg)**
+* Terran Flag Beacon: Used to mark the defense position when the bomb is found (96x64 pixels)
 
-  **[LINK](http://i.imgur.com/tl8ZoSc.jpg)**
-* Other
- * Terran Flag Beacon
-
-   ![IMAGE TERRAN FLAG](http://i.imgur.com/w6sEpD4.png)
-   
-     Sprite size: 96x64
-
-     Used to mark the defense position when the bomb is found.
+   ![IMAGE TERRAN FLAG](http://i.imgur.com/w6sEpD4.png)  
  
-
+Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 ***
