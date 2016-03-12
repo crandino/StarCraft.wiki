@@ -45,12 +45,12 @@ So, from here on, we will evaluate each of the risks found and organise them acc
  
 |                          Risk                          | Probability |    Impact   | Numerical Value |
 |:------------------------------------------------------:|:-----------:|:-----------:|:---------------:|
-| Memory Leaks (FPS drop below 60)                       |    Medium   | High Impact |        48       |
 | Being unable to properly create an optimal pathfinding | Low         | Very High   | 32              |
 | Loss of key data                                       | Low         | Very High   | 32              |
 | Enemies AI doesn't work properly                       | High        | High        | 32              |
+| Memory Leaks                                           | Medium      | High        | 24              |
 | Fog of war doesn't work properly                       | Medium      | High        | 24              |
-| UI not accurately responsive                           | Low         | High        | 16              |
+| UI not accurately responsive                           | Medium      | High        | 24              |
 | Implementing Units more troublesome than expected      | Medium      | Medium      | 12              |
 | Balancing the game gets harder than expected           | High        | Low         | 8               |
 | Map Logic messed up                                    | Low         | Medium      | 8               |
