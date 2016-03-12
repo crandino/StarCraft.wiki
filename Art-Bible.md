@@ -145,7 +145,7 @@ The Mutalisk is an evolved form of the mantis screamer species, but after the Ov
 ![Mutalisk](http://i.imgur.com/UJ2AReY.jpg)
 
 ###Game Objects & Buildings
-
+######Buildings
 ######Command Center
 
 Command centers, or "command posts",  were designed to be roving resource processors for Confederate prospectors. The command center can up stakes and move on to new mineral or vespene deposits. They also have the ability to manufacture SCVs and serve as the return point for mining vehicles. With pressed metal plates, command centers are heavily armored and sturdy, though are slow moving whilst in flight, where they are at their most vulnerable.
@@ -177,4 +177,6 @@ Starports can function both terrestrially and as space stations.
 ######Armory 
 The armory is the structure where terran researchers and test groups work to develop improved materials for the weapons and armor used by terran vehicles and starships.
 
+######Game Objects
+######The Bomb
 
