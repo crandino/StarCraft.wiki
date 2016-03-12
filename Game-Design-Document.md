@@ -37,12 +37,12 @@ Raynor gathers all the remaining marines and tells them the plan, why he was sen
 
 “Here takes place the major part of the gameplay. The zergs start attacking the base, alerted by the spaceship that is approaching the surface. After some waves cleared, the ghost is going to arrive and will notificate Raynor that the bomb is going to land soon. This means that after the next wave the bomb is going to appear on the map. The ghost has to find it and then Raynor has to move where the bomb is to activate it. Zerg waves intensifies in number trying to stop the bomb”
 
-> -Sorry guys, we’re not going home today-says Raynor
+> Sorry guys, we’re not going home today
 
 _There is no option left, they said._                                                          
 _We can’t trust anyone other than you, they said._                                                                
 _You can do it Raynor, they said._                                                             
-> -Yes, i can betray my fellow comrades. I can fill their hearts with hope and then savagely rip it up. Yeah i had to do it, hadn’t I? But then, why am I the only one who survived?  
+> Yes, i can betray my fellow comrades. I can fill their hearts with hope and then savagely rip it up. Yeah i had to do it, hadn’t I? But then, why am I the only one who survived?  
 
 _Miraculously, Raynor survived the nuclear bomb. Maybe it was his newly designed armour, or maybe it was just his condition of hero. No one will ever know. But Raynor will have to bear in his soul all the hope and dreams he ripped of from all those young marines who trusted him._
 
