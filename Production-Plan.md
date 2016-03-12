@@ -107,6 +107,7 @@ Having defined these four general categories, let's proceed to organise our risk
 
 Camera -> As a player I can move the camera through the map so i can spot enemies and allies.
 Minimap-> As a player I can move the camera using the minimap and spot enemies and allies on it.
+Units  -> As a player I can move units using the mouse and order them to attack or build. 
 
 
 ### Release 0.1.0.0
