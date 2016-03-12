@@ -3,16 +3,18 @@ In this page we will determine how the QA section will work, how we classify the
 ###Stabilization procedure
 #####How stabilization will happen in Starcraft: Last Hope
 
-  * We will start in v0.1.0
-  * Prototype will be v0.5.0
-  * Final release will be v1.0.0
+  * We will start in v0.1.0.0
+  * Prototype will be v0.5.0.0
+  * Final release will be v1.0.0.0
 
 The meaning of this is:
-* First number is the release number.
-* Second number is for major updates.
+* First number is for major updates.
+* Second number is for minor updates.
 _e.g. When the fog of war is implemented_ 
-* Third number is for minor updates.
+* Third number is for revision updates.
 _e.g. Changes in console module_
+* Fourth number is for build number.
+_e.g. Any commit_
 
 ***
 
