@@ -89,6 +89,7 @@ for(init; condition; increment)
 ```
 ○ Entity manager
 ○ basic UI
+○ initial units
 ```
 
 
@@ -104,7 +105,7 @@ for(init; condition; increment)
 
 ```
 ○ basic enemy with basic logic and attack
-○ create units
+○ create units with cost
 ```
 
 
@@ -138,21 +139,22 @@ for(init; condition; increment)
 
 ```
 ○ particles
-○ all enemys
+○ all units with respective atacks and IA
 ```
 
 
 **0.9**
 
 ```
-○ nuclear bomb system
+○ nuclear bomb basic system
 ```
 
 
 **1.0**
 
 ```
-○ 
+○ finish nuclear bomb system
+○ coclude all things
 ```
 
 --------------------------------------------------------------------------------------------------------------------------
