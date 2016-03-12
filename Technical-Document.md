@@ -12,7 +12,7 @@ Technical document for Starcraft Last Hope. Read carefully and come back any tim
 
 ###Code Style
 
-*Files:* 	
+*Files:* 	UpperCamelCase
 ```
 FooFile.txt
 
@@ -27,7 +27,7 @@ type FooClass()
 };
 ```
 
-*Methods:*
+*Methods:*     UpperCamelCase
 ```
 type FooMethod()
 {
@@ -61,6 +61,23 @@ for(init; condition; increment)
 ```
 --------------------------------------------------------------------------------------------------------------------------
 
+###Versioning
+*<major>.<minor>.<revision>.<build number>*
+
+```
+○ major: Full development cycle resulting in a Major upgrade.
+
+○ minor: One relevant feature implemented.
+
+○ revision: Bugfix
+
+○ build number: Any commit
+```
+
+
+
+--------------------------------------------------------------------------------------------------------------------------
+
 
 
 
@@ -82,7 +99,6 @@ We are going to use brofiler as a tool to measure the performance of our methods
 ![](http://www.uml.org/images/logos/UML-Logo.jpg)
 
 [LINK](https://github.com/crandino/StarCraft/wiki/UML)
-
 
 
 
