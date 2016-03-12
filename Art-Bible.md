@@ -53,41 +53,42 @@ Terrans are basically "Humans". They are also the most divided of the 3 Starcraf
 a)Marine: 
 
 Marines are the core infantry unit of the Terran military and always tend to have a stereotypical southern accent.       They are mostly government trained soldiers and militia but some are outlaws and renegades who are forced in serve time in the military instead of in prison. They have heavy (and very bulky) power armor which extends beyond the extremities of their bodies. To compensate with the weight they carry, Marines have special Gravity Boots, that not only allow them to move quickly but also to jump fairly high too.
+For this reason, to demonstrate the power of this unit, their armor will be large, their weapons will be much larger and deadlier than normal and, finally, their armor are blue for the simple fact that the word marine refers to a soldier of the sea and therefore we find it convenient that the color caracterize these characters is blue.
 
 ![Marine_2](http://i.imgur.com/F76v0WY.jpg)
 
 b)Firebat:
 
-Firebats are heavily armored infantry in the Terran military armed with dual arm-mounted flamethrowers. Like the Marines, Firebats are conscripted from former criminals that have undergone "neural resocialization" and have aggression dampeners implanted. Moreover, Firebats are typically psychotic pyromaniacs though volunteers are not unheard of and, for this reason, they have the color red in their armor.
+Firebats are heavily armored infantry in the Terran military armed with dual arm-mounted flamethrowers. Like the Marines, Firebats are conscripted from former criminals that have undergone "neural resocialization" and have aggression dampeners implanted. Moreover, Firebats are typically psychotic pyromaniacs though volunteers are not unheard of and, for this reason, they have the color red in their armor. Moreover, to highlight that they are pyromaniacs their eyes will be iluminate with red light and in their back they will carry two fuel tank to use their fire arms.
 
 ![Firebat](http://i.imgur.com/3FT4Mgt.jpg)
 
 
 c)Medic:
 
-The Medic is a support unit that has the ability to heal injured allies. So, we think that it would be a good idea that this character was a woman with a white armor to show his fragility, purity and importance in the battlefield and, at the same time, highlighted in some way during the fight.This potentially increases the life span of Marines, Ghosts, and Firebats while in combat. The Medic also carries an A-13 flash grenade launcher that can blind or severely decrease the vision of enemies, as well as a large shield for defense against hostile units. With this property we want to show that even though this character is a woman, she has the power to defense their partners from the enemies and not just cure them. 
+The Medic is a support unit that has the ability to heal injured allies. So, we think that it would be a good idea that this character was a woman with a white armor to show his fragility, purity and importance in the battlefield and, at the same time, highlighted in some way during the fight.This potentially increases the life span of Marines, Ghosts, and Firebats while in combat. The Medic also carries an A-13 flash grenade launcher that can blind or severely decrease the vision of enemies, as well as a large shield for defense against hostile units. With this property we want to show that even though this character is a woman, she has the power to defense their partners from the enemies and not just cure them. Apart from this, to cure their partners this character carries two big green syringes to show, in another way, that with this gadgets she will cure them.  
 
 ![Medic](http://i.imgur.com/E4bCZtE.jpg)
 
 
 d)Ghost:(ongoing)
 
-The Ghosts are gifted espionage units. They are adopted by the confederacy at an early age, when they first show signs of physics abilities. They wear state of the art stealth technology which renders them completely invisible in normal conditions. They are equipped with powerful C-10 canister rifles, effective at long range. Ghost have the ability to "lockdown" mechanical units rendering them useless for a temporary amount of time. They can also "paint" a target so as to direct a nuclear warhead to a desired location. 
+The Ghosts are gifted espionage units. They are adopted by the confederacy at an early age, when they first show signs of physics abilities. They wear state of the art stealth technology which renders them completely invisible in normal conditions. They are equipped with powerful C-10 canister rifles, effective at long range. How you can see in the image, this character it would be a woman for two main reasons: the first reason, because their are more flexible than a man, so in this kind of character it would be useful, and the second reason, because their are more agile than man. Moreover, like ghosts are silent, we have wanted to show that characteristic making the dress very simple and not heavy.
 
 ![Ghost](http://i.imgur.com/5bm3e5y.jpg)
                       
 e)Tank:(ongoing)
 
-The Siege Tank is one of the most powerful units available to the Terrans. It is equipped with two 80mm plasma cannons and a 120mm Shock Cannon. The latter attack is very powerful, but has a short range and requires the unit to enter 'siege mode' before using the attack. The attack deals a large amount of splash damage and is most effective against buildings and ranged units.
+The Siege Tank is one of the most powerful units available to the Terrans. It is equipped with two 80mm plasma cannons and a 120mm Shock Cannon. The latter attack is very powerful, but has a short range and requires the unit to enter 'siege mode' before using the attack.
 
-The Siege Tank fixes this by mounting a large artillery cannon on treads, allowing both mobility and firepower. The Siege Tank has two modes of operation. In "tank" mode, the Siege Tank uses its twin plasma cannons to support troops. The Siege Tank can raise its hull and reveal a pair of support legs to convert to "Siege Mode", utilizing a much higher caliber artillery cannon. 
+The Siege Tank fixes this by mounting a large artillery cannon on treads, allowing both mobility and firepower. The Siege Tank has two modes of operation. In "tank" mode, the Siege Tank uses its twin plasma cannons to support troops. The Siege Tank can raise its hull and reveal a pair of support legs to convert to "Siege Mode", utilizing a much higher caliber artillery cannon. How you can see, its shape is like a real tank because of his name. For another part, when the tank is convert to "Siege Mode" change and it will be like a static building with a big cannon and its color will be red.
 
 ![Tank](http://i.imgur.com/fV7SJwO.jpg)
                         
 f)Goliath:(ongoing) 
 
 The Goliath is a combat mech unit equipped with anti-armor auto-annons, as well as an array of anti-air Hellfire missiles.
-It is a twelve foot tall, all-terrain combat walker designed to support marine forces. Originally designed for the Kel-Morian Combine, the blueprints were stolen and the design has become quite popular among the various Terran factions. Armed with twin 30mm autocannons and Hellfire anti-air missiles, the Goliath provides effective support for ground forces.    
+It is a twelve foot tall, all-terrain combat walker designed to support marine forces. Originally designed for the Kel-Morian Combine, the blueprints were stolen and the design has become quite popular among the various Terran factions. Armed with twin 30mm autocannons and Hellfire anti-air missiles, the Goliath provides effective support for ground forces. So, this unit will have a human shape, with two legs and two arms, to identify easily that this unit is from Terran Race.Moreover, their colors will be red and black two show that they are powerful and dangerous.    
 
 ![Goliath](http://i.imgur.com/IrXWCSi.jpg)
 
@@ -101,7 +102,7 @@ The Valkyrie, an anti-fighter spacecraft, is only able to attack other air units
 
 b)Wraith:
 
-The Wraith is the primary offensive air unit available to the Terrans. It is equipped with burst lasers and anti-air Gemini missiles, as well as a cloaking system. Although it can attack both ground and air units, it is most effective against other air units. It is the most used vehicle in space warfare among the different factions. 
+The Wraith is the primary offensive air unit available to the Terrans. It is equipped with burst lasers and anti-air Gemini missiles, as well as a cloaking system. Although it can attack both ground and air units, it is most effective against other air units. It is the most used vehicle in space warfare among the different factions. However, it can convert to a ground unit with two legs and two arms weapons. This Unit have the sape of a spaceship and their colors will be the red and the black to identify that this unit from Terran race.
 
 ![Wraith](http://i.imgur.com/zApKEIZ.jpg)
 
@@ -110,7 +111,7 @@ The Wraith is the primary offensive air unit available to the Terrans. It is equ
 
 a)Zerling:
 
-The most numerous of the Zerg units, Zerglings aren't especially powerful, but they more than make up for their individual weakness with vast, overpowering numbers. Their genetic code is so simple that two hatch from each larva, yet they only take up one population space. They can also increase their speed once researched at at the Spawning Pool. The main weakness of the Zerglings is that because they only attack with their claws, they lack any defence whatsoever against aerial units, although they can burrow underground to escape such attackers.Their physiology may have been altered to allow them to have certain mutations and improved combat and agility skills.
+The most numerous of the Zerg units, Zerglings aren't especially powerful, but they more than make up for their individual weakness with vast, overpowering numbers. They will have the shape of a ground animal wihtout legs, because their genetic code is so simple that two hatch from each larva, yet they only take up one population space. They can also increase their speed once researched at at the Spawning Pool. The main weakness of the Zerglings is that because they only attack with their claws, they lack any defence whatsoever against aerial units, although they can burrow underground to escape such attackers.Their physiology may have been altered to allow them to have certain mutations and improved combat and agility skills and for this reason they look like carnivores and killer mutants.
 
 They resemble somewhat of a cross between a velociraptor and a locust and are covered in a spiny exoskeleton but is rather thin compared to other Zerg units. They move around by sprinting on a set of powerful hind legs and forelegs (the former of which are webbed to indicate they might have some ability to swim, though they are granted no such feature in the game, and the latter of which are tipped with massive scythe-like claws for both attacking and burrowing underground). A third set of short limbs jut out behind its head and are used to maul its prey along with it sharp teeth and tusks.
 
@@ -118,7 +119,7 @@ They resemble somewhat of a cross between a velociraptor and a locust and are co
 
 b)Hydra
 
-The Hydralisk is an evolved form of the Slothien a race controled by the overmind and developed through the Zerg strain. Through this strain they have become increasingly aggressive had have add the muscle structure augmented. The Hydralisk uses its serpentine body to move around, while it uses its big scythe-like arms to climb or propel itself faster or using them to attack close range (a gameplay concept that isn't put into effect until StarCraft II). Otherwise it will attack with its needle spines, which fire out of flaps on the Hydralisk's head and through evolution have become an even more potent defense system. These razor sharp spines can fire deep and its poison may may seep into its prey's wound. However, because of its low range, Hydralisks often prefer to burrow and hide to wait for the enemy to move closer.
+The Hydralisk is an evolved form of the Slothien a race controled by the overmind and developed through the Zerg strain. Through this strain they have become increasingly aggressive had have add the muscle structure augmented. The Hydralisk uses its serpentine body to move around, while it uses its big scythe-like arms to climb or propel itself faster or using them to attack close range. Otherwise it will attack with its needle spines, which fire out of flaps on the Hydralisk's head and through evolution have become an even more potent defense system. These razor sharp spines can fire deep and its poison may may seep into its prey's wound. However, because of its low range, Hydralisks often prefer to burrow and hide to wait for the enemy to move closer. This king of character looks like a mutant to show that their from Zerg race and their will be like Zerlings but with a big Head and more claws. 
 
 ![Hydra](http://i.imgur.com/e6IJlsu.jpg) 
 
