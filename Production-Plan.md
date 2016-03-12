@@ -105,32 +105,37 @@ Having defined these four general categories, let's proceed to organise our risk
 
 ## User Stories and Definition of Done
 
-Camera -> As a player I can move the camera through the map so i can spot enemies and allies.
-Minimap-> As a player I can move the camera using the minimap and spot enemies and allies on it.
-Units  -> As a player I can move units using the mouse and order them to attack or build. 
+### User Stories
 
+* As a player I can move the camera through the map so i can spot enemies and allies.
+* As a player I can move the camera using the minimap and spot enemies and allies on it.
+* As a player I can move units using the mouse and order them to attack or build. 
+* As a player I can build my constructions to defend myself and buff my units.
+* As a player I can win or lose the game. 
 
-### Release 0.1.0.0
+### Definition of Done 
 
+**Release 0.1.0.0**
 
+* 
 
-### Release 0.2.0.0
+**Release 0.2.0.0**
 
-### Release 0.3.0.0
+**Release 0.3.0.0**
 
-### Release 0.4.0.0
+**Release 0.4.0.0**
 
-### Release 0.5.0.0
+**Release 0.5.0.0**
 
-### Release 0.6.0.0
+**Release 0.6.0.0**
 
-### Release 0.7.0.0
+**Release 0.7.0.0**
 
-### Release 0.8.0.0
+**Release 0.8.0.0**
 
-### Release 0.9.0.0
+**Release 0.9.0.0**
 
-### Release 1.0.0.0
+**Release 1.0.0.0**
 
 
 ## Record of the meetings
