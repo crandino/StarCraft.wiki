@@ -8,7 +8,7 @@
 ***
 ###[User Interface Document](https://github.com/crandino/StarCraft/wiki/Technical-Document)
 ***
-###[Production Plan](https://github.com/crandino/StarCraft/wiki/Technical-Document)
+###[Production Plan](https://github.com/crandino/StarCraft/wiki/Production-Plan)
 ***
 ###[QA Plan](https://github.com/crandino/StarCraft/wiki/QA-Plan)
 ***
