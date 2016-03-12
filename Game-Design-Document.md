@@ -94,7 +94,7 @@ The zergling is the least durable basic troop unit. This is offset by inexpensiv
 Zerglings should be used in swarms. This is especially important as the game progresses and attacks and abilities inflicting splash or AoE damage become more common. Surround and attack individual enemy units with multiple zerglings at once for quick kills.
 
 Properties:
-![Zerling](http://i.imgur.com/3IcsMWi.jpg)
+![Zerling2](http://i.imgur.com/bIzyxcT.jpg)
 
 ######Hydra
 Hydralisks have a single ranged attack, unlike in the cinematic where they may melee attack. They are the only zerg ground unit able to hit air targets, making them one of the most important zerg units in the whole game. Hydralisk dens are required to spawn them from larvae.
@@ -102,7 +102,7 @@ Hydralisks have a single ranged attack, unlike in the cinematic where they may m
 Hydralisks are cheap enough to be mass produced in a short period of time. Although hydralisks can deal huge damage in large groups, there are numerous counters; terrans benefit from large numbers of siege tanks, and marines paired with medics.
 
 Properties:
-![Hydra](http://i.imgur.com/aRyinYi.jpg)
+![Hydra2](http://i.imgur.com/VCBJSOo.jpg)
 
 ######Lurker
 Evolved from the hydralisk, lurkers are powerful anti-ground ambushers.They serve as defense warriors for hive clusters and outlying zerg colonies.Lurkers emit waves of super-dense spines against their enemies, having a full width of damage of ten meters.However, lurkers must actually burrow underground to release these subterranean attacks. Any warriors on the surface who are caught by these spines are instantly impaled. 
@@ -110,13 +110,13 @@ Evolved from the hydralisk, lurkers are powerful anti-ground ambushers.They serv
 These spines themselves are capable of tearing into flesh, steel, and even reinforced armor plating.The spines can even be directed downward into open spaces, provided the lurker is underground.As such, even a handful of lurkers can turn an inoccuous chokepoint into a nightmare.The only weakness of the lurker is that it is virtually defenseless while above ground.
 
 Properties:
-![Lurker](http://i.imgur.com/eWU0w1V.jpg)
+![Lurker2](http://i.imgur.com/iLc8rHJ.jpg)
 
 ######Ultralisk
 The ultralisk's attack is hardly impressive for its cost and high tier. Its main advantage is durability, staying power and fear. The ultralisk may lead an attack and draw the first volleys of defensive fire allowing more of the lesser zerg units to survive and close to attack. Its relatively slow speed requires some planning to get it to the front rank before the attack. Ultralisk is large footprint may hinder it and its allies at choke points in addition to making it difficult to re-position once caught in a melee.
 
 Properties:
-![Ultralisk](http://i.imgur.com/oJPKLJl.jpg)
+![Ultralisk2](http://i.imgur.com/rwF9xXy.jpg)
 
 #####Ground Units:
 ######Mutalisk
@@ -125,7 +125,8 @@ The mutalisk's attack strikes three targets in succession, dealing 9 damage to t
 Large groups of mutalisks tend to clump together making them ideal targets for attacks or abilities dealing area of effect or splash damage. Mutalisks are fast, but accelerate slowly making it harder to escape.
 
 Properties:
-![Mutalisk](http://i.imgur.com/2BIa2oI.jpg)
+
+![Mutalisk](http://i.imgur.com/gwlPvfa.jpg)
 
 Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
