@@ -12,7 +12,7 @@ http://wiki.teamliquid.net/starcraft/Portal:Beginners
 6. [Units]  
    6.1. [Terran]  
    6.2. [Zerg]
-7. [Buildings](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#Buildings) 
+7. [Buildings](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#buildings) 
 6. [Map](https://github.com/crandino/StarCraft/wiki/Map)
 
 ### Game pilars
