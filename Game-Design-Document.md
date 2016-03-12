@@ -35,6 +35,21 @@ Due to the interferences caused by the Zergs, Raynor and his comrade split up wh
 When Raynor arrives at the base, everyone is so excited. They thought they were going to die in Korhal but with this well-known hero helping them out,  their moral is so high. 
 Raynor gathers all the remaining marines and tells them the plan, why he was sent to the planet: a special designed spaceship is approaching Korhal with a brand new designed bomb, an anti-zerg bomb. This explosive is going to wipe out the entire surface of the planet, exterminating all zerg life on it. He is the only one who knows the activation codes so his presence on Korhal is extremely important. If by any means Raynor dies, the plan is over and they will be annihilated, resulting in the Earth being the next one to fall under zerg dominion.  
 
+“Here takes place the major part of the gameplay. The zergs start attacking the base, alerted by the spaceship that is approaching the surface. After some waves cleared, the ghost is going to arrive and will notificate Raynor that the bomb is going to land soon. This means that after the next wave the bomb is going to appear on the map. The ghost has to find it and then Raynor has to move where the bomb is to activate it. Zerg waves intensifies in number trying to stop the bomb” 
+
+> -Sorry guys, we’re not going home today-says Raynor
+
+There is no option left, they said.                                                          
+We can’t trust anyone other than you, they said.                                                                
+You can do it Raynor, they said.                                                             
+> -Yes, i can betray my fellow comrades. I can fill their hearts with hope and then savagely rip it up. Yeah i had to do it, hadn’t I? But then, why am I the only one who survived?  
+
+Miraculously, Raynor survived the nuclear bomb. Maybe it was his newly designed armour, or maybe it was just his condition of hero. No one will ever know. But Raynor will have to bear in his soul all the hope and dreams he ripped of from all those young marines who trusted him.
+
+In the end, there was no magical weapon that would instantly kill all zergs. It was just an ordinary Apocalypse-class nuclear bomb. This was the secret mission Raynor had been entrusted with: lie to everyone so they will happily help you kill all living things on Khoral.  
+
+And all this matter was just classified as “eliminating some perilous terrorists”
+
 ### Gameplay features
 ### Units
 Introduction:
