@@ -22,7 +22,11 @@ Most think that in 2491, Khoral IV was reducted to ashes because of their rebell
 Most think that in 2489, Jim Raynors established himself in New Sydney for 5 years.
 Most think that Achton Feld was the colonel that leaded the rebellious army of Khoral.
 
-But none know all this stories are fake. 
+But none know that all this stories are fake. 
+
+In the year 2491, Khoral was infested by an enormous army of Zergs, the last base standing had Achton Feld as his general commander. With his tenacity, he was able to kept those infamous creatures under control. 
+But in the end he was greatly outnumbered. His last resort was to ask for help. He asked the Confederacy for a huge army to battle the invasion, but them, fearing a commotion throughout the entire universe, came up with a plan way more efficient and obscure. They settled it all and send to Khoral IV a single man, a hero, who knew all the truth of their plans.    
+
 ### Gameplay features
 ### Units
 Introduction:
