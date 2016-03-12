@@ -125,7 +125,7 @@ The Hydralisk is an evolved form of the Slothien a race controled by the overmin
 
 c)Lurker
 
-Hydralisks gained the ability to evolve into Lurkers. While they are completely defenceless on the ground, when burrowed, they are able to shoot super dense spikes through the soil that impale anyone or anything found near that area on the surface. As such, they're perfect for defence, and are often used as "mobile turrets" to push the front line of a battle forward.
+Hydralisks gained the ability to evolve into Lurkers. While they are completely defenceless on the ground, when burrowed, they are able to shoot super dense spikes through the soil that impale anyone or anything found near that area on the surface. As such, they're perfect for defence, and are often used as "mobile turrets" to push the front line of a battle forward. How you can see, their are mutants but with the particularity that thei have an spider shape with a lot of claws in their body.
 
 ![Lurker](http://i.imgur.com/A6e0VhL.jpg)
 
@@ -141,7 +141,7 @@ The Ultralisk was brought into the Zerg Swarm after assimilating creatures known
            
 e)Mutalisk
 
-The Mutalisk is an evolved form of the mantis screamer species, but after the Overmind controled them and forced them to evolve with the Zerg strain they became a much more dangerous creature. The Mutalisk is an armor-cladded bat-like creature, which flies with its body in a C-shaped position. Its spine is developed such to allow it to fire tiny creatures (glaive wurms) in front of itself while attacking out of its half-tail-half-mouth other extremity. The wurms hit up to 3 targets exploding on each one as they consecutively get smaller with each self-detonation.  They have the ability to morph into two entirely different creatures, the Guardian and the Devourer.
+The Mutalisk is an evolved form of the mantis screamer species, but after the Overmind controled them and forced them to evolve with the Zerg strain they became a much more dangerous creature. The Mutalisk is an armor-cladded bat-like creature, which flies with its body in a C-shaped position. Its spine is developed such to allow it to fire tiny creatures  in front of itself while attacking out of its half-tail-half-mouth other extremity. The wurms hit up to 3 targets exploding on each one as they consecutively get smaller with each self-detonation. Moreover, to show that this kind of character is from Zerg units, their appearance is the result of a mutations of a bat with another animal. For this reason his shape or wings are very similar with this animal. 
 
 ![Mutalisk](http://i.imgur.com/UJ2AReY.jpg)
 
@@ -149,18 +149,18 @@ The Mutalisk is an evolved form of the mantis screamer species, but after the Ov
 ####Buildings
 ######Command Center
 
-Command centers, or "command posts",  were designed to be roving resource processors for Confederate prospectors. The command center can up stakes and move on to new mineral or vespene deposits. They also have the ability to manufacture SCVs and serve as the return point for mining vehicles. With pressed metal plates, command centers are heavily armored and sturdy, though are slow moving whilst in flight, where they are at their most vulnerable.
+Command centers, or "command posts",  were designed to be roving resource processors for Confederate prospectors. The command center can up stakes and move on to new mineral or vespene deposits. They also have the ability to manufacture SCVs and serve as the return point for mining vehicles. With pressed metal plates, command centers are heavily armored and sturdy, though are slow moving whilst in flight, where they are at their most vulnerable. To show that the game is developed in a future time, the sape of this building will be futurístic and it will be like a pyramid to show the importnce of this place in game. It will be large and his predominant color will be the black and blue.
 
 ######Bunker
 
-The bunker may garrison any four terran infantry units. While inside units may not be harmed by enemy fire although they are still affected by any affects they had prior to entering. While adept at dealing with en masse attacks of weak units, the bunker is vulnerable against heavy ones. Bunkers are effective holding off chokepoints when backed by missile turrets, goliaths and siege tanks.
+The bunker may garrison any four terran infantry units. While inside units may not be harmed by enemy fire although they are still affected by any affects they had prior to entering. While adept at dealing with en masse attacks of weak units, the bunker is vulnerable against heavy ones. Bunkers are effective holding off chokepoints when backed by missile turrets, goliaths and siege tanks. This kind of building will have a square shape that will demostrate his power and its structure will be painted with blue and black.
 
 ######Turret
-
+Is a defensive building that will have two missils weapons in their arms, and it will be useful to defense our space from the attacks of other races. Their missils will have a white color and the estructure will be blue and black. The base of this building will be painted wit black and yellow to show that this building is dangerous and strong.
 
 ######Barracks
 
-The barracks is one of the most essential buildings, producing 'first-tier' units. 
+The barracks is one of the most essential buildings, producing 'first-tier' units. The building will ha a sqaure shape with some legs to support the structure. Following the above descriptions, the color that will predominate in this building will be the blue and black. Moreover, this king of structure will have the shape of a spaceship. 
 
 ######Refinery
 A refinery is a somewhat ramshackle and antiquated terran structure, designed to speed up the arduous process of the vespene gas mining on the more desolate terran worlds within the Koprulu sector. Constructed on top of a geyser, the refinery processes the raw gas into a harvestable form and then automatically packages the gas into containers easily transportable by SCVs.
