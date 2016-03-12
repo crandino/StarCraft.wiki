@@ -163,17 +163,17 @@ Is a defensive building that will have two missils weapons in their arms, and it
 The barracks is one of the most essential buildings, producing 'first-tier' units. The building will ha a sqaure shape with some legs to support the structure. Following the above descriptions, the color that will predominate in this building will be the blue and black. Moreover, this king of structure will have the shape of a spaceship. 
 
 ######Refinery
-A refinery is a somewhat ramshackle and antiquated terran structure, designed to speed up the arduous process of the vespene gas mining on the more desolate terran worlds within the Koprulu sector. Constructed on top of a geyser, the refinery processes the raw gas into a harvestable form and then automatically packages the gas into containers easily transportable by SCVs.
+A refinery is a somewhat ramshackle and antiquated terran structure, designed to speed up the arduous process of the vespene gas mining on the more desolate terran worlds within the Koprulu sector. Constructed on top of a geyser, the refinery processes the raw gas into a harvestable form and then automatically packages the gas into containers easily transportable by SCVs. For this reason this kind of building will have the shape of a nuclear actor and their colors will be the blue and black again.
 
 ######Factory
-A factory is an automated terran structure which acts as the primary production center for vehicles, structures,and ammunition.
+A factory is an automated terran structure which acts as the primary production center for vehicles, structures,and ammunition.The factory is used to construct vultures, siege tanks and goliaths. For this reason its shape it will be like a tank and their colors will be like the above buildings.
 
 ######Engeenering bay 
-The engineering bay is a terran building used to improve the quality of weapons and armor fielded by infantry.
+The engineering bay is a terran building used to improve the quality of weapons and armor fielded by infantry. This kind of building will be painted with the colors blue and black and its shape will be a square with four legs. 
 
 ######Starport 
 He starport is an advanced terran structure, responsible for the construction and maintenance of all space-faring vehicles and starships. Along with featuring a number of landing pads, a control tower may be attached to coordinate the upgrading and construction of advanced vessels.
-Starports can function both terrestrially and as space stations.
+Starports can function both terrestrially and as space stations. For this reason, it would have a space to land the spaceships and it wuold be a high blue and black structure. 
 
 ######Armory 
 The armory is the structure where terran researchers and test groups work to develop improved materials for the weapons and armor used by terran vehicles and starships.
