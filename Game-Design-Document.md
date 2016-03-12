@@ -22,7 +22,7 @@ Most think that in 2491, Khoral IV was reducted to ashes because of their rebell
 Most think that in 2489, Jim Raynors established himself in New Sydney for 5 years.
 Most think that Achton Feld was the colonel that leaded the rebellious army of Khoral.
 
-But none know all this stories are false. 
+But none know all this stories are fake. 
 ### Gameplay features
 ### Units
 Introduction:
