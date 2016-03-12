@@ -244,3 +244,88 @@ The factory can add a machine shop to itself, enabling it to produce siege tanks
 | :------------- |:-------------| 
 | Hotkey     | C |
 | Cost     | 50 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 50 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 40 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+
+--------------------------------------------------------------------------------------------------------------------------
+
+#### Engineering Bay
+
+![Engineering Bay](https://lh6.googleusercontent.com/-oE8KXv632zg/VuPNrhshf7I/AAAAAAAABT8/13Iqvytym04XkJYGAShRiZWSEHO8LBO2Q/w145-h97-no/EngineeringBay_SC1_Game1.png)
+--
+
+The engineering bay upgrades the quality of weapons and armor used by terran infantry.
+
+##### About
+| Structure  |            | 
+| :------------- |:-------------| 
+| Race      | Terran |
+| Role      | Infantry research center |
+
+| Production  |            | 
+| :------------- |:-------------| 
+| Minerals     | 125 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png)|
+| Building time      | 60 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+| Produced from     | SCV (Builder Unit) |
+| Requires    | Command center |
+
+| Protection  |            | 
+| :------------- |:-------------| 
+| Hit points      | 850 |
+| Armor     | 1 |
+
+| Function  |            | 
+| :------------- |:-------------| 
+| Allows    | Missile turret |
+| Research     | * Infantry Weapones * Infantry Armor |
+
+##### Researched Upgrades
+
+###### Infantry Weapons 
+![Infantry Weapons](https://lh5.googleusercontent.com/-t3IqcOi9yio/VuPPd0d94YI/AAAAAAAABVE/de8zLdyE5U8GkBII7Oe6Pxt9nWt6z8QMw/w30-h31-no/UpgradeInfantryWeapons_Terran_SC1.png)
+* +1 bonus per attack per level for ghosts, and marines.
+* +2 bonus per attack per level for firebats.
+
+| Acquisition |            | 
+| :------------- |:-------------| 
+| Purchased from    | Engineering bay |
+| Hotkey     | W |
+
+| Level 1 |            | 
+| :------------- |:-------------| 
+| Cost     | 100 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 100 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 266 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+
+| Level 2 |            | 
+| :------------- |:-------------| 
+| Cost     | 175 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 175 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 298 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+| Required     | Science facility |
+
+| Level 3 |            | 
+| :------------- |:-------------| 
+| Cost     | 250 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 250 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 330 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+| Required     | Science facility |
+
+###### Infantry Armor 
+![Infantry Armor](https://lh6.googleusercontent.com/-OR9SUyIOeFA/VuPPd8Z9f2I/AAAAAAAABUo/9NT4VSY5wfwFJU_sD8rmldWFgtLIZXWeA/s30-no/UpgradeInfantryArmor_Terran_SC1.png)
+* +1 upgrade to armor per level for SCVs, marines, firebats, ghosts, and medics.
+
+| Acquisition |            | 
+| :------------- |:-------------| 
+| Purchased from    | Engineering bay |
+| Hotkey     | A |
+
+| Level 1 |            | 
+| :------------- |:-------------| 
+| Cost     | 100 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 100 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 266 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+
+| Level 2 |            | 
+| :------------- |:-------------| 
+| Cost     | 175 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 175 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 298 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+| Required     | Science facility |
+
+| Level 3 |            | 
+| :------------- |:-------------| 
+| Cost     | 250 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 250 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 330 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+| Required     | Science facility |
+
+##### Abilities
+
+Actually this building have not any abilitie.
