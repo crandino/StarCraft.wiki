@@ -10,5 +10,5 @@
 ***
 ###[Production Plan](https://github.com/crandino/StarCraft/wiki/Technical-Document)
 ***
-###[QA Plan](https://github.com/crandino/StarCraft/wiki/Technical-Document)
+###[QA Plan](https://github.com/crandino/StarCraft/wiki/QA-Plan)
 ***
