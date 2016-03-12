@@ -133,6 +133,8 @@ Large groups of mutalisks tend to clump together making them ideal targets for a
 Properties:
 ![Mutalisk](http://i.imgur.com/2BIa2oI.jpg)
 
+Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#game-design-document)
+
 ### Buildings
 
 ### Map
