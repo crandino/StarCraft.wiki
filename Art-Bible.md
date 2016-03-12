@@ -149,34 +149,35 @@ The Mutalisk is an evolved form of the mantis screamer species, but after the Ov
 ####Buildings
 ######Command Center
 
-Command centers, or "command posts",  were designed to be roving resource processors for Confederate prospectors. The command center can up stakes and move on to new mineral or vespene deposits. They also have the ability to manufacture SCVs and serve as the return point for mining vehicles. With pressed metal plates, command centers are heavily armored and sturdy, though are slow moving whilst in flight, where they are at their most vulnerable. To show that the game is developed in a future time, the sape of this building will be futurístic and it will be like a pyramid to show the importnce of this place in game. It will be large and his predominant color will be the black and blue.
+Command centers, or "command posts",  were designed to be roving resource processors for Confederate prospectors. The command center can up stakes and move on to new mineral or vespene deposits. They also have the ability to manufacture SCVs and serve as the return point for mining vehicles. With pressed metal plates, command centers are heavily armored and sturdy, though are slow moving whilst in flight, where they are at their most vulnerable. To show that the game is developed in a future time, the shape of this building will be futuristic, like a spaceship, and  to show the importance of this place it will be large and with the front door open to differentiate themselves from the rest of. Its predominant colors will be the black and blue.
 
 ######Bunker
 
-The bunker may garrison any four terran infantry units. While inside units may not be harmed by enemy fire although they are still affected by any affects they had prior to entering. While adept at dealing with en masse attacks of weak units, the bunker is vulnerable against heavy ones. Bunkers are effective holding off chokepoints when backed by missile turrets, goliaths and siege tanks. This kind of building will have a square shape that will demostrate his power and its structure will be painted with blue and black.
+The bunker may garrison any four terran infantry units. While inside units may not be harmed by enemy fire although they are still affected by any affects they had prior to entering. While adept at dealing with en masse attacks of weak units, the bunker is vulnerable against heavy ones. Bunkers are effective holding off chokepoints when backed by missile turrets, goliaths and siege tanks. This kind of building will have a square shape as a base and on the top of it will be circular structure and, a part from that, will have stairs in each side of the base to acces to this building. More over, this structure have a pyramidal shape that will demostrate his power and strength and, finally, its structure will be painted with blue and black.
 
 ######Turret
-Is a defensive building that will have two missils weapons in their arms, and it will be useful to defense our space from the attacks of other races. Their missils will have a white color and the estructure will be blue and black. The base of this building will be painted wit black and yellow to show that this building is dangerous and strong.
+Is a defensive building that will have two missils weapons in their arms, and it will be useful to defense our space from the attacks of other races. Their missils will have a white color and the estructure will be blue and black. The base of this building will be painted wit black and yellow to show that this building is dangerous and strong for the enemies.
 
 ######Barracks
 
-The barracks is one of the most essential buildings, producing 'first-tier' units. The building will ha a sqaure shape with some legs to support the structure. Following the above descriptions, the color that will predominate in this building will be the blue and black. Moreover, this king of structure will have the shape of a spaceship. 
+The barracks is one of the most essential buildings, producing 'first-tier' units. The building will ha a spaceship shape with some legs to support the structure. Following the above descriptions, the color that will predominate in this building will be the blue and black. To create this building we have inspired in satellite.
 
 ######Refinery
-A refinery is a somewhat ramshackle and antiquated terran structure, designed to speed up the arduous process of the vespene gas mining on the more desolate terran worlds within the Koprulu sector. Constructed on top of a geyser, the refinery processes the raw gas into a harvestable form and then automatically packages the gas into containers easily transportable by SCVs. For this reason this kind of building will have the shape of a nuclear actor and their colors will be the blue and black again.
+A refinery is a somewhat ramshackle and antiquated terran structure, designed to speed up the arduous process of the vespene gas mining on the more desolate terran worlds within the Koprulu sector. Constructed on top of a geyser, the refinery processes the raw gas into a harvestable form and then automatically packages the gas into containers easily transportable by SCVs. For this reason, this kind of building will have the shape of a nuclear reactor to identify this building with the extraction of gas and their colors will be the blue and black again.
 
 ######Factory
-A factory is an automated terran structure which acts as the primary production center for vehicles, structures,and ammunition.The factory is used to construct vultures, siege tanks and goliaths. For this reason its shape it will be like a tank and their colors will be like the above buildings.
+A factory is an automated terran structure which acts as the primary production center for vehicles, structures,and ammunition.The factory is used to construct vultures, siege tanks and goliaths. For this reason, its shape it will be like a tank, to identify this building more easily and their colors will be like the above buildings.
 
 ######Engeenering bay 
-The engineering bay is a terran building used to improve the quality of weapons and armor fielded by infantry. This kind of building will be painted with the colors blue and black and its shape will be a square with four legs. 
+The engineering bay is a terran building used to improve the quality of weapons and armor fielded by infantry. This kind of building will be painted with the colors blue and black and its shape will be li a laboratory with four legs. 
 
 ######Starport 
 He starport is an advanced terran structure, responsible for the construction and maintenance of all space-faring vehicles and starships. Along with featuring a number of landing pads, a control tower may be attached to coordinate the upgrading and construction of advanced vessels.
 Starports can function both terrestrially and as space stations. For this reason, it would have a space to land the spaceships and it wuold be a high blue and black structure. 
 
 ######Armory 
-The armory is the structure where terran researchers and test groups work to develop improved materials for the weapons and armor used by terran vehicles and starships.
+The armory is the structure where terran researchers and test groups work to develop improved materials for the weapons and armor used by terran vehicles and starships. It woul be a bigger structure and its shape will be as a little city with little edifications on their sides and its color woul be blue and black again.
 
 ####Game Objects
 ######The Bomb
+It would be an atomic bomb so its size will be large and it will be painted with two colors, yellow and balck, for two main reasons: the first one, to show that this object is very dangerous and not friendly, and the second reason, to identify more easily the bomb in the map.
