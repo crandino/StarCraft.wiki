@@ -73,16 +73,19 @@ First, i am going to describe the basic nomenclature and a brief description of 
 
 Having defined these four general categories, let's proceed to organise our risks and detail a contingency plan for each one of them.
 
-Memory Leaks -> Risk Reduction. By regularly using the tool Doctor Memory.
-PathFinding  -> Risk Reduction and Deferral. By avording this risk since the beginning of the project we reduce the   probability of being unable to properly create an optimized pathfinding. 
-Loss of key data -> Risk Reduction and Deferral. By saving copies of the original since the beginning of the project we can prevent major disaters. 
-Enemies AI don't work properly -> Risk Retention. If, by some means, our AI ends working different from what we intended, the best idea would be to hide those differences from the player so they are unnoticed and so the damage is rendered to the minimum. 
-Fog of war -> 
-
-
-
-
-
+|                          Risk                          |      Type of Coningency      |                                                                                                    Explanation                                                                                                   |
+|:------------------------------------------------------:|:----------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| Enemies AI doesn't work properly                       | Risk Retention and Reduction | If, by some means, our AI ends working different from what we intended, the best idea would be to hide those differences from the player so they are unnoticed and so the damage is rendered to the minimum.     |
+| Being unable to properly create an optimal pathfinding | Risk Reduction and Deferral  | By avording this risk since the beginning of the project we reduce the probability of being unable to properly create an optimized pathfinding.                                                                  |
+| Loss of key data                                       | Risk Reduction and Deferral. | By saving copies of the original since the beginning of the project we can prevent major disaters.                                                                                                               |
+| Memory Leaks                                           | Risk Reduction               | By regularly using the tool Doctor Memory we can reduce this risk to the minimum.                                                                                                                                |
+| Fog of war doesn't work properly                       | Risk Retention and Reduction | Again, if the fog of war ends up working different to what we expected, the best solution would be to hide those differences from the player so they are unnoticed and so the damage is rendered to the minimum. |
+| UI not accurately responsive                           | Risk reduction and Avoidance | If there are some elements that are not working properly getting rid of them might be the best idea for the viability of the project.                                                                            |
+| Implementing Units more troublesome than expected      | Risk Avoidance               | If there are some units that are causing too much trouble to implement or to make them work properly not implementing them might be the best idea.                                                               |
+| Balancing the game gets harder than expected           | Risk Retention               | If we are unable to properly balance the game to provide the best experience possible, the best we could do is present the most balanced version we have made.                                                   |
+| Map Logic messed up                                    | Risk Deferral and Reduction  | If we start working on the map logic since the beginning the chances of it being messed up will be way lower.                                                                                                    |
+| Malfunctioning of equipment (a.k.a. my PC is broken)   | Risk Reduction and Retention | If some of us is unable to work with his own PC has plenty of options to still work on the project. He can do the work at CITM or even work together with another member.                                        |
+| Illnes of a member team                                | Risk Reduction and Retention | There's nothing we can do about this, but we are eight, so if someone is unable to work beacuse of an illnes, the others can cover him.                                                                          |
 
 
 ## User Stories
