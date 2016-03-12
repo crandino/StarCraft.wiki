@@ -394,7 +394,7 @@ The armory provides upgrades for terran vehicle and starship armor and weaponry 
 | Production  |            | 
 | :------------- |:-------------| 
 | Minerals     | 100 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png)|
-| Gas    | 100 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png)|
+| Gas    | 50 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png)|
 | Building time      | 80 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
 | Produced from     | SCV (Builder Unit) |
 | Requires    | Factory |
@@ -415,7 +415,6 @@ The armory provides upgrades for terran vehicle and starship armor and weaponry 
 ![Vehicle Weapons](https://lh6.googleusercontent.com/-pjVDOWtf0cQ/VuPUzlWKTNI/AAAAAAAABW4/hKyAn6W1SRs2ANHAxCfsheGFo8cFLIWGQ/s30-no/InterVehicleWep_Terran_SC1.PNG)
 * +1 bonus to goliath ground attack per level
 * +4 to goliath air attack per level (+2 per missile)
-* +2 to vulture attack per level
 * +3 to siege tank tank mode attack per level
 * +5 for siege tank siege mode attack per level
 
