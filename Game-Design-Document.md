@@ -10,13 +10,10 @@ http://wiki.teamliquid.net/starcraft/Portal:Beginners
 4. [Narrative Structure](https://github.com/crandino/StarCraft/wiki/Cycle-of-game) 
 5. [Game Phases]
 6. [Units]
-   6.1 [Terran]
-   6.2 [Zerg]
+   6.1. [Terran]
+   6.2. [Zerg]
 7. Buildings 
-6. [Map](https://github.com/crandino/StarCraft/wiki/Map)   
-   6.1 [Logic](https://github.com/crandino/StarCraft/wiki/Logic)   
-   6.2 [Drawing](https://github.com/crandino/StarCraft/wiki/Drawing)     
-
+6. [Map](https://github.com/crandino/StarCraft/wiki/Map)
 
 ### Game pilars
 ### Narrative Structure
