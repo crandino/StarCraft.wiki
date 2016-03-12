@@ -1,7 +1,24 @@
 # Production Plan
 
 ## General Calendar of Work
-Before March 23 Release 0.1 Carpeta del CITM
+
+Before March 23 Release 0.1.0 Carpeta del CITM
+
+### External Calendar
+
+* April 15th:           Release 0.5.0 (a.k.a Prototype)
+* May 16th:             Release 0.8.0 (a.k.a Alpha)
+* May 31st to June 8th: Release 0.9.0 (a.k.a Beta)
+
+### Internal Calendar 
+
+* March 20th: Release 0.1.0
+* March 25th: Release 0.2.0 
+* April 1st:  Release 0.3.0 
+* April 8th:  Release 0.4.0
+* April 25th: Release 0.6.0
+* May 5th:    Releae  0.7.0
+
 ## Risk and Contingency List
 
 ### Risk Analysis
