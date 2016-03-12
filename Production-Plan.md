@@ -45,9 +45,9 @@ So, from here on, we will evaluate each of the risks found and organise them acc
  
 |                          Risk                          | Probability |    Impact   | Numerical Value |
 |:------------------------------------------------------:|:-----------:|:-----------:|:---------------:|
+| Enemies AI doesn't work properly                       | High        | High        | 32              |
 | Being unable to properly create an optimal pathfinding | Low         | Very High   | 32              |
 | Loss of key data                                       | Low         | Very High   | 32              |
-| Enemies AI doesn't work properly                       | High        | High        | 32              |
 | Memory Leaks                                           | Medium      | High        | 24              |
 | Fog of war doesn't work properly                       | Medium      | High        | 24              |
 | UI not accurately responsive                           | Medium      | High        | 24              |
