@@ -4,7 +4,7 @@
 
 Welcome to the technical document for our latest game Starcraft Last Hope.
 
-In this document you are going to find the following: the Code style, the versioning, the performance profiler tool, the branching, the UML, and so on.. (Aleix acaba aquesta part).
+In this document you are going to find the following: the Code style, the versioning, the target hardware, the performance profiler tool, the branching and the UML.
 
 Technical document for Starcraft Last Hope. Read carefully and come back any time you need to keep sure you are following the guidelines.
 
@@ -158,10 +158,13 @@ for(init; condition; increment)
 ```
 
 --------------------------------------------------------------------------------------------------------------------------
+###Target Hardware###
+
+PC 32bits with at least Windows 7
 
 
 
-
+--------------------------------------------------------------------------------------------------------------------------
 
 
 ###Performance Utility###
