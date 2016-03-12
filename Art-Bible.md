@@ -49,7 +49,34 @@ Terrans are basically "Humans". They are also the most divided of the 3 Starcraf
 
 ######Terran
 ######Ground Units:
-     
+
+|               |                          Unit                          |
+|---------------|:------------------------------------------------------:|
+|   Race        |                         Terran                         |
+|   Role        |                 Armored Assault Trooper                |
+| Armament      |                 Perdition flamethrower                 |
+| Protection    |                         CMC-660                        |
+|               |                       Properties                       |
+|     Size      |                          Small                         |
+|    Sight      |                            7                           |
+|               |                       Production                       |
+| Minerals      |                           50                           |
+| Supply        |                            1                           |
+| Build time    |                           24                           |
+| Produced by   |                        Barracks                        |
+| Hotkey        |                            F                           |
+| Gas           |                           25                           |
+| Requires      |                         Academy                        |
+|               |                         Movement                       |
+| Speed         |                            4                           |
+|               |                        Protection                      |
+| Hit points    |                           50                           |
+| Armor         |                            1                           |
+|               |                         Combat                         |
+| Ground attack |                     8 (x2 attacks)                     |
+| Cooldown      |                  22(11 with Stimpack)                  |
+| Attack range  |                            2                           |
+
 a)Marine: 
 
 Marines are the core infantry unit of the Terran military and always tend to have a stereotypical southern accent.       They are mostly government trained soldiers and militia but some are outlaws and renegades who are forced in serve time in the military instead of in prison. They have heavy (and very bulky) power armor which extends beyond the extremities of their bodies. To compensate with the weight they carry, Marines have special Gravity Boots, that not only allow them to move quickly but also to jump fairly high too.
