@@ -4,7 +4,7 @@
 
 Welcome to the technical document for our latest game Starcraft Last Hope.
 
-In this document you are going to find the following: The Code style, the performance profiler tool, the branching, the UML, and so on.. (Aleix acaba aquesta part).
+In this document you are going to find the following: the Code style, the versioning, the performance profiler tool, the branching, the UML, and so on.. (Aleix acaba aquesta part).
 
 Technical document for Starcraft Last Hope. Read carefully and come back any time you need to keep sure you are following the guidelines.
 
@@ -63,7 +63,7 @@ for(init; condition; increment)
 
 ###Versioning###
 
-<major>.<minor>.<revision>.<build number>
+**[major].[minor].[revision].[build_number]**
 
 ```
 ○ major: Full development cycle resulting in a Major upgrade.
@@ -76,6 +76,84 @@ for(init; condition; increment)
 ```
 
 
+**0.1**
+
+```
+○ map painting with layers
+○ camera
+```
+
+
+**0.2**
+
+```
+○ Entity manager
+○ basic UI
+```
+
+
+**0.3**
+
+```
+○ group pathfinding 
+○ initial base
+```
+
+
+**0.4**
+
+```
+○ basic enemy with basic logic and attack
+○ create units
+```
+
+
+**0.5**
+
+```
+○ wave system
+○ puntuation
+○ winning losing cicle
+```
+
+
+**0.6**
+
+```
+○ better UI
+○ mini map
+○ queue orders
+```
+
+
+**0.7**
+
+```
+○ fog of war
+○ construct buildings
+```
+
+
+**0.8**
+
+```
+○ particles
+○ all enemys
+```
+
+
+**0.9**
+
+```
+○ nuclear bomb system
+```
+
+
+**1.0**
+
+```
+○ 
+```
 
 --------------------------------------------------------------------------------------------------------------------------
 
