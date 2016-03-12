@@ -4,18 +4,18 @@
 
 ### External Calendar
 
-* April 15th:           Release 0.5.0 (a.k.a Prototype)
-* May 16th:             Release 0.8.0 (a.k.a Alpha)
-* May 31st to June 8th: Release 0.9.0 (a.k.a Beta)
+* April 15th:           Release 0.5.0.0 (a.k.a Prototype)
+* May 16th:             Release 0.8.0.0 (a.k.a Alpha)
+* May 31st to June 8th: Release 0.9.0.0 (a.k.a Beta)
 
 ### Internal Calendar 
 
-* March 20th: Release 0.1.0
-* March 25th: Release 0.2.0 
-* April 1st:  Release 0.3.0 
-* April 8th:  Release 0.4.0
-* April 25th: Release 0.6.0
-* May 5th:    Releae  0.7.0
+* March 20th: Release 0.1.0.0
+* March 25th: Release 0.2.0.0 
+* April 1st:  Release 0.3.0.0 
+* April 8th:  Release 0.4.0.0
+* April 25th: Release 0.6.0.0
+* May 5th:    Releae  0.7.0.0
 
 ## Risk and Contingency List
 
@@ -103,7 +103,7 @@ Having defined these four general categories, let's proceed to organise our risk
 | Illnes of a member team                                | Risk Reduction and Retention | There's nothing we can do about this, but we are eight, so if someone is unable to work beacuse of an illnes, the others can cover him.                                                                          |
 
 
-## User Stories
+## User Stories and Definition of Done
 
 
 
