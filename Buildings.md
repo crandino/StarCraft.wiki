@@ -329,3 +329,186 @@ The engineering bay upgrades the quality of weapons and armor used by terran inf
 ##### Abilities
 
 Actually this building have not any abilitie.
+
+--------------------------------------------------------------------------------------------------------------------------
+
+#### Starport
+
+![Starport](https://lh4.googleusercontent.com/-Jce_xLPTp5E/VuPS0P4BNpI/AAAAAAAABVc/5IyVUaFyxaM-WrIbLmXMgHBKSP2833cpw/w109-h107-no/Starport_SC1_Game1.png)
+--
+
+In StarCraft, the starport constructs the wraith, dropship, valkyrie, science vessel and battlecruiser.
+
+##### About
+| Structure  |            | 
+| :------------- |:-------------| 
+| Race      | Terran |
+| Role      | Aircraft production |
+
+| Production  |            | 
+| :------------- |:-------------| 
+| Minerals     | 150 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png)|
+| Gas     | 100 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABPA/6tIX3P9ffQkeNYdMMxpQ-45I84Era3PPQ/w15-h14-no/Gas_Terran_SC1.png)|
+| Building time      | 70 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+| Produced from     | SCV (Builder Unit) |
+| Requires    | Factory |
+| Hotkey    | S |
+
+| Protection  |            | 
+| :------------- |:-------------| 
+| Hit points      | 1300 |
+| Armor     | 1 |
+
+| Function  |            | 
+| :------------- |:-------------| 
+| Add-ons    | Control tower |
+| Produces     | * Wraith * Valkyrie (with control tower and armory) |
+| Allows     | Science facility |
+
+##### Abilities
+
+###### Build Control Tower
+![Control Tower](https://lh6.googleusercontent.com/-6f1dIWLp1zM/VuPS0MAD1lI/AAAAAAAABV8/egt8q9jZ9ukb_Os7-2XZ9rFW0MJQMhBmw/s30-no/Control_Tower_SC1_icon.png)
+The starport can add a control tower to itself, giving it the ability to produce advanced starships (Valkyries). The control tower also researches abilities and upgrades for the Wraith.
+
+| Usage  |            | 
+| :------------- |:-------------| 
+| Hotkey     | C |
+| Cost     | 50 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 50 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 40 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+
+--------------------------------------------------------------------------------------------------------------------------
+
+#### Armory
+
+![Armory](https://lh3.googleusercontent.com/-mLxvvBCfeA4/VuPUzOZvt6I/AAAAAAAABWQ/i1pQf6VlBjEVUf2GR-BNJk4QtNBJW24Cg/w102-h95-no/Armory_SC1_Game1.png)
+--
+
+The armory provides upgrades for terran vehicle and starship armor and weaponry and is required to build valkyries and goliaths.
+
+##### About
+| Structure  |            | 
+| :------------- |:-------------| 
+| Race      | Terran |
+| Role      | Vehicle and aircraft research center |
+
+| Production  |            | 
+| :------------- |:-------------| 
+| Minerals     | 100 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png)|
+| Gas    | 100 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png)|
+| Building time      | 80 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg) |
+| Produced from     | SCV (Builder Unit) |
+| Requires    | Factory |
+
+| Protection  |            | 
+| :------------- |:-------------| 
+| Hit points      | 750 |
+| Armor     | 1 |
+
+| Function  |            | 
+| :------------- |:-------------| 
+| Allows    | * Goliath * Valkyrie |
+| Research     | * Vehicle Weapons * Vehicle Plating * Ship Weapons * Ship Plating |
+
+##### Researched Upgrades
+
+###### Vehicle Weapons 
+![Vehicle Weapons](https://lh6.googleusercontent.com/-pjVDOWtf0cQ/VuPUzlWKTNI/AAAAAAAABW4/hKyAn6W1SRs2ANHAxCfsheGFo8cFLIWGQ/s30-no/InterVehicleWep_Terran_SC1.PNG)
+* +1 bonus to goliath ground attack per level
+* +4 to goliath air attack per level (+2 per missile)
+* +2 to vulture attack per level
+* +3 to siege tank tank mode attack per level
+* +5 for siege tank siege mode attack per level
+
+| Acquisition |            | 
+| :------------- |:-------------| 
+| Purchased from    | Armory |
+| Hotkey     | W |
+
+| Level 1 |            | 
+| :------------- |:-------------| 
+| Cost     | 100 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 100 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 266 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+
+| Level 2 |            | 
+| :------------- |:-------------| 
+| Cost     | 175 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 175 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 298 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+| Required     | Science facility |
+
+| Level 3 |            | 
+| :------------- |:-------------| 
+| Cost     | 250 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 250 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 330 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+| Required     | Science facility |
+
+###### Vehicle Plating 
+![Vehicle Plating](https://lh6.googleusercontent.com/-OKgu0n83cRI/VuPUzvRGCHI/AAAAAAAABW4/z7Qb7ovdcQwWUpnO1494vKwOyafSbXKXQ/s30-no/InterVehicleArm_Terran_SC1.PNG)
+* +1 bonus to armor for goliaths and siege tanks.
+
+| Acquisition |            | 
+| :------------- |:-------------| 
+| Purchased from    | Armory |
+| Hotkey     | P |
+
+| Level 1 |            | 
+| :------------- |:-------------| 
+| Cost     | 100 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 100 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 266 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+
+| Level 2 |            | 
+| :------------- |:-------------| 
+| Cost     | 175 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 175 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 298 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+| Required     | Science facility |
+
+| Level 3 |            | 
+| :------------- |:-------------| 
+| Cost     | 250 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 250 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 330 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+| Required     | Science facility |
+
+###### Ship Weaponns
+![Ship Weapons](https://lh6.googleusercontent.com/-tMLrin4gLIU/VuPUy7TSjnI/AAAAAAAABW4/yAljbGOq1CkyBKqMnpnBendaQUIJTiEFA/s30-no/InterShipWep_Terran_SC1.PNG)
+* +1 bonus to attack per level for Wraith ground attack and Valkyrie attack.
+* +2 bonus to attack per level for Wraith air attack
+
+| Acquisition |            | 
+| :------------- |:-------------| 
+| Purchased from    | Armory |
+| Hotkey     | S |
+
+| Level 1 |            | 
+| :------------- |:-------------| 
+| Cost     | 100 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 100 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 266 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+
+| Level 2 |            | 
+| :------------- |:-------------| 
+| Cost     | 150 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 150 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 298 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+| Required     | Science facility |
+
+| Level 3 |            | 
+| :------------- |:-------------| 
+| Cost     | 200 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 200 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 330 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+| Required     | Science facility |
+
+###### Ship Plating
+![Ship Plating](https://lh6.googleusercontent.com/-eXlHJL4YMd0/VuPUzJywsLI/AAAAAAAABW4/B0aNvC_NqXEJEowNUzrHu4ox3We2TE0lA/s30-no/InterShipArm_Terran_SC1.PNG)
+* +1 armor to Wraith and Valkyrie per level
+
+
+| Acquisition |            | 
+| :------------- |:-------------| 
+| Purchased from    | Armory |
+| Hotkey     | H |
+
+| Level 1 |            | 
+| :------------- |:-------------| 
+| Cost     | 150 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 150 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 266 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+
+| Level 2 |            | 
+| :------------- |:-------------| 
+| Cost     | 225 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 225 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 298 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+| Required     | Science facility |
+
+| Level 3 |            | 
+| :------------- |:-------------| 
+| Cost     | 300 ![Crystals](https://lh6.googleusercontent.com/-GzsEIWFVPV0/VuGxQPLNrhI/AAAAAAAABLw/j0kU0gyhAx0/s12-no/Minerals_Terran_SC1.png) 300 ![Gas](https://lh3.googleusercontent.com/-PTGZkqNg6F0/VuG4WTDZ_HI/AAAAAAAABOk/jjkbIzsr4Pk/w15-h14-no/Gas_Terran_SC1.png) 330 ![Seconds](https://lh5.googleusercontent.com/-aMpSAJVNvDc/VuGyEIDQfeI/AAAAAAAABM0/1EbGbEYHF8U/s15-no/Time_SC2_Game1.jpg)|
+| Required     | Science facility |
+
+##### Abilities
+
+Actually this building have not any abilitie.
