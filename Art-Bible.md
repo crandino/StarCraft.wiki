@@ -97,9 +97,13 @@ a)Valkyrie:
 
 The Valkyrie, an anti-fighter spacecraft, is only able to attack other air units. It is equipped with an array of H.A.L.O. cluster rockets, which cause area-of-effect damage to all air units in its attack radius.
 
+![Valkyrie](http://i.imgur.com/vClsU1E.jpg)
+
 b)Wraith:
 
 The Wraith is the primary offensive air unit available to the Terrans. It is equipped with burst lasers and anti-air Gemini missiles, as well as a cloaking system. Although it can attack both ground and air units, it is most effective against other air units. It is the most used vehicle in space warfare among the different factions. 
+
+![Wraith](http://i.imgur.com/zApKEIZ.jpg)
 
 ######Zerg
 ######Ground Units:
@@ -110,13 +114,19 @@ The most numerous of the Zerg units, Zerglings aren't especially powerful, but t
 
 They resemble somewhat of a cross between a velociraptor and a locust and are covered in a spiny exoskeleton but is rather thin compared to other Zerg units. They move around by sprinting on a set of powerful hind legs and forelegs (the former of which are webbed to indicate they might have some ability to swim, though they are granted no such feature in the game, and the latter of which are tipped with massive scythe-like claws for both attacking and burrowing underground). A third set of short limbs jut out behind its head and are used to maul its prey along with it sharp teeth and tusks.
 
+![Zerling](http://i.imgur.com/1AgLXU4.jpg)
+
 b)Hydra
 
-The Hydralisk is an evolved form of the Slothien a race controled by the overmind and developed through the Zerg strain. Through this strain they have become increasingly aggressive had have add the muscle structure augmented. The Hydralisk uses its serpentine body to move around, while it uses its big scythe-like arms to climb or propel itself faster or using them to attack close range (a gameplay concept that isn't put into effect until StarCraft II). Otherwise it will attack with its needle spines, which fire out of flaps on the Hydralisk's head and through evolution have become an even more potent defense system. These razor sharp spines can fire deep and its poison may may seep into its prey's wound. However, because of its low range, Hydralisks often prefer to burrow and hide to wait for the enemy to move closer. 
+The Hydralisk is an evolved form of the Slothien a race controled by the overmind and developed through the Zerg strain. Through this strain they have become increasingly aggressive had have add the muscle structure augmented. The Hydralisk uses its serpentine body to move around, while it uses its big scythe-like arms to climb or propel itself faster or using them to attack close range (a gameplay concept that isn't put into effect until StarCraft II). Otherwise it will attack with its needle spines, which fire out of flaps on the Hydralisk's head and through evolution have become an even more potent defense system. These razor sharp spines can fire deep and its poison may may seep into its prey's wound. However, because of its low range, Hydralisks often prefer to burrow and hide to wait for the enemy to move closer.
+
+![Hydra](http://i.imgur.com/e6IJlsu.jpg) 
 
 c)Lurker
 
 Hydralisks gained the ability to evolve into Lurkers. While they are completely defenceless on the ground, when burrowed, they are able to shoot super dense spikes through the soil that impale anyone or anything found near that area on the surface. As such, they're perfect for defence, and are often used as "mobile turrets" to push the front line of a battle forward.
+
+![Lurker](http://i.imgur.com/A6e0VhL.jpg)
 
 d)Ultralisk
 
@@ -124,10 +134,14 @@ The Ultralisk is the most physically powerful unit in the Zerg swarm. They are m
 
 The Ultralisk was brought into the Zerg Swarm after assimilating creatures known as Brontoliths and twisting their genetic code until evolving a giant monster capable of taking extreme punishment. The end result is the largest, toughest ground unit the Zerg can produce from their hatcheries. The Ultralisk serves as a tank, taking fire for less hardy Zerg and dealing damage with its giant unbreakable claws. Due to its sheer size it is unable to burrow underground and takes a long time to produce. It is also unable to attack aerial targets, making it helpless against flying enemies.
 
+![Ultralisk](http://i.imgur.com/awu0FgU.jpg)
+
 ######Aerial Units: 
            
 e)Mutalisk
 
 The Mutalisk is an evolved form of the mantis screamer species, but after the Overmind controled them and forced them to evolve with the Zerg strain they became a much more dangerous creature. The Mutalisk is an armor-cladded bat-like creature, which flies with its body in a C-shaped position. Its spine is developed such to allow it to fire tiny creatures (glaive wurms) in front of itself while attacking out of its half-tail-half-mouth other extremity. The wurms hit up to 3 targets exploding on each one as they consecutively get smaller with each self-detonation.  They have the ability to morph into two entirely different creatures, the Guardian and the Devourer.
+
+![Mutalisk](http://i.imgur.com/UJ2AReY.jpg)
 
 ###Game Objects & Buildings
