@@ -90,6 +90,8 @@ Having defined these four general categories, let's proceed to organise our risk
 
 ## User Stories
 
+
+
 ## Record of the meetings
 
 On this section, a log of the different meetings during all the development of the game will be recorded.
