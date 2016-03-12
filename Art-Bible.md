@@ -171,7 +171,7 @@ A factory is an automated terran structure which acts as the primary production 
 The engineering bay is a terran building used to improve the quality of weapons and armor fielded by infantry.
 
 ######Starport 
-he starport is an advanced terran structure, responsible for the construction and maintenance of all space-faring vehicles and starships. Along with featuring a number of landing pads, a control tower may be attached to coordinate the upgrading and construction of advanced vessels.
+He starport is an advanced terran structure, responsible for the construction and maintenance of all space-faring vehicles and starships. Along with featuring a number of landing pads, a control tower may be attached to coordinate the upgrading and construction of advanced vessels.
 Starports can function both terrestrially and as space stations.
 
 ######Armory 
