@@ -61,8 +61,9 @@ for(init; condition; increment)
 ```
 --------------------------------------------------------------------------------------------------------------------------
 
-###Versioning
-*<major>.<minor>.<revision>.<build number>*
+###Versioning###
+
+**<major>.<minor>.<revision>.<build number>**
 
 ```
 ○ major: Full development cycle resulting in a Major upgrade.
