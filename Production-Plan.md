@@ -123,24 +123,57 @@ Having defined these four general categories, let's proceed to organise our risk
 
 **Release 0.2.0.0**
 
-
+* The entity manager is perfectly implemented and it can handle all future entities that will be implemented.
+* A basic UI is perfectly functional and handles simple orders.
+* A unit from the Terran and one from the Zergs is correctly implemented and move correctlu through the map.
+* The logic of the map is correctly implemented. 
 
 **Release 0.3.0.0**
 
+* Units can be moved in groups without any problem. 
+* Pathfinding can handle orders from groups and is correctly implemented to handle requests to move from one corner of the map to the other. 
+* An initial base is correctly implemented and the building is perfectly functional.
+
 **Release 0.4.0.0**
+
+* An enemy AI is implemented and can handle simple orders.
+* The enemy AI follows a simple logic and is capable of attacking the player.
+* The player can create units at will but with a cost.
 
 **Release 0.5.0.0**
 
+* Wave system is implemented. This means an algorythm of generation has been established and is working perfectly.
+* A punctuation has been implemented so it can track the number of unities destroyed by the player.
+* A win/lose cycle has been established. It triggers upon allied base being destroyed or the player clearing a certain number of waves.
+
 **Release 0.6.0.0**
+
+* The basic UI is improved to match the real UI from Starcraft.
+* The mini map is implemented. It shows allied and enemy units. You can move the camera through the minimap.
 
 **Release 0.7.0.0**
 
+* Fog of war is implemented in the game. You can see further ahead of your range of vision. The minimap is all hidden except for the parts you already have seen. 
+* The player can build buildingds at will. The buildings can be constructed just in the parts designed to be build on. 
+
+
 **Release 0.8.0.0**
+
+* The system of particles is clearly implemented. Each one of them triggers perfectly.
+* All units are implemented in the game with all of their specific mechanics.
+* AI is improved to match that of the actual Starcraft.
 
 **Release 0.9.0.0**
 
+* The system of capture the flag that involves the ghost and the bomb is implemented.
+* The bomb appears at a random spot between three posible spwan points.
+* The player can retrive the bomb.
+
 **Release 1.0.0.0**
 
+* The player can activate the bomb to trigger the final stage of the game. 
+* Final waves are implemented and properly balanced. 
+* The general is gameplay is correctly balanced. 
 
 ## Record of the meetings
 
