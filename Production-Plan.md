@@ -117,9 +117,13 @@ Having defined these four general categories, let's proceed to organise our risk
 
 **Release 0.1.0.0**
 
-* 
+* The map is painted with its specific layers.
+* The camera moves when you approach the cursor to the borders. 
+* The camera slows at the beginning and the end of its movement. 
 
 **Release 0.2.0.0**
+
+
 
 **Release 0.3.0.0**
 
