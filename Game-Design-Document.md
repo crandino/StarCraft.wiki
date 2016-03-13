@@ -2,9 +2,9 @@
 
 ### Index
 
-1. [Intro](https://github.com/crandino/StarCraft/wiki/Intro)
-2. [Overview](https://github.com/crandino/StarCraft/wiki/Brief-description)
-3. [Objectives](https://github.com/crandino/StarCraft/wiki/Objectives)
+1. [Intro](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#intro)
+2. [Overview](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#overview)
+3. [Objectives](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#objectives)
 4. [Game Pillars](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#game-pilars)
 5. [Narrative Structure](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#narrative-structure)
 6. [Game Phases]
@@ -13,6 +13,44 @@
    7.2. [Zerg](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#zerg)
 8. [Buildings](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#buildings) 
 9. [Map](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#map)
+
+### Intro
+
+The end of times. The human race is beeing threatened by the zerg and the only hope is a group of marines that will give their life for a bomb.
+
+A bomb that is going to burn the zerg down when explodes.
+
+Are u going to help this marines? We need you!
+
+StarCraft: Last Hope
+
+### Overview
+
+In this game you will be a general, the only one that can organize a group of space marines to just save the whole world.
+
+To do this, you'll have some hard workers that will build all the defence buildings that you'd imagine. And maybe, if you ask for it, they can shoot some zerg from the command center.
+
+You'll need as much strategy as possible to fight all the waves of zerg that will attack your command center with no rest. There will be zerlings, bigger zerlings and the bigest zerling you can imagine.
+
+There are two races, and only one will be alive at the end of this game. The reason? The bomb. You (if you are human) need to find this bomb and make it explode, with the help of a super famous heroe, Jim Raynor, and an unknown ghost(nobody cares).
+
+Everyone knows how charm Raynor can be, and for that reason, all the marines that will fight on his side will have a bonus of zerg-killing-skill, try to use it wisely.
+
+Do you have the strategy? Do you know how are you going to build your base?
+
+Then let's kill some zerg!!
+
+Anytime you're ready - Jim Raynor
+
+### Objectives
+
+The main objective of this survival, is to survive. With all the help and strategy that you'll have, you need to fight all the zerg waves, and try to stay alive. Every marine down, and every defence building destroyed will lead you to the defeat, so be wise, and think that you are fighting to zerg, they are very smart, quick and very dangerous. But you have lots of bullets.
+
+You can be surviving forever, but i guess you dont want to, right? If you have read the overview, you might find some information about a bomb, a bomb to burn the zerg down. Yes, it exists. And this bomb will be your next objective. You will have the help of a ghost (master in finding destroying-zergs-bomb), and Raynor, the only one that knows the code to make it explode.
+
+Once you will find the bomb, you'll need to build a defence base around it and try to fight the biggest wave you'll ever see. You'll need this two characters mentioned before to make it possible and if the counter reach 0, easy win.
+
+Remember that if one of this characters (Ghost,Raynor) dies, you wont be able to find that bomb and make it explode, and the human race will be exterminated forever.
 
 ### Game pilars
 
