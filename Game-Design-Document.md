@@ -149,7 +149,7 @@ The ultralisk's attack is hardly impressive for its cost and high tier. Its main
 Properties:
 ![Ultralisk2](http://i.imgur.com/rwF9xXy.jpg)
 
-#####Ground Units:
+#####Air Units:
 ######Mutalisk
 The mutalisk's attack strikes three targets in succession, dealing 9 damage to the first, 3 to the second, and 1 to the last. Unlike many other air units, the mutalisk is small with light-type armor, making it more resistant to explosive damage, a common damage type found on anti-air units like dragoons and goliath. The mutalisk deals normal damage and is only affected by the armor of the target. Compared to the Wraith and scout, the mutalisk's attack is weaker and more easily affected by armor.
 
