@@ -18,7 +18,7 @@ The team, named as BrainWashing Studio, consists of 8 members. Each member will 
 
 ### Index
 1. **[History of Starcraft](https://github.com/crandino/StarCraft/wiki/History-of-Starcraft)**: History of the game, technical details and other similar games on the market.
-2. **[Game Document Design (GDD)](https://github.com/crandino/StarCraft/wiki/Game-Design-Document)**: Game pilars, narrative structure, controls and gameplay features.
+2. **[Game Design Document (GDD)](https://github.com/crandino/StarCraft/wiki/Game-Design-Document)**: Game pilars, narrative structure, controls and gameplay features.
 3. **[User Interface (UI)](https://github.com/crandino/StarCraft/wiki/UI-Document)**: Menus and HUD, from technical and artistic point of view.
 4. **[Art](https://github.com/crandino/StarCraft/wiki/Art-Bible)**: Original art, new concepts arts and art purpose.
 5. **[Audio](https://github.com/crandino/StarCraft/wiki/Audio)**: Music and sound effects used in the game.
