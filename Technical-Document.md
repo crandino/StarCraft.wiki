@@ -193,4 +193,4 @@ We are going to use brofiler as a tool to measure the performance of our methods
 
 [LINK](https://github.com/crandino/StarCraft/wiki/UML)
 
-
+[HOME] (https://github.com/crandino/StarCraft/wiki)
