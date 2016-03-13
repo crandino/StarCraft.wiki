@@ -7,7 +7,7 @@
 3. [Objectives](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#objectives)
 4. [Game Pillars](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#game-pilars)
 5. [Narrative Structure](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#narrative-structure)
-6. [Game Phases] (https://github.com/crandino/StarCraft/wiki/Game-Design-Document/_edit#game-phases)
+6. [Game Phases] (https://github.com/crandino/StarCraft/wiki/Game-Design-Document#game-phases)
 7. [Units](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#units)  
    7.1. [Terran](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#terran)  
    7.2. [Zerg](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#zerg)
