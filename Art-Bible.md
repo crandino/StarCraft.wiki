@@ -181,3 +181,8 @@ The armory is the structure where terran researchers and test groups work to dev
 ####Game Objects
 ######The Bomb
 It would be an atomic bomb so its size will be large and it will be painted with two colors, yellow and balck, for two main reasons: the first one, to show that this object is very dangerous and not friendly, and the second reason, to identify more easily the bomb in the map.
+
+####Animation 
+In this game the animations are made with differents sprites.In this kind of animations we can see how our character move, attack and die. For another part, the  buildings only have three sprites that are interpreted as animation while this building is being built by some characters.In this case, we consider that is not necessary introduce all this animations in this page because it would be a lot, so I will leave a link to access to the file where it is all the content.
+
+                   Link: https://drive.google.com/drive/folders/0BzGqEFWaEiuvbnhLX1lscWV0elk
