@@ -6,7 +6,7 @@
 ***
 ###[Technical Document](https://github.com/crandino/StarCraft/wiki/Technical-Document)
 ***
-###[User Interface Document](https://github.com/crandino/StarCraft/wiki/In-Game-UI)
+###[User Interface Document](https://github.com/crandino/StarCraft/wiki/UI-Document)
 ***
 ###[Production Plan](https://github.com/crandino/StarCraft/wiki/Production-Plan)
 ***
