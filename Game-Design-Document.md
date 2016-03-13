@@ -11,7 +11,7 @@
    6.1. [Terran]  
    6.2. [Zerg]
 7. [Buildings](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#buildings) 
-6. [Map](https://github.com/crandino/StarCraft/wiki/Map)
+6. [Map](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#Map)
 
 ### Game pilars
 ### Narrative Structure
