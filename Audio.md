@@ -77,7 +77,6 @@ Link to the building sounds library: [Library](https://drive.google.com/drive/fo
 * Tpgwht00 terran supply depot clicked
 * Tplwht00 Terran physics lab clicked
 * Trewht00 Terran refinery clicked
-* Trfwht00 
 * Trlwht00 Science facility clicked
 * Twpwht00 Engineering bay clicked
 
@@ -114,23 +113,27 @@ In this folder we have all the UI sounds of the Main menu:
 * Swishout - when the UI go out of screen  
 
 * Bullet folder
-In this folder we have all the shooting fx that we need for our game. 
-Terran Shoots
-Tmafir00 - Marine shooting
-Tphfi201 - wraith shooting
-Tgofir00 - goliath shooting
-Tnshit00 - firebat shooting
-Tghfir00 - Ghost shooting
-Ttafir00 - Tank shooting (tank mode)
-Ttahi200 - Tank shooting (siege mode)
-Valkyrie sound missing :( 
-Zergs Shoots
-Spooghit - hydralisk shooting
-Zmufir00 - mutalisk shooting
-Zquhit02 - zergling hitting
-Ultralisk sounds are on folder sounds/zerg/ultra
-Zulatt00 - ultralisk moving 
-Zulhit00- ultralisk hitting
-Lurker sounds are on folder sounds/zerg/hydra
-Zhypss01 - lurker burrow/unburrow
-Spifir00 - luker shootting
+
+In this folder we have all the shooting fx that we need for our game: 
+##### Terran Shoots
+* Tmafir00 - Marine shooting
+* Tphfi201 - wraith shooting
+* Tgofir00 - goliath shooting
+* Tnshit00 - firebat shooting
+* Tghfir00 - Ghost shooting
+* Ttafir00 - Tank shooting (tank mode)
+* Ttahi200 - Tank shooting (siege mode)
+* Valkyrie still missing
+
+##### Zergs Shoots
+* Spooghit - hydralisk shooting
+* Zmufir00 - mutalisk shooting
+* Zquhit02 - zergling hitting
+
+#### Ultralisk sounds are on folder sounds/zerg/ultra
+* Zulatt00 - ultralisk moving 
+* Zulhit00- ultralisk hitting
+
+#### Lurker sounds are on folder sounds/zerg/hydra
+* Zhypss01 - lurker burrow/unburrow
+* Spifir00 - luker shootting
