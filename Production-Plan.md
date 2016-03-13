@@ -247,4 +247,4 @@ Distribution of GDD remaining points:
 
 The project is currently in progress.
 
-[Home] (https://github.com/crandino/StarCraft/wiki)
+[HOME] (https://github.com/crandino/StarCraft/wiki)
