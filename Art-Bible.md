@@ -203,6 +203,9 @@ It would be an atomic bomb so its size will be large and it will be painted with
 ![Bomb](http://i.imgur.com/RagLAYi.jpg)
 
 ####Animation 
-In this game the animations are made with differents sprites.In this kind of animations we can see how our character move, attack and die. For another part, the  buildings only have three sprites that are interpreted as animation while this building is being built by some characters.In this case, we consider that is not necessary introduce all this animations in this page because it would be a lot, so I will leave a link to access to the file where it is all the content.
+In this game the animations are made with differents sprites.In this kind of animations we can see how our character move, attack and die. For another part, the  buildings only have three sprites that are interpreted as animation while this building is being built by some characters.In this case, we consider that is not necessary introduce all this animations in this page because it would be a lot, so I will leave a some examples:
 
-                   Link: https://drive.google.com/drive/folders/0BzGqEFWaEiuvbnhLX1lscWV0elk
+![Animation1](http://i.imgur.com/gr31OMl.png)
+![Animation2](http://i.imgur.com/j0V7Je1.png)
+
+                  
