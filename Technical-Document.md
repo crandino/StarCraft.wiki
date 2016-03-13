@@ -155,7 +155,7 @@ for(init; condition; increment)
 
 ```
 ○ finish nuclear bomb system
-○ coclude all things
+○ conclude all things
 ```
 
 --------------------------------------------------------------------------------------------------------------------------
