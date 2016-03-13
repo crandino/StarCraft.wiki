@@ -7,6 +7,7 @@ In this page you'll be able to find all the information about our in-game UI(Use
 ###Organization
 
 * Main HUD 
+* Resources
 * Icons
 * Cursor
 
@@ -30,16 +31,143 @@ The main UI is the most interactable part. It interacts with the player during a
 
 ***
 
+###Resources
+
+The player can find all the information about resources or base population in the right-up corner of the screen. There's information of the minerals, the vespene gas, the current population and the maximum population. 
+
+**Resources reference**:
+
+![](http://i.imgur.com/Bq2EzJi.jpg)
+
+***
+
 ###Icons
 
 In theese paragraphs you'll find the differents groups of icons. We've divided theese in order and unit icons.
 
 ##Order Icons
 
+* Move
+
+![](http://i.imgur.com/L6W6vWy.png)
+* Stop
+
+![](http://i.imgur.com/vd79BSW.png)
+* Attack
+
+![](http://i.imgur.com/vd79BSW.png)
+* Hold Position
+
+![](http://i.imgur.com/VMacpSI.png)
+
+* Extract
+
+![](http://i.imgur.com/edXXu5O.png)
+* Repair
+
+![](http://i.imgur.com/HI34F7A.png)
+* Cancel order
+
+![](http://i.imgur.com/MXTlp1C.png)
+
+##Terran Icons
+
+#Ground units:
+
+* Marines
+
+![](http://i.imgur.com/ngZ9jIk.png)
+
+* Firebat
+
+![]()
+
+* Medic
+
+![]()
+
+* Ghost
+
+![](http://i.imgur.com/bMs2lKF.png)
+
+* Tank
+
+![](http://i.imgur.com/2Y4orRR.png)
+
+* Goliath
+
+![]()
+
+#Air units: 
+
+* Valkyrie
+
+![]()
+
+* Wraith
+
+![](http://i.imgur.com/KJJfaGo.png)
 
 
+##Buildings
 
+**Command Center**
 
+![](http://i.imgur.com/MojBM30.png)
+
+**Barracks**
+
+![](http://i.imgur.com/adooOIr.png)
+
+**Bunker**
+
+![](http://i.imgur.com/Nk0LShv.png)
+
+**Missile Turret**
+
+![](http://i.imgur.com/YO6LRvd.png)
+
+**Refinery**
+
+![](http://i.imgur.com/ln7hoRB.png)
+
+**Factory**
+
+![](http://i.imgur.com/S9TzSX0.png)
+
+**Engineering Bay**
+
+![](http://i.imgur.com/lVhPB9J.png)
+
+**Starport**
+
+![](http://i.imgur.com/gpBUk8z.png)
+
+**Armory**
+
+![](http://i.imgur.com/gWshess.png)
+
+**Power-Up Bar**
+
+Concept
+
+***
+
+###Cursor
+
+In this points you'll find the different stats of the mouse in-game:
+
+![](http://i.imgur.com/YANoNeG.png)
+
+If we organize the stats per color(of the boxes) we find that:
+
+* Green: Idle
+* Brown: Select position in map
+* Blue: Hover on allied entity
+* Yellow: Hover on a resource
+* Orange: Hover on an enemy
+
+[HOME](https://github.com/crandino/StarCraft/wiki)
 
 
 
