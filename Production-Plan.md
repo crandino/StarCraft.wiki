@@ -105,6 +105,8 @@ So, from here on, we will evaluate each of the risks found and organise them acc
 | Malfunctioning of equipment (a.k.a. my PC is broken)   | Low         | Medium      | 8               |
 | Illnes of a member team                                | Very High   | Very Low    | 5               |
 
+Return to [index] (https://github.com/crandino/StarCraft/wiki/Production-Plan#index)
+
 ### Contingency Plan 
 
 So, how are we going to deal with all of this risks to minimize or even get rid of them? The answer is planning risks responses for the most important ones if not all of them. 
@@ -146,6 +148,8 @@ Return to [index] (https://github.com/crandino/StarCraft/wiki/Production-Plan#in
 * As a player I can move units using the mouse and order them to attack or build. 
 * As a player I can build my constructions to defend myself and buff my units.
 * As a player I can win or lose the game. 
+
+Return to [index] (https://github.com/crandino/StarCraft/wiki/Production-Plan#index)
 
 ### Definition of Done 
 
@@ -250,6 +254,8 @@ The documentation tasks have been distributed as:
 
 ***
 
+Return to [index] (https://github.com/crandino/StarCraft/wiki/Production-Plan#index)
+
 #### Meeting nº 2 (08/03/2016)
 
 * Members present: 8 out of 8
@@ -275,7 +281,9 @@ Distribution of GDD remaining points:
 * Description of all Units present in our mod: @AGM16
 * Descrition of all buildings present in our mod: 
 * Controls: 
-* Game Objective, how do waves work? All bomb-related gameplay: 
+* Game Objective, how do waves work? All bomb-related gameplay.
+
+Return to [index] (https://github.com/crandino/StarCraft/wiki/Production-Plan#index)
 
 ***  
  
