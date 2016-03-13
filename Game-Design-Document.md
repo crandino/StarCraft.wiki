@@ -7,7 +7,7 @@
 3. [Objectives](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#objectives)
 4. [Game Pillars](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#game-pilars)
 5. [Narrative Structure](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#narrative-structure)
-6. [Game Phases]
+6. [Game Phases] (https://github.com/crandino/StarCraft/wiki/Game-Design-Document/_edit#game-phases)
 7. [Units](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#units)  
    7.1. [Terran](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#terran)  
    7.2. [Zerg](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#zerg)
@@ -106,7 +106,39 @@ _And all this matter was just classified as “eliminating some perilous terrori
 
 [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
-### Gameplay features
+### Game phases
+
+Our game features some mechanics from survival games, tower defense and capture the flag. 
+The gameplay is divided into two phases.
+The first one includes the tower defense mechanisms.
+The second one includes the capture the flag mechanisms. 
+
+#####First phase
+
+The player has to survive upcoming waves of zergs (enemies) that will try to destroy his base. To do so he will have at his disposal a variety of terran units and buildings. One of this buildings will enhance troops skills, such as defense, attack or speed. Additionaly, there's a hero, Jim Raynor, a stronger unit that will apply a buff on units around him, increasing their attack speed. Raynor is a really strong unit against groups of weak units because of his aoe damage, coming from his deadly shotgun.    
+                                                                                   
+The player will have 3 minutes between waves to prepare his defenses. During this time, building and generating units takes no time. During the waves each building and unit will have his usual generation time.   
+                                                                      
+The total number of waves the player will have to survive is 5.
+ 
+* In the first wave the player will have to survive against 20 zerglings and 1 hydra. 
+* In the second wave the player will have to survive against 25 zerglings, 5 hydras and 1 mutalisk.
+* In the third wave the player will have to survive against 30 zerglings, 7 hydras and 3 mutalisk. 
+* In the forth wave the player will have to survive against 35 zerglings, 10 hydras and 5 mutalisk and 3 lurkers.
+* In the fifth wave the player will have to survive against 40 zerglings, 15 hydras and 7 mutalisk, 5 lurkers and 1 mutalisk.
+
+During the fifth wave the ghost will arrive, advancing the game to the second wave. 
+
+#####Second phase
+
+The anti-zerg bomb lands on a mysterious spot, out of three possible locations. The player will have to send the invisible ghost through the zergling troops and found it. When he does so, the game advances to the climax. Jim has to be moved to the bomb site (he is the only one who can activate the bomb) and then he has to be protected during 5 minutes (it's the time it takes to ready the bomb). 
+
+During this phase waves of zergs will be spawned at the same pace as phase one and will contain the same number of units as the fifth wave from the first phase. 
+
+#####Finale 
+
+The game ends on victory if the player is able to succesfully activate the bomb. If the player is wiped out by the zergs the game ends on defeat. 
+
 ### Units
 Introduction:
 #####Terran
