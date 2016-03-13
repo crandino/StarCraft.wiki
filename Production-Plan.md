@@ -4,18 +4,18 @@
 
 ### External Calendar
 
-* April 15th:           Release 0.5.0.0 (a.k.a Prototype)
-* May 16th:             Release 0.8.0.0 (a.k.a Alpha)
-* May 31st to June 8th: Release 0.9.0.0 (a.k.a Beta)
+* April 15th:           v0.5.0.0 (a.k.a Prototype)
+* May 16th:             v0.8.0.0 (a.k.a Alpha)
+* May 31st to June 8th: v0.9.0.0 (a.k.a Beta)
 
 ### Internal Calendar 
 
-* March 20th: Release 0.1.0.0
-* March 25th: Release 0.2.0.0 
-* April 1st:  Release 0.3.0.0 
-* April 8th:  Release 0.4.0.0
-* April 25th: Release 0.6.0.0
-* May 5th:    Releae  0.7.0.0
+* March 20th: v0.1.0.0
+* March 25th: v0.2.0.0 
+* April 1st:  v0.3.0.0 
+* April 8th:  v0.4.0.0
+* April 25th: v0.6.0.0
+* May 5th:    v0.7.0.0
 
 ## Risk and Contingency List
 
