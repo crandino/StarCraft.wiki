@@ -49,6 +49,7 @@
 * April 25th: v0.6.0.0
 * May 5th:    v0.7.0.0
 
+Return to [index] (https://github.com/crandino/StarCraft/wiki/Production-Plan#index)
 ## Risks and Contingency List
 
 ### Risk Analysis
@@ -134,6 +135,7 @@ Having defined these four general categories, let's proceed to organise our risk
 | Malfunctioning of equipment (a.k.a. my PC is broken)   | Risk Reduction and Retention | If some of us is unable to work with his own PC has plenty of options to still work on the project. He can do the work at CITM or even work together with another member.                                        |
 | Illnes of a member team                                | Risk Reduction and Retention | There's nothing we can do about this, but we are eight, so if someone is unable to work beacuse of an illnes, the others can cover him.                                                                          |
 
+Return to [index] (https://github.com/crandino/StarCraft/wiki/Production-Plan#index)
 
 ## User Stories and Definition of Done
 
@@ -207,6 +209,8 @@ Having defined these four general categories, let's proceed to organise our risk
 * Final waves are implemented and properly balanced. 
 * The general gameplay is correctly balanced. 
 
+Return to [index] (https://github.com/crandino/StarCraft/wiki/Production-Plan#index)
+
 ## Record of the meetings
 
 On this section, a log of the different meetings during all the development of the game will be recorded.
@@ -278,5 +282,7 @@ Distribution of GDD remaining points:
 ### Log of average devitation
 
 The project is currently in progress.
+
+Return to [index] (https://github.com/crandino/StarCraft/wiki/Production-Plan#index)
 
 [HOME] (https://github.com/crandino/StarCraft/wiki)
