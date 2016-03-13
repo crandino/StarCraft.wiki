@@ -5,5 +5,7 @@ This document provides a description of the StarCraft user interface at differen
 
 #####Organisation of the document
 
-* **Game Menu UI:** Provides all UI information about our game menu.
-* **In-Game UI:** Provides all UI information about our in-game interface. 
+* [**Game Menu UI:**](https://github.com/crandino/StarCraft/wiki/Game-Menu-UI)Provides all UI information about our game menu.
+* [**In-Game UI:**](https://github.com/crandino/StarCraft/wiki/In-Game-UI) Provides all UI information about our in-game interface. 
+
+[HOME](https://github.com/crandino/StarCraft/wiki)
