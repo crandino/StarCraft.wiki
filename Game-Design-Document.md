@@ -26,7 +26,7 @@ Are u going to help this marines? We need you!
 
 StarCraft: Last Hope
 
-[Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
+Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
 ### Overview
 
@@ -46,7 +46,7 @@ Then let's kill some zerg!!
 
 Anytime you're ready - Jim Raynor
 
-[Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
+Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
 ### Objectives
 
@@ -58,7 +58,7 @@ Once you will find the bomb, you'll need to build a defence base around it and t
 
 Remember that if one of this characters (Ghost,Raynor) dies, you wont be able to find that bomb and make it explode, and the human race will be exterminated forever.
 
-[Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
+Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
 ### Game pilars
 
@@ -68,7 +68,7 @@ Remember that if one of this characters (Ghost,Raynor) dies, you wont be able to
 
 * Resources Management
 
-[Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
+Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
 ### Narrative Structure
 
@@ -104,7 +104,7 @@ _In the end, there was no magical weapon that would instantly kill all zergs. It
 
 _And all this matter was just classified as “eliminating some perilous terrorists”._
 
-[Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
+Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
 ### Game phases
 
@@ -138,6 +138,8 @@ During this phase waves of zergs will be spawned at the same pace as phase one a
 #####Finale 
 
 The game ends on victory if the player is able to succesfully activate the bomb. If the player is wiped out by the zergs the game ends on defeat. 
+
+Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
 ### Units
 Introduction:
@@ -880,9 +882,9 @@ IMAGE
 
 ##### Abilities
 
-Actually this building has no abilities.
+By the moment this building has no abilities.
 
-[Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
+Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
 ### Map
 **_NOTE: THE MAP CAN CHANGE DURING THE DEVELOPMENT_**
