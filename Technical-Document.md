@@ -108,7 +108,7 @@ Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document
 ```
 
 
-**0.1**
+######0.1
 
 ```
 ○ map painting with layers
@@ -116,7 +116,7 @@ Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document
 ```
 
 
-**0.2**
+######0.2
 
 ```
 ○ Entity manager
@@ -125,7 +125,7 @@ Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document
 ```
 
 
-**0.3**
+######0.3
 
 ```
 ○ group pathfinding 
@@ -133,7 +133,7 @@ Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document
 ```
 
 
-**0.4**
+######0.4
 
 ```
 ○ basic enemy with basic logic and attack
@@ -141,7 +141,7 @@ Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document
 ```
 
 
-**0.5**
+######0.5
 
 ```
 ○ wave system
@@ -149,8 +149,7 @@ Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document
 ○ winning losing cicle
 ```
 
-
-**0.6**
+######0.6
 
 ```
 ○ better UI
@@ -159,7 +158,7 @@ Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document
 ```
 
 
-**0.7**
+######0.7
 
 ```
 ○ fog of war
@@ -167,7 +166,7 @@ Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document
 ```
 
 
-**0.8**
+######0.8
 
 ```
 ○ particles
@@ -175,14 +174,14 @@ Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document
 ```
 
 
-**0.9**
+######0.9
 
 ```
 ○ nuclear bomb basic system
 ```
 
 
-**1.0**
+######1.0
 
 ```
 ○ finish nuclear bomb system
