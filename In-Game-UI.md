@@ -80,11 +80,11 @@ In theese paragraphs you'll find the differents groups of icons. We've divided t
 
 * Firebat
 
-![]()
+![](http://i.imgur.com/7mY9eIr.png)
 
 * Medic
 
-![]()
+![](http://i.imgur.com/99lLOLl.png)
 
 * Ghost
 
@@ -96,13 +96,13 @@ In theese paragraphs you'll find the differents groups of icons. We've divided t
 
 * Goliath
 
-![]()
+![](http://i.imgur.com/BL33D90.png)
 
 #Air units: 
 
 * Valkyrie
 
-![]()
+![](http://i.imgur.com/ij8WS6f.png)
 
 * Wraith
 
