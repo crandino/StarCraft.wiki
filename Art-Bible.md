@@ -42,7 +42,7 @@ The windows contain the following information:
 * Amount of materials you have.
 
 
-###                             Characters & Enemies(Part Adri)(ongoing)
+###                             Characters & Enemies
 
 ####Introduction:
 Terrans are basically "Humans". They are also the most divided of the 3 Starcraft races. They are in different factions that are all competing with each other to become the most dominant. Most of the Terrans in Starcraft are descendants of a crashed criminals holding ship. They are also the most mobile of the 3 races and are the best adapters. Terrans use their technology to survive. They are known to use powerful vehicles, body enhancements through drugs or technology integration. Terrans also seem to have telekinetic and or physic abilities, the Protoss seem to have an incredibly more advanced version of this though. The Terrans also build mechanized tools and buildings. They combine all of this to become a powerful force among the other more advanced species. They seem to be the perfect balance between organic and technological power. So, from this text of the Terran race we are going to do the artistic description their units.
@@ -71,13 +71,13 @@ The Medic is a support unit that has the ability to heal injured allies. So, we 
 ![Medic](http://i.imgur.com/E4bCZtE.jpg)
 
 
-d)Ghost:(ongoing)
+d)Ghost
 
 The Ghosts are gifted espionage units. They are adopted by the confederacy at an early age, when they first show signs of physics abilities. They wear state of the art stealth technology which renders them completely invisible in normal conditions. They are equipped with powerful C-10 canister rifles, effective at long range. How you can see in the image, this character it would be a woman for two main reasons: the first reason, because their are more flexible than a man, so in this kind of character it would be useful, and the second reason, because their are more agile than man. Moreover, like ghosts are silent, we have wanted to show that characteristic making the dress very simple and not heavy.
 
 ![Ghost](http://i.imgur.com/5bm3e5y.jpg)
                       
-e)Tank:(ongoing)
+e)Tank
 
 The Siege Tank is one of the most powerful units available to the Terrans. It is equipped with two 80mm plasma cannons and a 120mm Shock Cannon. The latter attack is very powerful, but has a short range and requires the unit to enter 'siege mode' before using the attack.
 
@@ -85,7 +85,7 @@ The Siege Tank fixes this by mounting a large artillery cannon on treads, allowi
 
 ![Tank](http://i.imgur.com/fV7SJwO.jpg)
                         
-f)Goliath:(ongoing) 
+f)Goliath
 
 The Goliath is a combat mech unit equipped with anti-armor auto-annons, as well as an array of anti-air Hellfire missiles.
 It is a twelve foot tall, all-terrain combat walker designed to support marine forces. Originally designed for the Kel-Morian Combine, the blueprints were stolen and the design has become quite popular among the various Terran factions. Armed with twin 30mm autocannons and Hellfire anti-air missiles, the Goliath provides effective support for ground forces. So, this unit will have a human shape, with two legs and two arms, to identify easily that this unit is from Terran Race.Moreover, their colors will be red and black two show that they are powerful and dangerous.    
