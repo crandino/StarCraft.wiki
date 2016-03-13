@@ -15,6 +15,13 @@
 9. [Map](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#map)
 
 ### Game pilars
+
+* Badass Hero
+
+* Wave Survival
+
+* Resources Management
+
 ### Narrative Structure
 
 _Most think that in 2491, Korhal IV was reduced to ashes because of their rebellion against the Confederacy._                                                                
