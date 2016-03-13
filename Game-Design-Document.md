@@ -812,7 +812,6 @@ In this map we defend a Terran base in the center of the map. The reason behind 
 ######Entrances
 ![IMAGE OF THE MAP-ENTRANCES LAYER](http://i.imgur.com/QqF4tmh.jpg)
 
-### ----Translated^
 
 
 North entry is larger than the other two because we want to enrich the gameplay. The player must elaborate a better strategy to cover this large area of his base. The south- west and south-east area are small entrances to the base that come from mountainous areas of medium size. This areas are smaller because we want areas that the player can elaborate a faster strategy than the used in the north entrance. With the elevated areas, the player can defend this entrances more efficiently.
