@@ -1,5 +1,15 @@
 In this page we will determine how the QA section will work, how we classify the bugs and how we'll fix them 
 
+###Index
+
+[Stabilization procedure] (https://github.com/crandino/StarCraft/wiki/QA-Plan#stabilization-procedure)
+
+[Bug Classification] (https://github.com/crandino/StarCraft/wiki/QA-Plan#bug-classification)
+
+[PlayTesting] (https://github.com/crandino/StarCraft/wiki/QA-Plan#playtesting)
+
+[HOME] (https://github.com/crandino/StarCraft/wiki)
+
 ###Stabilization procedure
 #####How stabilization will happen in Starcraft: Last Hope
 
@@ -16,6 +26,7 @@ _e.g. Changes in console module_
 * Fourth number is for build number.
 _e.g. Any commit_
 
+Return to [index] (https://github.com/crandino/StarCraft/wiki/QA-Plan#index)
 ***
 
 ###Bug Classification
@@ -51,6 +62,8 @@ To notify the bugs to the development team, we will use the following table.
 ![Repro_case](http://i.imgur.com/jpBwTgt.png) 
 
 This table should be accompanied by a screenshot of the bug.
+
+Return to [index] (https://github.com/crandino/StarCraft/wiki/QA-Plan#index)
 
 ***
 
@@ -88,5 +101,6 @@ In the following chart, we will determine how the process in Alpha stage will be
    **[LINK](http://i.imgur.com/XHiPn4s.png)**
 ![beta_flow](http://i.imgur.com/XHiPn4s.png)
 
+Return to [index] (https://github.com/crandino/StarCraft/wiki/QA-Plan#index)
 
 ***
