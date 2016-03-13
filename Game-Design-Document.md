@@ -5,13 +5,13 @@
 1. [Intro](https://github.com/crandino/StarCraft/wiki/Intro)
 2. [Overview](https://github.com/crandino/StarCraft/wiki/Brief-description)
 3. [Objectives](https://github.com/crandino/StarCraft/wiki/Objectives)
-4. [Narrative Structure](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#Narrative-Structure)
+4. [Narrative Structure](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#narrative-structure)
 5. [Game Phases]
 6. [Units]  
    6.1. [Terran]  
    6.2. [Zerg]
 7. [Buildings](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#buildings) 
-6. [Map](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#Map)
+6. [Map](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#map)
 
 ### Game pilars
 ### Narrative Structure
