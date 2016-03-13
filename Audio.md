@@ -1,5 +1,5 @@
 ## Audio Bible
---
+
 This document describes all sounds will use this Starcraft mod.
 
 ### Audio Style
