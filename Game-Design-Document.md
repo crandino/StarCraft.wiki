@@ -1,7 +1,5 @@
 # Game Design Document
 
-http://wiki.teamliquid.net/starcraft/Portal:Beginners
-
 ### Index
 
 1. [Intro](https://github.com/crandino/StarCraft/wiki/Intro)
