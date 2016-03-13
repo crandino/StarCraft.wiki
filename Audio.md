@@ -11,13 +11,13 @@ Link to the unit sounds library: [Library](https://drive.google.com/drive/folder
 ### Units
 
 #### Advisor
-* Taderr00-Not enough minerals
-* Taderr01-Insufficient Gas
-* Taderr05-Can't attack to the objective
-* Taderr06-Not enough energy
-* Tadupd00- when the base is being attacked
-* Tadupd01- when a unit is being attacked
-* Tadupd06- When a upgrade is done
+* Taderr00 Not enough minerals
+* Taderr01 Insufficient Gas
+* Taderr05 Can't attack to the objective
+* Taderr06 Not enough energy
+* Tadupd00 When the base is being attacked
+* Tadupd01 When a unit is being attacked
+* Tadupd06 When a upgrade is done
 
 #### Tank
 * Ttadth00 Death
