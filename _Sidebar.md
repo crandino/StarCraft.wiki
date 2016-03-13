@@ -16,3 +16,5 @@
 ***
 ###[QA Plan](https://github.com/crandino/StarCraft/wiki/QA-Plan)
 ***
+###[UML](https://github.com/crandino/StarCraft/wiki/uml)
+***
