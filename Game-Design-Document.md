@@ -14,6 +14,8 @@
 8. [Buildings](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#buildings) 
 9. [Map](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#map)
 
+[HOME] (https://github.com/crandino/StarCraft/wiki)
+
 ### Intro
 
 The end of times. The human race is beeing threatened by the zerg and the only hope is a group of marines that will give their life for a bomb.
@@ -23,6 +25,8 @@ A bomb that is going to burn the zerg down when explodes.
 Are u going to help this marines? We need you!
 
 StarCraft: Last Hope
+
+[Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
 ### Overview
 
@@ -42,6 +46,8 @@ Then let's kill some zerg!!
 
 Anytime you're ready - Jim Raynor
 
+[Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
+
 ### Objectives
 
 The main objective of this survival, is to survive. With all the help and strategy that you'll have, you need to fight all the zerg waves, and try to stay alive. Every marine down, and every defence building destroyed will lead you to the defeat, so be wise, and think that you are fighting to zerg, they are very smart, quick and very dangerous. But you have lots of bullets.
@@ -52,6 +58,8 @@ Once you will find the bomb, you'll need to build a defence base around it and t
 
 Remember that if one of this characters (Ghost,Raynor) dies, you wont be able to find that bomb and make it explode, and the human race will be exterminated forever.
 
+[Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
+
 ### Game pilars
 
 * Badass Hero
@@ -59,6 +67,8 @@ Remember that if one of this characters (Ghost,Raynor) dies, you wont be able to
 * Wave Survival
 
 * Resources Management
+
+[Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
 ### Narrative Structure
 
@@ -93,6 +103,8 @@ _Miraculously, Raynor survived the nuclear bomb. Maybe it was his newly designed
 _In the end, there was no magical weapon that would instantly kill all zergs. It was just an ordinary Apocalypse-class nuclear bomb. This was the secret mission Raynor had been entrusted with: lie to everyone so they will happily help you kill all living things on Khoral._  
 
 _And all this matter was just classified as “eliminating some perilous terrorists”._
+
+[Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
 ### Gameplay features
 ### Units
@@ -836,7 +848,9 @@ IMAGE
 
 ##### Abilities
 
-Actually this building have not any abilitie.
+Actually this building has no abilities.
+
+[Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
 ### Map
 **_NOTE: THE MAP CAN CHANGE DURING THE DEVELOPMENT_**
