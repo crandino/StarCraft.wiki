@@ -1,12 +1,12 @@
 ## Audio Bible
 
-This document describes all sounds will use this Starcraft mod.
+This document describes all the sounds that will use in Starcraft: Last Hope.
 
 ### Audio Style
-Our game is about last hope on Terran race against Zerg, so our audo style will be based on a futuristic sounds with a war style like walkie talkie sound. All sounds are made to translate the feeling of a futuristic war to the player so we use sounds with less trebles and more deep or base sounds.
+Our game is about last hope on Terran race against Zerg, so our audio style will be based on a futuristic sounds with a war style like walkie talkie sound. All sounds are made to translate the feeling of a futuristic war to the player so we use sounds with less trebles and more deep or base sounds.
 
 ### Terran
-Link to the unit sounds library: [Library](https://drive.google.com/drive/folders/0B9I2h1OcFsNmZ1BzYUlLRUJCeTQ)
+[Link](https://drive.google.com/drive/folders/0B9I2h1OcFsNmZ1BzYUlLRUJCeTQ) to the unit sounds library. 
 
 ### Units
 
@@ -16,8 +16,8 @@ Link to the unit sounds library: [Library](https://drive.google.com/drive/folder
 * Taderr05 Can't attack to the objective
 * Taderr06 Not enough energy
 * Tadupd00 When the base is being attacked
-* Tadupd01 When a unit is being attacked
-* Tadupd06 When a upgrade is done
+* Tadupd01 When an unit is being attacked
+* Tadupd06 When an upgrade is done
 
 #### Tank
 * Ttadth00 Death
@@ -56,83 +56,91 @@ Link to the unit sounds library: [Library](https://drive.google.com/drive/folder
 * Tgoyes00-03 Moving
 
 #### Valkyrie
-* Valkyrie folder
+* Tvalrdy00 Ready
+* Tvalpss00-03 Clicked
+* Tvalwht00-03 Focused and click enemy
+* Tvalyes00-03 Moving
 
 #### Wraith
-* Wraith folder
+* twrardy00 Ready
+* twrapss00-04 Clcked 
+* twrawht00-01 Focused and click enemy
+* twrayes00-02 Moving
 
 ### Buildings
-Link to the building sounds library: [Library](https://drive.google.com/drive/folders/0B9I2h1OcFsNmZXBIcHc5ZWczNFk)
+[Link](https://drive.google.com/drive/folders/0B9I2h1OcFsNmZXBIcHc5ZWczNFk) to the building sounds library. 
 
-* Onfirlrg  Build on fire
-* Tacwht00 academy clicked
-* Tclwht00 armory clicked
+* Onfirlrg Build on fire
+* Tacwht00 Academy clicked
+* Tclwht00 Armory clicked
 * Tcssca00 Comsat sweep
 * Tcswht00 Comsat clicked
 * Tddwht00 Terran control tower
 * Tglwht00 Terran cover ops clicked
 * Tmswht00 Terran machine shop clicked
 * Tmtwht00 Terran missile turret clicked
-* Tnswht00  Terran nuclear silo
-* Tpgwht00 terran supply depot clicked
+* Tnswht00 Terran nuclear silo
+* Tpgwht00 Terran supply depot clicked
 * Tplwht00 Terran physics lab clicked
 * Trewht00 Terran refinery clicked
 * Trlwht00 Science facility clicked
 * Twpwht00 Engineering bay clicked
 
 ### Zerg
-Link to the unit sounds library: [Library](https://drive.google.com/drive/folders/0B9I2h1OcFsNmZXBIcHc5ZWczNFk)
+[Link](https://drive.google.com/drive/folders/0B9I2h1OcFsNmaERvS0lWdnlRbm8) to the unit sounds library. 
 (We just need death sounds for the enemies)
 
 #### Zergling
-* Zzedth00 - zergling death
+* Zzedth00 - Zergling death
 
 #### Hydralisk/Lurker
-* Zhydth00 - hydralisk/lurker death
+* Zhydth00 - Hydralisk/Lurker death
 
 #### Ultralisk
-* Zuldth00 - ultralisk death
+* Zuldth00 - Ultralisk death
 
 #### Mutalisk
-* Zmudth00 - mutalisk death
+* Zmudth00 - Mutalisk death
 
 ### SFX
-* Misc folder (https://drive.google.com/drive/folders/0B9I2h1OcFsNmRURUMG5GeXcwNkE )
+* **[Misc folder](https://drive.google.com/drive/folders/0B9I2h1OcFsNmRURUMG5GeXcwNkE)**
 
 In this folder we have all the sounds related with explosions, take off and landing units etc. Also, in this folder we have the click button sound that is named button.wav 
 
-* Glue folder (https://drive.google.com/drive/folders/0B9I2h1OcFsNmMzVmLTM4TmFBSmc )
+* **[Glue folder](https://drive.google.com/drive/folders/0B9I2h1OcFsNmMzVmLTM4TmFBSmc)**
 
 In this folder we have all the UI sounds of the Main menu:
-* Mousedown2 - click UI element on Menu  
-* Mouseover - Mouse hover on UI element on Menu  
-* Scorefill - score counter working  
-* Scorefillend - when score counter stops   
-* Swishin - when the UI comes to screen  
-* Swishlock - when the UI locks on screen  
-* Swishout - when the UI goes out of screen  
+   * Mousedown2 - click UI element on Menu  
+   * Mouseover - mouse hover on UI element on Menu  
+   * Scorefill - score counter working  
+   * Scorefillend - when score counter stops   
+   * Swishin - when the UI comes to screen  
+   * Swishlock - when the UI locks on screen  
+   * Swishout - when the UI goes out of screen  
 
-* Bullet folder
+* **[Bullet folder](https://drive.google.com/drive/folders/0B9I2h1OcFsNmQ3RYdGJUOGFDSzg)**
 
 In this folder we have all the shooting fx that we need for our game: 
 ##### Terran Shoots
 * Tmafir00 - Marine shooting
-* Tphfi201 - wraith shooting
-* Tgofir00 - goliath shooting
-* Tnshit00 - firebat shooting
+* Tphfi201 - Wraith shooting
+* Tgofir00 - Goliath shooting
+* Tnshit00 - Firebat shooting
 * Tghfir00 - Ghost shooting
 * Ttafir00 - Tank shooting (tank mode)
 * Ttahi200 - Tank shooting (siege mode)
+* tvalfir00 - Valkyrie shooting
 
 ##### Zergs Shoots
-* Spooghit - hydralisk shooting
-* Zmufir00 - mutalisk shooting
-* Zquhit02 - zergling hitting
+* Spooghit - Hydralisk shooting
+* Zmufir00 - Mutalisk shooting
+* Zulhit00 - Zergling hitting
 
-#### Ultralisk sounds are on folder sounds/zerg/ultra
-* Zulatt00 - ultralisk moving 
-* Zulhit00- ultralisk hitting
+#### Ultralisk sounds
+* Zulatt00 - Ultralisk moving 
+* Zulhit00 - Ultralisk hitting
 
-#### Lurker sounds are on folder sounds/zerg/hydra
-* Zhypss01 - lurker burrow/unburrow
-* Spifir00 - luker shootting
+#### Lurker sounds
+* burrowdn - Lurker burrow
+* burrowup - Lurker unburrow
+* Spifir00 - Luker shootting
