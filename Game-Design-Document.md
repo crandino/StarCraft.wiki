@@ -5,7 +5,7 @@
 1. [Intro](https://github.com/crandino/StarCraft/wiki/Intro)
 2. [Overview](https://github.com/crandino/StarCraft/wiki/Brief-description)
 3. [Objectives](https://github.com/crandino/StarCraft/wiki/Objectives)
-4. [Game Pillars](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#game-pillars)
+4. [Game Pillars](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#game-pilars)
 5. [Narrative Structure](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#narrative-structure)
 6. [Game Phases]
 7. [Units](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#units)  
