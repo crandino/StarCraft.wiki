@@ -24,6 +24,8 @@
 
 [Performance Utility] (https://github.com/crandino/StarCraft/wiki/Technical-Document#performance-utility)
 
+[HOME] (https://github.com/crandino/StarCraft/wiki)
+
 ###Introduction###
 
 Welcome to the technical document for our latest game Starcraft Last Hope.
@@ -31,6 +33,8 @@ Welcome to the technical document for our latest game Starcraft Last Hope.
 In this document you are going to find the following: the Code style, the versioning, the target hardware, the branching policy, the performance profiler tool and the UML.
 
 Technical document for Starcraft Last Hope. Read carefully and come back any time you need to keep sure you are following the guidelines.
+
+Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document#index)
 
 --------------------------------------------------------------------------------------------------------------------------
 
@@ -84,6 +88,9 @@ for(init; condition; increment)
 	
 }
 ```
+
+Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document#index)
+
 --------------------------------------------------------------------------------------------------------------------------
 
 ###Versioning###
@@ -182,12 +189,14 @@ for(init; condition; increment)
 ○ conclude all things
 ```
 
+Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document#index)
+
 --------------------------------------------------------------------------------------------------------------------------
 ###Target Hardware###
 
 PC 32bits with at least Windows 7
 
-
+Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document#index)
 
 --------------------------------------------------------------------------------------------------------------------------
 
@@ -195,7 +204,7 @@ PC 32bits with at least Windows 7
 
 We will only make a branch for testing code or parallel work while fixing bugs.
 
-
+Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document#index)
 
 --------------------------------------------------------------------------------------------------------------------------
 
@@ -210,6 +219,7 @@ We are going to use brofiler as a tool to measure the performance of our methods
 
 [Brofiler Tutorial](https://github.com/bombomby/brofiler/wiki )
 
+Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document#index)
 
 --------------------------------------------------------------------------------------------------------------------------
 
@@ -217,4 +227,3 @@ We are going to use brofiler as a tool to measure the performance of our methods
 
 [LINK](https://github.com/crandino/StarCraft/wiki/UML)
 
-[HOME] (https://github.com/crandino/StarCraft/wiki)
