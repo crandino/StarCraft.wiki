@@ -244,3 +244,7 @@ Distribution of GDD remaining points:
 ***  
  
 ### Log of average devitation
+
+The project is currently in progress.
+
+[Home] (https://github.com/crandino/StarCraft/wiki)
