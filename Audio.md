@@ -99,7 +99,7 @@ Link to the unit sounds library: [Library](https://drive.google.com/drive/folder
 ### SFX
 * Misc folder (https://drive.google.com/drive/folders/0B9I2h1OcFsNmRURUMG5GeXcwNkE )
 
-In this folder we have all the sounds related with explosions, take off and landing units etc. you can take whatever sound you want for explosions. Also, in this folder we have the click button sound that is named button.wav 
+In this folder we have all the sounds related with explosions, take off and landing units etc. Also, in this folder we have the click button sound that is named button.wav 
 
 * Glue folder (https://drive.google.com/drive/folders/0B9I2h1OcFsNmMzVmLTM4TmFBSmc )
 
@@ -110,7 +110,7 @@ In this folder we have all the UI sounds of the Main menu:
 * Scorefillend - when score counter stops   
 * Swishin - when the UI comes to screen  
 * Swishlock - when the UI locks on screen  
-* Swishout - when the UI go out of screen  
+* Swishout - when the UI goes out of screen  
 
 * Bullet folder
 
@@ -123,7 +123,6 @@ In this folder we have all the shooting fx that we need for our game:
 * Tghfir00 - Ghost shooting
 * Ttafir00 - Tank shooting (tank mode)
 * Ttahi200 - Tank shooting (siege mode)
-* Valkyrie still missing
 
 ##### Zergs Shoots
 * Spooghit - hydralisk shooting
