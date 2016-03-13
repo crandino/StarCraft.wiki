@@ -7,7 +7,7 @@
 3. [Objectives](https://github.com/crandino/StarCraft/wiki/Objectives)
 4. [Narrative Structure](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#narrative-structure)
 5. [Game Phases]
-6. [Units]  
+6. [Units](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#units)  
    6.1. [Terran]  
    6.2. [Zerg]
 7. [Buildings](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#buildings) 
