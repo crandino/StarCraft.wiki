@@ -173,7 +173,7 @@ Having defined these four general categories, let's proceed to organise our risk
 
 * The player can activate the bomb to trigger the final stage of the game. 
 * Final waves are implemented and properly balanced. 
-* The general is gameplay is correctly balanced. 
+* The general gameplay is correctly balanced. 
 
 ## Record of the meetings
 
