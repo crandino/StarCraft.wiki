@@ -252,9 +252,9 @@ The documentation tasks have been distributed as:
 * @mickifricki: Production plan document and control and supervise the table with estimated and real hours of work.
 * @N4bi: QA plan document.
 
-***
-
 Return to [index] (https://github.com/crandino/StarCraft/wiki/Production-Plan#index)
+
+***
 
 #### Meeting nº 2 (08/03/2016)
 
