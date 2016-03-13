@@ -44,27 +44,27 @@ The windows contain the following information:
 
 ###                             Characters & Enemies
 
-####Introduction:
+####Introduction
 Terrans are basically "Humans". They are also the most divided of the 3 Starcraft races. They are in different factions that are all competing with each other to become the most dominant. Most of the Terrans in Starcraft are descendants of a crashed criminals holding ship. They are also the most mobile of the 3 races and are the best adapters. Terrans use their technology to survive. They are known to use powerful vehicles, body enhancements through drugs or technology integration. Terrans also seem to have telekinetic and or physic abilities, the Protoss seem to have an incredibly more advanced version of this though. The Terrans also build mechanized tools and buildings. They combine all of this to become a powerful force among the other more advanced species. They seem to be the perfect balance between organic and technological power. So, from this text of the Terran race we are going to do the artistic description their units.
 
 ######Terran
-######Ground Units:
+######Ground Units
 
-a)Marine: 
+a)Marine
 
 Marines are the core infantry unit of the Terran military and always tend to have a stereotypical southern accent.       They are mostly government trained soldiers and militia but some are outlaws and renegades who are forced in serve time in the military instead of in prison. They have heavy (and very bulky) power armor which extends beyond the extremities of their bodies. To compensate with the weight they carry, Marines have special Gravity Boots, that not only allow them to move quickly but also to jump fairly high too.
 For this reason, to demonstrate the power of this unit, their armor will be large, their weapons will be much larger and deadlier than normal and, finally, their armor are blue for the simple fact that the word marine refers to a soldier of the sea and therefore we find it convenient that the color caracterize these characters is blue.
 
 ![Marine_2](http://i.imgur.com/F76v0WY.jpg)
 
-b)Firebat:
+b)Firebat
 
 Firebats are heavily armored infantry in the Terran military armed with dual arm-mounted flamethrowers. Like the Marines, Firebats are conscripted from former criminals that have undergone "neural resocialization" and have aggression dampeners implanted. Moreover, Firebats are typically psychotic pyromaniacs though volunteers are not unheard of and, for this reason, they have the color red in their armor. Moreover, to highlight that they are pyromaniacs their eyes will be iluminate with red light and in their back they will carry two fuel tank to use their fire arms.
 
 ![Firebat](http://i.imgur.com/3FT4Mgt.jpg)
 
 
-c)Medic:
+c)Medic
 
 The Medic is a support unit that has the ability to heal injured allies. So, we think that it would be a good idea that this character was a woman with a white armor to show his fragility, purity and importance in the battlefield and, at the same time, highlighted in some way during the fight.This potentially increases the life span of Marines, Ghosts, and Firebats while in combat. The Medic also carries an A-13 flash grenade launcher that can blind or severely decrease the vision of enemies, as well as a large shield for defense against hostile units. With this property we want to show that even though this character is a woman, she has the power to defense their partners from the enemies and not just cure them. Apart from this, to cure their partners this character carries two big green syringes to show, in another way, that with this gadgets she will cure them.  
 
@@ -94,13 +94,13 @@ It is a twelve foot tall, all-terrain combat walker designed to support marine f
 
 ######Aerial Units:
     
-a)Valkyrie:
+a)Valkyrie
 
 The Valkyrie, an anti-fighter spacecraft, is only able to attack other air units. It is equipped with an array of H.A.L.O. cluster rockets, which cause area-of-effect damage to all air units in its attack radius.
 
 ![Valkyrie](http://i.imgur.com/vClsU1E.jpg)
 
-b)Wraith:
+b)Wraith
 
 The Wraith is the primary offensive air unit available to the Terrans. It is equipped with burst lasers and anti-air Gemini missiles, as well as a cloaking system. Although it can attack both ground and air units, it is most effective against other air units. It is the most used vehicle in space warfare among the different factions. However, it can convert to a ground unit with two legs and two arms weapons. This Unit have the sape of a spaceship and their colors will be the red and the black to identify that this unit from Terran race.
 
@@ -109,7 +109,7 @@ The Wraith is the primary offensive air unit available to the Terrans. It is equ
 ######Zerg
 ######Ground Units:
 
-a)Zerling:
+a)Zerling
 
 The most numerous of the Zerg units, Zerglings aren't especially powerful, but they more than make up for their individual weakness with vast, overpowering numbers. They will have the shape of a ground animal wihtout legs, because their genetic code is so simple that two hatch from each larva, yet they only take up one population space. They can also increase their speed once researched at at the Spawning Pool. The main weakness of the Zerglings is that because they only attack with their claws, they lack any defence whatsoever against aerial units, although they can burrow underground to escape such attackers.Their physiology may have been altered to allow them to have certain mutations and improved combat and agility skills and for this reason they look like carnivores and killer mutants.
 
