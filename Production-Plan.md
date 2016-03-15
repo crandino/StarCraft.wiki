@@ -4,7 +4,7 @@
 
 [General Calendar of Work] (https://github.com/crandino/StarCraft/wiki/Production-Plan#general-calendar-of-work)
 * [External Calendar] (https://github.com/crandino/StarCraft/wiki/Production-Plan#external_calendar)
-* [Internal Calendar] (https://github.com/crandino/StarCraft/wiki/Production-Plan#internal_calendar)
+* [Internal Calendar] (https://github.com/crandino/StarCraft/wiki/Production-Plan#internal-calendar)
 
 [Risks and Contingeny List] (https://github.com/crandino/StarCraft/wiki/Production-Plan#risks-and-contingency-list)
 * [Risk analysis] (https://github.com/crandino/StarCraft/wiki/Production-Plan#risk-analysis)
