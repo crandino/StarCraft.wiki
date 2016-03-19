@@ -199,6 +199,11 @@ Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document
 
 --------------------------------------------------------------------------------------------------------------------------
 
+###Platform###
+
+Visual Studio 2013
+
+--------------------------------------------------------------------------------------------------------------------------
 ###Branching Policy###
 
 We will only make a branch for testing code or parallel work while fixing bugs.
