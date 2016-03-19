@@ -199,7 +199,7 @@ Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document
 
 --------------------------------------------------------------------------------------------------------------------------
 
-###Platform###
+###Development Software Platform###
 
 Visual Studio 2013
 
