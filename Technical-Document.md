@@ -55,9 +55,9 @@ type FooClass()
 };
 ```
 
-*Methods:*     UpperCamelCase
+*Methods:*     lowerCamelCase
 ```
-type FooMethod()
+type fooMethod()
 {
 
 
