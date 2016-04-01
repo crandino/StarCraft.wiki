@@ -27,7 +27,7 @@
 [Record of the meetings] (https://github.com/crandino/StarCraft/wiki/Production-Plan#record-of-the-meetings)
 * [Meeting nº1] (https://github.com/crandino/StarCraft/wiki/Production-Plan#meeting-n%C2%BA-1-01032016)
 * [Meeting nº2] (https://github.com/crandino/StarCraft/wiki/Production-Plan#meeting-n%C2%BA-2-08032016)
-* [Meeting nº3] (https://github.com/crandino/StarCraft/wiki/Production-Plan#meeting-n%C2%BA-3-08032016)
+* [Meeting nº3] (https://github.com/crandino/StarCraft/wiki/Production-Plan#meeting-n%C2%BA-3-15032016)
 
 [Log of Average Deviation] (https://github.com/crandino/StarCraft/wiki/Production-Plan#log-of-average-devitation)
 
