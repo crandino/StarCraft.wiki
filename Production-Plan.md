@@ -283,6 +283,22 @@ Distribution of GDD remaining points:
 * Controls: 
 * Game Objective, how do waves work? All bomb-related gameplay.
 
+#### Meeting nº 3 (15/03/2016)
+
+* Members present: 7 out of 8 
+
+**Purposes**
+The aim of this third meeting was to arrange and distribute the tasks that had to be made for the 0.1 release. 
+
+**Outcomes**
+
+The work was distributed as follows:
+
+* Split the map into tinny squares so it can be implemented into the game: @RogerOlasz
+* Add module map and load it: @N4bi
+* Movement of the camera, including transition: @mickifricki
+* Pass all the code remaining to STL libraries: @crandino, @weprikjm, @AleixBV and @rohomedesriu
+
 Return to [index] (https://github.com/crandino/StarCraft/wiki/Production-Plan#index)
 
 ***  
