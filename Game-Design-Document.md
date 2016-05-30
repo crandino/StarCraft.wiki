@@ -140,7 +140,7 @@ Introduction:
 #####Terran
 #####Ground Units:
 ######Marines
-The marine is the most versatile tier 1 unit in the game. Compared to the zealot and the zergling, the marine is medium cost, it is the only one with a ranged attack, and can even hit both ground and air units. They do normal damage, making them useful against all types of armor, and are even more effective in large numbers. Steampacks further increase their effectiveness by greatly increasing their movement speed and reducing their cooldown to almost nothing, at the cost of 10 hit points, enabling marines able to dish out a surprisingly large amount of damage before being killed.
+The marine is the most versatile tier 1 unit in the game. Compared to the zealot and the zergling, the marine is medium cost, it is the only one with a ranged attack, and can even hit both ground and air units. They do normal damage, making them useful against all types of armor, and are even more effective in large numbers.
 
 Properties:
 ![Marine_2](http://i.imgur.com/1mOEDCE.jpg)
@@ -155,7 +155,7 @@ Properties:
 
 
 ######Medic
-Marines and firebats may make more liberal use of stimpacks when supported by medics; the increased firepower may be sustained so long as the medics have energy remaining to heal. Medics may also heal protoss and zerg biological units. 
+Marines and firebats may make more liberal use of stimpacks when supported by medics; the increased firepower may be sustained so long as the medics have energy remaining to heal.  
 
 Properties:
 ![Medic2](http://i.imgur.com/A1E8bsJ.jpg)
