@@ -39,9 +39,7 @@ To do this, you'll have some hard workers that will build all the defence buildi
 
 You'll need as much strategy as possible to fight all the waves of zerg that will attack your command center with no rest. There will be zerlings, bigger zerlings and the bigest zerling you can imagine.
 
-There are two races, and only one will be alive at the end of this game. The reason? The bomb. You (if you are human) need to find this bomb and make it explode, with the help of a super famous heroe, Jim Raynor, and an unknown ghost(nobody cares).
-
-Everyone knows how charm Raynor can be, and for that reason, all the marines that will fight on his side will have a bonus of zerg-killing-skill, try to use it wisely.
+There are two races, and only one will be alive at the end of this game. The reason? The bomb. You (if you are human) need to find this bomb and make it explode, with the help of a super famous heroe, Jim Raynor
 
 Do you have the strategy? Do you know how are you going to build your base?
 
@@ -55,11 +53,11 @@ Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Documen
 
 The main objective of this survival, is to survive. With all the help and strategy that you'll have, you need to fight all the zerg waves, and try to stay alive. Every marine down, and every defence building destroyed will lead you to the defeat, so be wise, and think that you are fighting to zerg, they are very smart, quick and very dangerous. But you have lots of bullets.
 
-You can be surviving forever, but i guess you dont want to, right? If you have read the overview, you might find some information about a bomb, a bomb to burn the zerg down. Yes, it exists. And this bomb will be your next objective. You will have the help of a ghost (master in finding destroying-zergs-bomb), and Raynor, the only one that knows the code to make it explode.
+You can be surviving forever, but i guess you dont want to, right? If you have read the overview, you might find some information about a bomb, a bomb to burn the zerg down. Yes, it exists. And this bomb will be your next objective. You will need Raynor, the only one that knows the code to make it explode.
 
-Once you will find the bomb, you'll need to build a defence base around it and try to fight the biggest wave you'll ever see. You'll need this two characters mentioned before to make it possible and if the counter reach 0, easy win.
+Once you will find the bomb, you'll need to carry it to the command center and survive a limited time.
 
-Remember that if one of this characters (Ghost,Raynor) dies, you wont be able to find that bomb and make it explode, and the human race will be exterminated forever.
+Remember that if Jim Raynor dies, you wont be able to find that bomb and make it explode, and the human race will be exterminated forever.
 
 Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
