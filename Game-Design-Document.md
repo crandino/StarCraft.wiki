@@ -334,7 +334,7 @@ In StarCraft, the factory is used to construct vultures, siege tanks and goliath
 Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
 ### Map
-**_NOTE: THE MAP CAN CHANGE DURING THE DEVELOPMENT_**
+
 #####Map specifications
 Map dimensions: 128x128 (4096 x 4096 pixels)
 
