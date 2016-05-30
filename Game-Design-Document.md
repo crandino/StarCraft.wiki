@@ -10,7 +10,7 @@
 6. [Game Phases](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#game-phases)                                          
    6.1. [First phase](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#first-phase)                                             
    6.2. [Second phase](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#second-phase)                                       
-   6.3. [Finale](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#finale)
+   6.3. [Third phase](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#third-phase)
 7. [Units](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#units)  
    7.1. [Terran](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#terran)  
    7.2. [Zerg](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#zerg)
