@@ -126,14 +126,14 @@ The player will have time between waves to prepare his defenses. During this tim
 Phase info:
 - Total waves: 8
 - Time between waves: 5s
-- Wave 1: 5 Zergling, 0 Hydralisk, 0 Mutalisk 0 Ultralisk
-- Wave 2: 5 Zergling, 1 Hydralisk, 0 Mutalisk 0 Ultralisk
-- Wave 3: 5 Zergling, 0 Hydralisk, 1 Mutalisk 0 Ultralisk
-- Wave 4: 5 Zergling, 1 Hydralisk, 1 Mutalisk 0 Ultralisk
-- Wave 5: 5 Zergling, 2 Hydralisk, 2 Mutalisk 0 Ultralisk
-- Wave 6: 8 Zergling, 2 Hydralisk, 3 Mutalisk 0 Ultralisk
-- Wave 7: 10 Zergling, 4 Hydralisk, 4 Mutalisk 0 Ultralisk
-- Wave 8: 20 Zergling, 4 Hydralisk, 5 Mutalisk 0 Ultralisk
+- Wave 1: 5 Zergling, 0 Hydralisk, 0 Mutalisk, 0 Ultralisk
+- Wave 2: 5 Zergling, 1 Hydralisk, 0 Mutalisk, 0 Ultralisk
+- Wave 3: 5 Zergling, 0 Hydralisk, 1 Mutalisk, 0 Ultralisk
+- Wave 4: 5 Zergling, 1 Hydralisk, 1 Mutalisk, 0 Ultralisk
+- Wave 5: 5 Zergling, 2 Hydralisk, 2 Mutalisk, 0 Ultralisk
+- Wave 6: 8 Zergling, 2 Hydralisk, 3 Mutalisk, 0 Ultralisk
+- Wave 7: 10 Zergling, 4 Hydralisk, 4 Mutalisk, 0 Ultralisk
+- Wave 8: 20 Zergling, 4 Hydralisk, 5 Mutalisk, 0 Ultralisk
 
 This waves comes from one unique side.                                                                  
 
@@ -146,7 +146,7 @@ During this phase waves of zergs will be spawned.
 Phase info:
 - Total waves: 
 - Time between waves: 20s
-- Wave :  Zergling,  Hydralisk,  Mutalisk  Ultralisk
+- Wave : +2 Zergling each wave, +1 Hydralisk each 2 waves, +1 Mutalisk each 3 waves, +1 Ultralisk each 4 waves
 
 #####Third phase
 
