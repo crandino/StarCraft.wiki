@@ -121,7 +121,21 @@ The third one includes the defense of point.
 
 The player has to survive upcoming waves of zergs (enemies) that will try to destroy his base. To do so he will have at his disposal a variety of terran units and buildings. One of this buildings will enhance troops skills, such as defense, attack or speed. Additionaly, there's a hero, Jim Raynor, a stronger unit that will have to be under protection. Raynor is a really strong unit.    
                                                                                    
-The player will have time between waves to prepare his defenses. During this time, building and generating units takes no time. During the waves each building and unit will have his usual generation time.                                                                        
+The player will have time between waves to prepare his defenses. During this time, building and generating units takes no time. During the waves each building and unit will have his usual generation time.  
+
+Phase info:
+- Total waves: 8
+- Time between waves: 5s
+- Wave 1: 5 Zergling, 0 Hydralisk, 0 Mutalisk 0 Ultralisk
+- Wave 2: 5 Zergling, 1 Hydralisk, 0 Mutalisk 0 Ultralisk
+- Wave 3: 5 Zergling, 0 Hydralisk, 1 Mutalisk 0 Ultralisk
+- Wave 4: 5 Zergling, 1 Hydralisk, 1 Mutalisk 0 Ultralisk
+- Wave 5: 5 Zergling, 2 Hydralisk, 2 Mutalisk 0 Ultralisk
+- Wave 6: 8 Zergling, 2 Hydralisk, 3 Mutalisk 0 Ultralisk
+- Wave 7: 10 Zergling, 4 Hydralisk, 4 Mutalisk 0 Ultralisk
+- Wave 8: 20 Zergling, 4 Hydralisk, 5 Mutalisk 0 Ultralisk
+
+This waves comes from one unique side.                                                                  
 
 #####Second phase
 
@@ -129,9 +143,18 @@ The anti-zerg bomb lands on a mysterious spot, out of four possible locations. T
 
 During this phase waves of zergs will be spawned. 
 
+Phase info:
+- Total waves: 
+- Time between waves: 20s
+- Wave :  Zergling,  Hydralisk,  Mutalisk  Ultralisk
+
 #####Third phase
 
 The game ends on victory if the player is able to succesfully activate the bomb. Once it is activated on command center starts a timer and waves of Zerg will be incoming. You'll have to survive to be victory. If the player is wiped out by the zergs the game ends on defeat. 
+
+- Total waves: 
+- Time between waves: 15s
+- Wave :  Zergling,  Hydralisk,  Mutalisk  Ultralisk
 
 Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
