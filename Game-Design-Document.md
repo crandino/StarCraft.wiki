@@ -336,13 +336,13 @@ Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Documen
 ### Map
 **_NOTE: THE MAP CAN CHANGE DURING THE DEVELOPMENT_**
 #####Map specifications
-Map dimensions: 192x192 (6144 x 6144 pixels)
+Map dimensions: 128x128 (4096 x 4096 pixels)
 
 Terrain Tileset: Jungle world
 
 Terrain Tiles size: 32x32 pixels
 
-![IMAGE OF THE MAP](http://i.imgur.com/vhL9Zcz.jpg)
+![IMAGE OF THE MAP](http://i.imgur.com/fAikGyh.jpg)
 
 #####Map description
 ![IMAGE OF THE MAP-WAVES LAYER](http://i.imgur.com/GYYxAx5.jpg)
