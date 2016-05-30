@@ -362,7 +362,7 @@ There are 16 spots where the bomb can be:
 * 4 in the south-east area
 * 9 in the north area
 
-These spots are on the ends of the map to force the player to explore the area with his Ghost unit. The placement of the spots are strategically designed so that the player can use the environment in order to prepare an optimal strategy for bomb activation.
+These spots are on the ends of the map to force the player to explore the area with his units. The placement of the spots are strategically designed so that the player can use the environment in order to prepare an optimal strategy for bomb activation on command center.
 
 ######Tiles used
 * Jungle Tileset: **[LINK](http://i.imgur.com/tl8ZoSc.jpg)**
