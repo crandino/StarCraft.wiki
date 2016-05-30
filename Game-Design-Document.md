@@ -199,7 +199,8 @@ Introduction:
 The marine is the most versatile tier 1 unit in the game. Compared to the zealot and the zergling, the marine is medium cost, it is the only one with a ranged attack, and can even hit both ground and air units. They do normal damage, making them useful against all types of armor, and are even more effective in large numbers.
 
 Properties:
-![Marine_2](http://i.imgur.com/1mOEDCE.jpg)
+![Marine_2](http://i.imgur.com/XzUb2M9.jpg)
+
 
 ######Firebat
 Firebats are "armored assault troopers" and are often attached to provide support for marine squads.They are typically armed with dual arm-mounted flame throwers and wear heat-resistant fireproof armor similar to those used by marines, although heavier.
@@ -207,7 +208,7 @@ Firebats are "armored assault troopers" and are often attached to provide suppor
 The firebat's attack is optimized against groups of small-sized units, as it deals concussive splash damage. Also, they are most useful in the early game, as all of the base units for the three races are small. Supported by medics, firebats can stand up to zealots despite the large difference in health between them. With stims and medics, firebats can easily defeat swarms of zerglings. Unlike marines, firebats cannot attack air targets.
 
 Properties:
-![Firebat](http://i.imgur.com/rH1c9vF.jpg)
+![Firebat](http://i.imgur.com/kltyeHE.jpg)
 
 
 ######Medic
