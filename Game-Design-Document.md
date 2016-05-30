@@ -135,7 +135,7 @@ Phase info:
 - Wave 7: 10 Zergling, 4 Hydralisk, 4 Mutalisk, 0 Ultralisk
 - Wave 8: 20 Zergling, 4 Hydralisk, 5 Mutalisk, 0 Ultralisk
 
-This waves comes from one unique side.                                                                  
+This waves comes from one unique side (Random).                                                                  
 
 #####Second phase
 
@@ -144,18 +144,21 @@ The anti-zerg bomb lands on a mysterious spot, out of four possible locations. T
 During this phase waves of zergs will be spawned. 
 
 Phase info:
-- Total waves: 
+- Total waves: Undefined
 - Time between waves: 20s
 - Wave : +2 Zergling each wave, +1 Hydralisk each 2 waves, +1 Mutalisk each 3 waves, +1 Ultralisk each 4 waves
+
+This waves comes from one unique side (Random).  
 
 #####Third phase
 
 The game ends on victory if the player is able to succesfully activate the bomb. Once it is activated on command center starts a timer and waves of Zerg will be incoming. You'll have to survive to be victory. If the player is wiped out by the zergs the game ends on defeat. 
 
-- Total waves: 
-- Time between waves: 15s
-- Wave :  Zergling,  Hydralisk,  Mutalisk  Ultralisk
+- Total waves: Undefined
+- Time between waves: 15s  
 
+This waves comes from all sides!!! 
+ 
 Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
 ### Units
