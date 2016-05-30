@@ -73,7 +73,7 @@ Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Documen
 
 ### Narrative Structure
 
-_*Finally,ghost could not appear into the game cause of time reasons._
+*Finally,ghost could not appear into the game cause of time reasons.
 
 _Most think that in 2491, Korhal IV was reduced to ashes because of their rebellion against the Confederacy._                                                                
 _Most think that in 2489, Jim Raynors established himself in New Sydney for 5 years._                                                                                 
