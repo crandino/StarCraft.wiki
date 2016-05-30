@@ -135,7 +135,17 @@ Phase info:
 - Wave 7: 10 Zergling, 4 Hydralisk, 4 Mutalisk, 0 Ultralisk
 - Wave 8: 20 Zergling, 4 Hydralisk, 5 Mutalisk, 0 Ultralisk
 
-This waves comes from one unique side (Random).                                                                  
+This waves comes from one unique side (Random).  
+
+Killing rewards:
+- Zergling Mineral = 50
+- Zergling Gas = 10
+- Hydralisk Mineral = 75
+- Hydralisk Gas = 25
+- Ultralisk Mineral = 200
+- Ultralisk Gas = 200
+- Mutalisk Mineral = 100
+- Mutalisk Gas = 50                                                               
 
 #####Second phase
 
@@ -150,6 +160,16 @@ Phase info:
 
 This waves comes from one unique side (Random).  
 
+Killing rewards:
+- Zergling Mineral = 25
+- Zergling Gas = 5
+- Hydralisk Mineral = 30
+- Hydralisk Gas = 10
+- Ultralisk Mineral = 100
+- Ultralisk Gas = 100
+- Mutalisk Mineral = 50
+- Mutalisk Gas = 20
+
 #####Third phase
 
 The game ends on victory if the player is able to succesfully activate the bomb. Once it is activated on command center starts a timer and waves of Zerg will be incoming. You'll have to survive to be victory. If the player is wiped out by the zergs the game ends on defeat. 
@@ -158,6 +178,16 @@ The game ends on victory if the player is able to succesfully activate the bomb.
 - Time between waves: 15s  
 
 This waves comes from all sides!!! 
+
+Killing rewards:
+- Zergling Mineral = 25
+- Zergling Gas = 5
+- Hydralisk Mineral = 30
+- Hydralisk Gas = 10
+- Ultralisk Mineral = 100
+- Ultralisk Gas = 100
+- Mutalisk Mineral = 50
+- Mutalisk Gas = 20
  
 Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 
