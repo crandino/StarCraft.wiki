@@ -366,9 +366,9 @@ These spots are on the ends of the map to force the player to explore the area w
 
 ######Tiles used
 * Jungle Tileset: **[LINK](http://i.imgur.com/tl8ZoSc.jpg)**
-* Terran Flag Beacon: Used to mark the defense position when the bomb is found (96x64 pixels)
+* Terran Bomb: Bomb that player have to search in the second phase 
 
-   ![IMAGE TERRAN FLAG](http://i.imgur.com/w6sEpD4.png)  
+   ![IMAGE TERRAN BOMB FRAMES](http://i.imgur.com/hW5gJo5.png)  
  
 Return to [Index](https://github.com/crandino/StarCraft/wiki/Game-Design-Document#index)
 ***
