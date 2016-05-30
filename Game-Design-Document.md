@@ -403,24 +403,25 @@ Terrain Tiles size: 32x32 pixels
 ![IMAGE OF THE MAP](http://i.imgur.com/fAikGyh.jpg)
 
 #####Map description
-![IMAGE OF THE MAP-WAVES LAYER](http://i.imgur.com/GYYxAx5.jpg)
+![IMAGE OF THE MAP-WAVES LAYER](http://i.imgur.com/rj06b9W.jpg)
 
-In this map we defend a Terran base in the center of the map. The reason behind this is that we want it to keep the map balanced. The base has highground areas to defend the entrances. Water sections are designed to not allow zerg units get to the base and force them to go through one of the entrances. Initially the base has a command center, the comsat scanner and one barrack. The way how the enemy can attack will be from the north, south-east and south-west side of the map.
+In this map we defend a Terran base in the center of the map. The reason behind this is that we want it to keep the map balanced. Water and wall sections are designed to not allow zerg units get to the base and force them to go through one of the entrances. Initially the base has a command center, one barrack and one factory. The way how the enemy can attack will be from the north-west, north-east, south-east and south-west sides of the map.
+
 ######Entrances
-![IMAGE OF THE MAP-ENTRANCES LAYER](http://i.imgur.com/QqF4tmh.jpg)
+![IMAGE OF THE MAP-ENTRANCES LAYER](http://i.imgur.com/Sft2fO7.jpg)
 
+All entrances are located to give the player the best strategy as possible. With 4 entrances player must have control of their builds and units to defeand each one.
 
+######Bomb areas
+![IMAGE OF THE MAP-BOMB SPOT LAYER](http://i.imgur.com/81R3ONh.jpg)
 
-North entry is larger than the other two because we want to enrich the gameplay. The player must elaborate a better strategy to cover this large area of his base. The south- west and south-east area are small entrances to the base that come from mountainous areas of medium size. This areas are smaller because we want areas that the player can elaborate a faster strategy than the used in the north entrance. With the elevated areas, the player can defend this entrances more efficiently.
-######Bomb spots
-![IMAGE OF THE MAP-BOMB SPOT LAYER](http://i.imgur.com/8y7JHlP.jpg)
+There are 4 areas where the bomb can be:
+* 1 left upper side
+* 2 right upper side
+* 3 left down side
+* 4 right down side
 
-There are 16 spots where the bomb can be:
-* 3 in the south-west area
-* 4 in the south-east area
-* 9 in the north area
-
-These spots are on the ends of the map to force the player to explore the area with his units. The placement of the spots are strategically designed so that the player can use the environment in order to prepare an optimal strategy for bomb activation on command center.
+These areas are behind the entrances to force the player to explore the area with his units and being more vulnerable of Zerg attacks. The placement of the spots are strategically designed so that the player will recieve a challange in order to prepare an optimal strategy for bomb activation on command center.
 
 ######Tiles used
 * Jungle Tileset: **[LINK](http://i.imgur.com/tl8ZoSc.jpg)**
