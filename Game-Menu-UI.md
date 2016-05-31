@@ -2,7 +2,7 @@ Once tha game starts the player can see a brand new menu made by our artist
 
 Here it is:
 
-![](http://imgur.com/b1xJ4Ff)
+![](http://i.imgur.com/zhPdnBa.png?1)
 
 This UI has 3 buttons:
 
