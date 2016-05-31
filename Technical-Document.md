@@ -227,7 +227,3 @@ We are going to use brofiler as a tool to measure the performance of our methods
 Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document#index)
 
 --------------------------------------------------------------------------------------------------------------------------
-
-![](http://www.uml.org/images/logos/UML-Logo.jpg)
-
-[LINK](https://github.com/crandino/StarCraft/wiki/UML)
