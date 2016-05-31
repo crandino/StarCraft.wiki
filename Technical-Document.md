@@ -202,7 +202,7 @@ Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document
 
 ###Development Software Platform###
 
-Visual Studio 2013
+Visual Studio 2013 and Visual Studio 2015
 
 --------------------------------------------------------------------------------------------------------------------------
 ###Branching Policy###
