@@ -205,7 +205,7 @@ Properties:
 ######Firebat
 Firebats are "armored assault troopers" and are often attached to provide support for marine squads.They are typically armed with dual arm-mounted flame throwers and wear heat-resistant fireproof armor similar to those used by marines, although heavier.
 
-The firebat's attack is optimized against groups of small-sized units, as it deals concussive splash damage. Also, they are most useful in the early game, as all of the base units for the three races are small. Supported by medics, firebats can stand up to zealots despite the large difference in health between them. With stims and medics, firebats can easily defeat swarms of zerglings. Unlike marines, firebats cannot attack air targets.
+The firebat's attack is optimized against groups of small-sized units, as it deals concussive splash damage. Also, they are most useful in the early game, as all of the base units for the three races are small. Supported by medics, firebats can stand up to zealots despite the large difference in health between them. 
 
 Properties:
 ![Firebat](http://i.imgur.com/kltyeHE.jpg)
