@@ -1,19 +1,16 @@
-Once the player starts the game in the computer appears a main menu that shows 3 ways to go. 
+Once tha game starts the player can see a brand new menu made by our artist
 
-Here's an example (Alpha) of the **menu**:
+Here it is:
 
-![](http://i.imgur.com/YkQnZGh.jpg)
+![](http://imgur.com/b1xJ4Ff)
 
-This UI is divided in 4 parts:
+This UI has 3 buttons:
 
-* **Survival Mode** (Single Player): This is how the player is going to start playing our mode. Once he clicks on this button there's a fade out and the game starts.
+* **Start** (Survival): This is how the player is going to start playing our mode. Once he clicks on this button there's a fade out and the game starts.
 
-* **Multiplayer** (Not implemented, yet)
+* **Controls** (Shows the most important keys to enjoy the gameplay)
 
-* **Exit**: Game's exit
+* **Close**: Game's exit
 
-* **View Intro** (Not implemented, yet)
-
-* **Show Credits**: Once the player gets interested on knowing about this team members, this is the button that will show all that information. 
 
 [HOME](https://github.com/crandino/StarCraft/wiki)
