@@ -12,5 +12,23 @@ This UI has 3 buttons:
 
 * **Close**: Game's exit
 
+***
+
+###In Game Menu Screens
+
+The player has to know if he has completed our game or if he has been defeated. So, we've designed this 3 screens:
+
+* **Win Screen**
+
+![](http://i.imgur.com/E1yDMsI.png)
+
+* **First Lose Screen (Raynor's death)**
+
+![](http://i.imgur.com/I0gXPGN.png)
+
+* **Second Lose Screen (Command Center Destroyed)**
+
+![](http://i.imgur.com/lbP0xn4.png)
+
 
 [HOME](https://github.com/crandino/StarCraft/wiki)
