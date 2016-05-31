@@ -177,14 +177,15 @@ Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document
 ######0.9
 
 ```
-○ nuclear bomb basic system
+○ nuclear bomb system
 ```
 
 
 ######1.0
 
 ```
-○ finish nuclear bomb system
+○ save & load
+○ shortcuts configuration
 ○ conclude all things
 ```
 
@@ -230,4 +231,3 @@ Return to [Index] (https://github.com/crandino/StarCraft/wiki/Technical-Document
 ![](http://www.uml.org/images/logos/UML-Logo.jpg)
 
 [LINK](https://github.com/crandino/StarCraft/wiki/UML)
-
